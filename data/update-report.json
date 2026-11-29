@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-11-28T06:00:12.643Z",
-  "successful_repositories": 97,
+  "updated_at": "2026-11-29T05:16:52.335Z",
+  "successful_repositories": 96,
   "tracked_repositories": 100,
   "boundary_captured": false,
   "unavailable_repositories": [
     "axelfreeman/marketing-mindset",
+    "invergent-ai/surogates",
     "pome-sh/digital-twins",
     "shajith003/awesome-claude-skills"
   ],
