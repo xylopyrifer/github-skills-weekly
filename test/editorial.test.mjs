@@ -39,7 +39,17 @@ test('build applies reviewed tags to current data without rewriting observations
  for(const [file,content] of Object.entries(before))assert.equal(await readFile(new URL('../'+file,import.meta.url),'utf8'),content);
  const all=JSON.parse(before['data/all-time.json']);
  const excluded=new Set((await json('config/repositories.json')).exclude.map(name=>name.toLowerCase()));
- assert.deepEqual(published.all_time,all.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())).map(({weekly_scores,...r})=>r));
+ const activeWeek=JSON.parse(before['data/current-week.json']).start;
+ const outOfRanking=r=>editorial[r.full_name.toLowerCase()]?.ranking_excluded_from<=activeWeek;
+ assert.deepEqual(published.all_time,all.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())&&!outOfRanking(r)).map(({weekly_scores,...r},i)=>({...r,current_rank:i+1})));
+ assert.deepEqual(published.historical_all_time,all.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())&&outOfRanking(r)).map(({weekly_scores,current_rank,...r})=>r));
+ for(const w of [...published.weeks,...published.newcomer_weeks])for(const r of w.rows){
+  const cutoff=editorial[r.full_name.toLowerCase()]?.ranking_excluded_from;
+  assert.ok(!cutoff||w.start<cutoff);
+ }
+ const report=await json('data/update-report.json');
+ assert.equal(published.unavailable_count,(report.unavailable_repositories||[]).length);
+ for(const name of report.unavailable_repositories||[])assert.ok(published.repositories.some(r=>r.full_name===name&&r.availability==='unavailable'&&r.last_updated));
  for(const repository of published.repositories){
   const rule=overrides[repository.full_name.toLowerCase()];if(!rule)continue;
   for(const id of rule.add)assert.ok(repository.tags.some(t=>t.id===id));

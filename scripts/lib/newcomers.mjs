@@ -1,3 +1,4 @@
+import { readRankingPolicy, retainSnapshot } from './source-status.mjs';
 import path from 'node:path';
 import {readJson,writeJson} from './storage.mjs';
 import {monday,dateKey,DAY} from './calendar.mjs';
@@ -7,6 +8,7 @@ export const rankNewcomers=rows=>rows.slice().sort((a,b)=>b.stars-a.stars||b.for
 export async function updateNewcomers({root,get,now=new Date(),log=console.log}){
  const config=await readJson(path.join(root,'config/repositories.json'));
  const settings=config.newcomers;if(!settings?.enabled)return;
+ const {eligible}=await readRankingPolicy(root);
  const catalog=await readJson(path.join(root,'data/catalog.json'));
  const taxonomy=(await readJson(path.join(root,'config/tags.json'))).tags;
  const file=path.join(root,'data/newcomers.json');
@@ -16,10 +18,10 @@ export async function updateNewcomers({root,get,now=new Date(),log=console.log})
  const seen={...old.seen};for(const r of catalog.repositories)seen[r.full_name.toLowerCase()]??=r.discovered_at;
  const current=old.weeks.find(w=>w.start===start);
  const seeded=[...(current?.repositories||[]),...catalog.repositories.filter(r=>r.discovered_at>=start&&r.discovered_at<end)];
- const rows=new Map([...new Map(seeded.filter(r=>!excluded.has(r.full_name.toLowerCase())).map(r=>[r.full_name.toLowerCase(),r]))].slice(0,settings.maxPerWeek));
+ const rows=new Map([...new Map(seeded.filter(r=>!excluded.has(r.full_name.toLowerCase())&&eligible(r.full_name,start)).map(r=>[r.full_name.toLowerCase(),r]))].slice(0,settings.maxPerWeek));
  const warnings=[],skipped=[];let accepted=0,attempted=0;
  async function inspect(meta,prior){
-  const key=meta.full_name.toLowerCase(),priorKey=prior?.full_name.toLowerCase();if(excluded.has(key)||meta.archived||meta.disabled||meta.fork||meta.private)return;
+  const key=meta.full_name.toLowerCase(),priorKey=prior?.full_name.toLowerCase();if(!eligible(meta.full_name,start)){if(priorKey)rows.delete(priorKey);return;}if(excluded.has(key)||meta.archived||meta.disabled||meta.fork||meta.private)return;
   const readme=await get('/repos/'+meta.full_name+'/readme');
   const tree=await get('/repos/'+meta.full_name+'/git/trees/'+encodeURIComponent(meta.default_branch)+'?recursive=1');
   if(tree.truncated){skipped.push(meta.full_name+': truncated skill tree');return;}
@@ -36,7 +38,7 @@ export async function updateNewcomers({root,get,now=new Date(),log=console.log})
   if(priorKey&&priorKey!==key)rows.delete(priorKey);
   rows.set(key,record);if(!prior)accepted++;
  }
- for(const r of [...rows.values()])try{await inspect(await get('/repos/'+r.full_name),r);}catch(e){warnings.push(r.full_name+': '+e.message);}
+ for(const r of [...rows.values()])try{await inspect(await get('/repos/'+r.full_name),r);}catch(e){rows.set(r.full_name.toLowerCase(),retainSnapshot(r,now,e.status===404?'github_404':'source_read_error'));warnings.push(r.full_name+': '+e.message);}
  // The main pool's capacity never disables newcomer search.
  const queries=config.discovery.queries;
  const offset=Math.floor(+now/DAY)%queries.length;
@@ -45,7 +47,7 @@ export async function updateNewcomers({root,get,now=new Date(),log=console.log})
   try{
    const results=await get('/search/repositories?q='+encodeURIComponent(query)+'&sort=updated&order=desc&per_page=30');
    for(const meta of results.items){
-    const key=meta.full_name.toLowerCase();if(seen[key]||excluded.has(key))continue;
+    const key=meta.full_name.toLowerCase();if(seen[key]||excluded.has(key)||!eligible(meta.full_name,start))continue;
     if(attempted>=settings.maxCandidatesPerRun||rows.size>=settings.maxPerWeek)break;
     attempted++;
     try{await inspect(meta);}catch(e){warnings.push(meta.full_name+': '+e.message);}

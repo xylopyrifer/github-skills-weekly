@@ -1,3 +1,4 @@
+import { readRankingPolicy, retainSnapshot } from './source-status.mjs';
 import { currentWeekRanking } from './current-week.mjs';
 import { readdir, unlink } from 'node:fs/promises';
 import { classifyTags } from './tags.mjs';
@@ -11,6 +12,7 @@ const validName = name => /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(name);
 const repoPath = name => '/repos/' + name.split('/').map(encodeURIComponent).join('/');
 export async function updateData({ root, get, now = new Date(), clock = () => new Date(), log = console.log, discover = true }) {
   const config = await readJson(path.join(root,'config/repositories.json'));
+  const { eligible } = await readRankingPolicy(root);
   const taxonomy = (await readJson(path.join(root,'config/tags.json'),{tags:[]})).tags;
   const catalogPath = path.join(root,'data/catalog.json');
   const catalog = await readJson(catalogPath, { schema_version: 1, updated_at: null, repositories: [] });
@@ -46,7 +48,7 @@ export async function updateData({ root, get, now = new Date(), clock = () => ne
         // Keep its last successful observation and retry its metadata on the next run.
         if(e.status===404&&known.has(key)){
           const old=known.get(key);
-          known.set(key,{...old,availability:'unavailable',availability_reason:'github_404',availability_checked_at:now.toISOString(),unavailable_since:old.unavailable_since||now.toISOString()});
+          known.set(key,retainSnapshot(old,now,'github_404'));
           unavailable.push(old.full_name);log('UNAVAILABLE '+old.full_name+' (GitHub 404; last observation retained)');return;
         }
         throw e;
@@ -107,7 +109,11 @@ export async function updateData({ root, get, now = new Date(), clock = () => ne
         }catch(e){warn(meta.full_name+': current-week activity unavailable ('+e.message+')');}
       }
       log(`TRACK ${meta.full_name} (${assessment.score}/100)`);
-    } catch(e) { warn(`${candidate.name}: ${e.message}`); }
+    } catch(e) {
+      const old=known.get(key);
+      if(old){ known.set(key,retainSnapshot(old,now,'source_read_error')); unavailable.push(old.full_name); }
+      warn(`${candidate.name}: ${e.message}`);
+    }
   }
   for (const candidate of candidates.values()) await inspect(candidate);
   if (discover && config.discovery.enabled) {
@@ -134,7 +140,7 @@ export async function updateData({ root, get, now = new Date(), clock = () => ne
   const oldWeek = existingWeeks.find(w => w.start === span.start);
   const before = existingWeeks.find(w => w.end === span.start);
   if (inWindow) {
-    const rows = Object.entries(boundary.repositories).filter(([key,r]) => previous.repositories[key] && Number.isFinite(r.activity) && !excluded.has(key)).map(([key,r]) => {
+    const rows = Object.entries(boundary.repositories).filter(([key,r]) => previous.repositories[key] && Number.isFinite(r.activity) && !excluded.has(key) && eligible(r.full_name,span.start)).map(([key,r]) => {
       const prev = previous.repositories[key];
       const hours = (+new Date(r.observed_at) - +new Date(prev.observed_at)) / 3600000;
       if (hours < 162 || hours > 174) return null;
@@ -147,7 +153,7 @@ export async function updateData({ root, get, now = new Date(), clock = () => ne
     }
   }
   const settled=await readWeeks(root);
-  await writeJson(path.join(root,'data/current-week.json'),currentWeekRanking(boundary,observations,settled.find(w=>w.end===boundaryKey),now));
+  await writeJson(path.join(root,'data/current-week.json'),currentWeekRanking(boundary,Object.fromEntries(Object.entries(observations).filter(([,r])=>eligible(r.full_name,boundaryKey))),settled.find(w=>w.end===boundaryKey),now));
   const allTime = aggregateAllTime(settled);
   await writeJson(path.join(root,'data/all-time.json'), { schema_version: 1, repositories: allTime });
   await writeJson(catalogPath, { schema_version: 1, updated_at: now.toISOString(), repositories: [...known.values()].sort((a,b) => a.full_name.localeCompare(b.full_name)) });

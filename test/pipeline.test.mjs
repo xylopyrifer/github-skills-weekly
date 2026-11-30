@@ -80,3 +80,44 @@ test('metadata 404 retains last observation, reports unavailable separately, and
  await run(root,'2026-02-05T00:17:00Z',fakeGet({stars:180}));
  record=(await readJson(path.join(root,'data/catalog.json'))).repositories.find(r=>r.full_name==='test/alpha');assert.equal(record.availability,undefined);assert.equal(record.stars,180);
 });
+
+test('transient source read errors retain last successful fields and clear after recovery',async t=>{
+ const root=await fixture(t);
+ await run(root,'2026-02-02T00:17:00Z',fakeGet());
+ const catalog=()=>readJson(path.join(root,'data/catalog.json'));
+ const original=(await catalog()).repositories.find(r=>r.full_name==='test/beta');
+ const first=await run(root,'2026-02-03T00:17:00Z',fakeGet({stars:170,fail:'test/beta'}));
+ assert.deepEqual(first.unavailable_repositories,['test/beta']);
+ assert.equal(first.warnings.length,1);
+ const failed=(await catalog()).repositories.find(r=>r.full_name==='test/beta');
+ assert.equal(failed.availability_reason,'source_read_error');
+ assert.equal(failed.last_updated,original.last_updated);
+ assert.equal(failed.stars,original.stars);
+ await run(root,'2026-02-04T00:17:00Z',fakeGet({stars:180,fail:'test/beta'}));
+ const stillFailed=(await catalog()).repositories.find(r=>r.full_name==='test/beta');
+ assert.equal(stillFailed.unavailable_since,failed.unavailable_since);
+ assert.notEqual(stillFailed.availability_checked_at,failed.availability_checked_at);
+ await run(root,'2026-02-05T00:17:00Z',fakeGet({stars:190}));
+ const recovered=(await catalog()).repositories.find(r=>r.full_name==='test/beta');
+ assert.equal(recovered.availability,undefined);
+ assert.equal(recovered.stars,190);
+});
+
+test('a dated deprecation preserves settled weeks but excludes future rankings',async t=>{
+ const root=await fixture(t);
+ await run(root,'2026-02-02T00:17:00Z',fakeGet());
+ await run(root,'2026-02-09T00:17:00Z',fakeGet({stars:150}));
+ const prior=(await readWeeks(root))[0];
+ assert.ok(prior.rows.some(r=>r.full_name==='test/beta'));
+ await writeJson(path.join(root,'config/editorial.json'),{'test/beta':{status:'deprecated',ranking_excluded_from:'2026-02-09'}});
+ await run(root,'2026-02-10T00:17:00Z',fakeGet({stars:175}));
+ const current=await readJson(path.join(root,'data/current-week.json'));
+ assert.deepEqual(current.rows.map(r=>r.full_name),['test/alpha']);
+ await run(root,'2026-02-16T00:17:00Z',fakeGet({stars:200}));
+ const weeks=await readWeeks(root);
+ assert.deepEqual(weeks.find(w=>w.start===prior.start),prior);
+ assert.deepEqual(weeks.find(w=>w.start==='2026-02-09').rows.map(r=>r.full_name),['test/alpha']);
+ assert.ok((await readJson(path.join(root,'data/catalog.json'))).repositories.some(r=>r.full_name==='test/beta'));
+ const stats=(await readJson(path.join(root,'data/all-time.json'))).repositories.find(r=>r.full_name==='test/beta');
+ assert.deepEqual(stats.weekly_scores.map(r=>r.week),[prior.start]);
+});

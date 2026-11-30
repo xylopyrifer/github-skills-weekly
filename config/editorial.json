@@ -37,6 +37,8 @@
       ]
     },
     "status": "deprecated",
+    "ranking_excluded_from": "2026-11-30",
+    "status_source": "https://github.com/openai/skills#readme",
     "replacement_repository": "openai/plugins"
   },
   "obra/superpowers": {

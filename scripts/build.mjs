@@ -1,3 +1,5 @@
+import { readRankingPolicy } from './lib/source-status.mjs';
+import { weeklyRanking } from './lib/scoring.mjs';
 import { applyTagOverrides, validateTagOverrides } from './lib/tags.mjs';
 import { publicCommunityTags, customDefinitions } from './lib/custom-tags.mjs';
 import { mkdir, copyFile, writeFile, readFile, readdir } from 'node:fs/promises';
@@ -16,11 +18,15 @@ export async function build(){
   validateTagOverrides(overrides,taxonomy);
   const community=await readJson(path.join(root,'data/community-tags.json'),{submissions:[]});
   const reviews=await readJson(path.join(root,'data/tag-reviews.json'),{decisions:[]});
-  const editorial=await readJson(path.join(root,'config/editorial.json'));
+  const {editorial,eligible}=await readRankingPolicy(root);
   const config=await readJson(path.join(root,'config/repositories.json'));
   const excluded=new Set(config.exclude.map(n=>n.toLowerCase()));
   const settled=await readWeeks(root);
-  const current=await readJson(path.join(root,'data/current-week.json'),null);
+  let current=await readJson(path.join(root,'data/current-week.json'),null);
+  if(current?.rows.some(r=>!eligible(r.full_name,current.start))){
+    const ranked=weeklyRanking(current.rows.filter(r=>eligible(r.full_name,current.start)),settled.find(w=>w.end===current.start)?.rows||[]);
+    current={...current,...ranked};
+  }
   const history=[...settled,...(current?.rows.length?[current]:[])].sort((a,b)=>b.start.localeCompare(a.start));
   const cutoff=history.length?+new Date(history[0].start+'T00:00:00Z')-28*86400000:0;
   const weeks=history.filter(w=>+new Date(w.start+'T00:00:00Z')>=cutoff).map(w=>({...w,rows:w.rows.filter(r=>!excluded.has(r.full_name.toLowerCase()))}));
@@ -36,7 +42,10 @@ export async function build(){
   }
   for(const r of repositories){r.tags=publicCommunityTags(applyTagOverrides(r.system_tags,r.full_name,overrides),community.submissions,r.full_name,taxonomy,reviews);delete r.system_tags;}
   repositories.sort((a,b)=>a.full_name.localeCompare(b.full_name));
-  const publicData={schema_version:1,demo:false,first_snapshot_date:boundaryFiles[0]?.slice(0,10)||null,tag_taxonomy:[...taxonomy,...customDefinitions(community.submissions,reviews).filter(t=>repositories.some(r=>r.tags.some(x=>x.id===t.id)))].map(({pattern,...t})=>t),updated_at:[catalog.updated_at,...history.map(w=>w.generated_at)].filter(Boolean).sort().at(-1)||null,total_weeks:settled.length,newcomer_weeks:newcomers.weeks.map(w=>({start:w.start,end:w.end,updated_at:w.updated_at,rows:w.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())).slice(0,10).map((r,i)=>({full_name:r.full_name,rank:i+1,stars:r.stars,forks:r.forks,discovered_at:r.discovered_at}))})),repositories,weeks,all_time_kind:'combined',all_time:all.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())).map(({weekly_scores,...r})=>r),warning_count:report.warnings.length+(newcomers.report?.warnings.length||0)};
+  const rankingWeek=current?.start||new Date(catalog.updated_at||0).toISOString().slice(0,10);
+  const activeAllTime=all.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())&&eligible(r.full_name,rankingWeek));
+  const historicalAllTime=all.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())&&!eligible(r.full_name,rankingWeek));
+  const publicData={schema_version:1,demo:false,first_snapshot_date:boundaryFiles[0]?.slice(0,10)||null,tag_taxonomy:[...taxonomy,...customDefinitions(community.submissions,reviews).filter(t=>repositories.some(r=>r.tags.some(x=>x.id===t.id)))].map(({pattern,...t})=>t),updated_at:[catalog.updated_at,...history.map(w=>w.generated_at)].filter(Boolean).sort().at(-1)||null,total_weeks:settled.length,newcomer_weeks:newcomers.weeks.map(w=>({start:w.start,end:w.end,updated_at:w.updated_at,rows:w.repositories.filter(r=>!excluded.has(r.full_name.toLowerCase())&&eligible(r.full_name,w.start)).slice(0,10).map((r,i)=>({full_name:r.full_name,rank:i+1,stars:r.stars,forks:r.forks,discovered_at:r.discovered_at,last_updated:r.last_updated,availability:r.availability,availability_reason:r.availability_reason}))})),repositories,weeks,all_time_kind:'combined',all_time:activeAllTime.map(({weekly_scores,...r},i)=>({...r,current_rank:i+1})),historical_all_time:historicalAllTime.map(({weekly_scores,current_rank,...r})=>r),unavailable_count:(report.unavailable_repositories||[]).length,warning_count:report.warnings.length+(newcomers.report?.warnings.length||0)};
   await writeFile(path.join(out,'assets/data.json'),JSON.stringify(publicData));
   await writeFile(path.join(out,'assets/demo.json'),JSON.stringify(demoData()));
   for(const file of ['app.js','calendar.js','i18n.js','style.css','favicon.svg'])await copyFile(path.join(root,'src',file),path.join(out,'assets',file));
