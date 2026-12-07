@@ -3,10 +3,10 @@
   "repositories": [
     {
       "full_name": "nexu-io/open-design",
-      "total_heat": 2049.2,
-      "weeks_ranked": 17,
+      "total_heat": 2162.5,
+      "weeks_ranked": 18,
       "best_rank": 1,
-      "current_streak": 17,
+      "current_streak": 18,
       "weekly_scores": [
         {
           "week": "2026-08-03",
@@ -92,17 +92,22 @@
           "week": "2026-11-23",
           "heat_score": 95.1,
           "rank": 3
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 92.5,
+          "rank": 3
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 1
     },
     {
       "full_name": "anthropics/skills",
-      "total_heat": 1712.9,
-      "weeks_ranked": 17,
+      "total_heat": 1821.6,
+      "weeks_ranked": 18,
       "best_rank": 2,
-      "current_streak": 17,
+      "current_streak": 18,
       "weekly_scores": [
         {
           "week": "2026-08-03",
@@ -188,17 +193,22 @@
           "week": "2026-11-23",
           "heat_score": 85,
           "rank": 7
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 90.1,
+          "rank": 4
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 2
     },
     {
       "full_name": "obra/superpowers",
-      "total_heat": 1645.2,
-      "weeks_ranked": 16,
+      "total_heat": 1743,
+      "weeks_ranked": 17,
       "best_rank": 2,
-      "current_streak": 11,
+      "current_streak": 12,
       "weekly_scores": [
         {
           "week": "2026-08-03",
@@ -284,17 +294,22 @@
           "week": "2026-11-23",
           "heat_score": 85,
           "rank": 6
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 85,
+          "rank": 7
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 3
     },
     {
       "full_name": "ComposioHQ/awesome-claude-skills",
-      "total_heat": 1513.5,
-      "weeks_ranked": 16,
+      "total_heat": 1609.4,
+      "weeks_ranked": 17,
       "best_rank": 5,
-      "current_streak": 11,
+      "current_streak": 12,
       "weekly_scores": [
         {
           "week": "2026-08-03",
@@ -380,14 +395,196 @@
           "week": "2026-11-23",
           "heat_score": 84.8,
           "rank": 8
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 84.8,
+          "rank": 8
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 4
     },
     {
+      "full_name": "CherryHQ/cherry-studio",
+      "total_heat": 1517.4,
+      "weeks_ranked": 13,
+      "best_rank": 1,
+      "current_streak": 13,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 99.4,
+          "rank": 1
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 90.1,
+          "rank": 5
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 95.9,
+          "rank": 5
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 98.4,
+          "rank": 1
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 96.4,
+          "rank": 3
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 96.6,
+          "rank": 4
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 98.8,
+          "rank": 1
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 97.5,
+          "rank": 2
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 96.2,
+          "rank": 3
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 97.5,
+          "rank": 3
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 98.2,
+          "rank": 2
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 96.3,
+          "rank": 2
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 97.5,
+          "rank": 1
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 5
+    },
+    {
+      "full_name": "vercel-labs/agent-skills",
+      "total_heat": 1502.7,
+      "weeks_ranked": 14,
+      "best_rank": 6,
+      "current_streak": 7,
+      "weekly_scores": [
+        {
+          "week": "2026-08-03",
+          "heat_score": 62.2,
+          "rank": 8
+        },
+        {
+          "week": "2026-08-10",
+          "heat_score": 65,
+          "rank": 7
+        },
+        {
+          "week": "2026-08-17",
+          "heat_score": 71,
+          "rank": 6
+        },
+        {
+          "week": "2026-08-24",
+          "heat_score": 73.1,
+          "rank": 6
+        },
+        {
+          "week": "2026-08-31",
+          "heat_score": 63.3,
+          "rank": 9
+        },
+        {
+          "week": "2026-09-07",
+          "heat_score": 81.6,
+          "rank": 14
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 71.6,
+          "rank": 11
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 81.1,
+          "rank": 13
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 84,
+          "rank": 9
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 84,
+          "rank": 10
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 84,
+          "rank": 11
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 84,
+          "rank": 10
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 90.9,
+          "rank": 6
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 84.1,
+          "rank": 10
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 84.1,
+          "rank": 9
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 87.1,
+          "rank": 7
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 84.1,
+          "rank": 9
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 84.1,
+          "rank": 9
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 6
+    },
+    {
       "full_name": "Devin-AXIS/iPolloWork",
-      "total_heat": 1430.7,
+      "total_heat": 1501.9,
       "weeks_ranked": 9,
       "best_rank": 3,
       "current_streak": 0,
@@ -476,184 +673,22 @@
           "week": "2026-11-23",
           "heat_score": 59.9,
           "rank": 20
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 71.2,
+          "rank": 19
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 5
-    },
-    {
-      "full_name": "vercel-labs/agent-skills",
-      "total_heat": 1411.8,
-      "weeks_ranked": 13,
-      "best_rank": 6,
-      "current_streak": 6,
-      "weekly_scores": [
-        {
-          "week": "2026-08-03",
-          "heat_score": 62.2,
-          "rank": 8
-        },
-        {
-          "week": "2026-08-10",
-          "heat_score": 65,
-          "rank": 7
-        },
-        {
-          "week": "2026-08-17",
-          "heat_score": 71,
-          "rank": 6
-        },
-        {
-          "week": "2026-08-24",
-          "heat_score": 73.1,
-          "rank": 6
-        },
-        {
-          "week": "2026-08-31",
-          "heat_score": 63.3,
-          "rank": 9
-        },
-        {
-          "week": "2026-09-07",
-          "heat_score": 81.6,
-          "rank": 14
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 71.6,
-          "rank": 11
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 81.1,
-          "rank": 13
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 84,
-          "rank": 9
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 84,
-          "rank": 10
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 84,
-          "rank": 11
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 84,
-          "rank": 10
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 90.9,
-          "rank": 6
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 84.1,
-          "rank": 10
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 84.1,
-          "rank": 9
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 87.1,
-          "rank": 7
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 84.1,
-          "rank": 9
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 6
-    },
-    {
-      "full_name": "CherryHQ/cherry-studio",
-      "total_heat": 1394.4,
-      "weeks_ranked": 12,
-      "best_rank": 1,
-      "current_streak": 12,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 99.4,
-          "rank": 1
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 90.1,
-          "rank": 5
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 95.9,
-          "rank": 5
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 98.4,
-          "rank": 1
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 96.4,
-          "rank": 3
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 96.6,
-          "rank": 4
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 98.8,
-          "rank": 1
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 97.5,
-          "rank": 2
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 96.2,
-          "rank": 3
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 97.5,
-          "rank": 3
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 98.2,
-          "rank": 2
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 96.3,
-          "rank": 2
-        }
-      ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 7
     },
     {
       "full_name": "tt-a1i/archify",
-      "total_heat": 1374,
-      "weeks_ranked": 12,
+      "total_heat": 1494.2,
+      "weeks_ranked": 13,
       "best_rank": 1,
-      "current_streak": 12,
+      "current_streak": 13,
       "weekly_scores": [
         {
           "week": "2026-09-07",
@@ -714,17 +749,22 @@
           "week": "2026-11-23",
           "heat_score": 99.4,
           "rank": 1
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 96.8,
+          "rank": 2
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 8
     },
     {
       "full_name": "alibaba/open-code-review",
-      "total_heat": 1370.8,
-      "weeks_ranked": 12,
+      "total_heat": 1461.7,
+      "weeks_ranked": 13,
       "best_rank": 1,
-      "current_streak": 12,
+      "current_streak": 13,
       "weekly_scores": [
         {
           "week": "2026-09-07",
@@ -785,110 +825,19 @@
           "week": "2026-11-23",
           "heat_score": 94.9,
           "rank": 4
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 83.2,
+          "rank": 10
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 9
     },
     {
-      "full_name": "openai/skills",
-      "total_heat": 1328,
-      "weeks_ranked": 9,
-      "best_rank": 7,
-      "current_streak": 1,
-      "weekly_scores": [
-        {
-          "week": "2026-08-03",
-          "heat_score": 62.5,
-          "rank": 7
-        },
-        {
-          "week": "2026-08-10",
-          "heat_score": 62.1,
-          "rank": 8
-        },
-        {
-          "week": "2026-08-17",
-          "heat_score": 59.3,
-          "rank": 8
-        },
-        {
-          "week": "2026-08-24",
-          "heat_score": 57.7,
-          "rank": 9
-        },
-        {
-          "week": "2026-08-31",
-          "heat_score": 65.6,
-          "rank": 7
-        },
-        {
-          "week": "2026-09-07",
-          "heat_score": 83.9,
-          "rank": 13
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 81.8,
-          "rank": 9
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 83.4,
-          "rank": 12
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 83,
-          "rank": 10
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 78.3,
-          "rank": 13
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 79.3,
-          "rank": 15
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 76,
-          "rank": 16
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 82.6,
-          "rank": 12
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 83.4,
-          "rank": 11
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 83.9,
-          "rank": 10
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 83.7,
-          "rank": 11
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 83.9,
-          "rank": 10
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 10
-    },
-    {
       "full_name": "inkeep/open-knowledge",
-      "total_heat": 1323,
+      "total_heat": 1394.6,
       "weeks_ranked": 7,
       "best_rank": 4,
       "current_streak": 0,
@@ -977,6 +926,107 @@
           "week": "2026-11-23",
           "heat_score": 63.1,
           "rank": 17
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 71.6,
+          "rank": 18
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 10
+    },
+    {
+      "full_name": "openai/skills",
+      "total_heat": 1328,
+      "weeks_ranked": 9,
+      "best_rank": 7,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-08-03",
+          "heat_score": 62.5,
+          "rank": 7
+        },
+        {
+          "week": "2026-08-10",
+          "heat_score": 62.1,
+          "rank": 8
+        },
+        {
+          "week": "2026-08-17",
+          "heat_score": 59.3,
+          "rank": 8
+        },
+        {
+          "week": "2026-08-24",
+          "heat_score": 57.7,
+          "rank": 9
+        },
+        {
+          "week": "2026-08-31",
+          "heat_score": 65.6,
+          "rank": 7
+        },
+        {
+          "week": "2026-09-07",
+          "heat_score": 83.9,
+          "rank": 13
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 81.8,
+          "rank": 9
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 83.4,
+          "rank": 12
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 83,
+          "rank": 10
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 78.3,
+          "rank": 13
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 79.3,
+          "rank": 15
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 76,
+          "rank": 16
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 82.6,
+          "rank": 12
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 83.4,
+          "rank": 11
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 83.9,
+          "rank": 10
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 83.7,
+          "rank": 11
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 83.9,
+          "rank": 10
         }
       ],
       "last_end": "2026-11-30",
@@ -984,10 +1034,10 @@
     },
     {
       "full_name": "EverMind-AI/Raven",
-      "total_heat": 1127.6,
-      "weeks_ranked": 9,
+      "total_heat": 1222.1,
+      "weeks_ranked": 10,
       "best_rank": 3,
-      "current_streak": 0,
+      "current_streak": 1,
       "weekly_scores": [
         {
           "week": "2026-09-07",
@@ -1043,17 +1093,22 @@
           "week": "2026-11-23",
           "heat_score": 80,
           "rank": 11
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 85.4,
+          "rank": 6
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 12
     },
     {
       "full_name": "citrolabs/ego-lite",
-      "total_heat": 1040,
-      "weeks_ranked": 7,
+      "total_heat": 1141.5,
+      "weeks_ranked": 8,
       "best_rank": 5,
-      "current_streak": 2,
+      "current_streak": 3,
       "weekly_scores": [
         {
           "week": "2026-09-07",
@@ -1109,14 +1164,19 @@
           "week": "2026-11-23",
           "heat_score": 88.2,
           "rank": 5
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 89.3,
+          "rank": 5
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 13
     },
     {
       "full_name": "huggingface/skills",
-      "total_heat": 939.7,
+      "total_heat": 1016.5,
       "weeks_ranked": 0,
       "best_rank": 11,
       "current_streak": 0,
@@ -1205,14 +1265,19 @@
           "week": "2026-11-23",
           "heat_score": 67,
           "rank": 14
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 76.8,
+          "rank": 13
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 14
     },
     {
       "full_name": "openclaw/crabbox",
-      "total_heat": 938.1,
+      "total_heat": 980.4,
       "weeks_ranked": 4,
       "best_rank": 10,
       "current_streak": 0,
@@ -1301,85 +1366,95 @@
           "week": "2026-11-23",
           "heat_score": 35.1,
           "rank": 41
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 42.3,
+          "rank": 36
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 15
     },
     {
-      "full_name": "mixelpixx/Konnect",
-      "total_heat": 882.5,
-      "weeks_ranked": 7,
-      "best_rank": 7,
+      "full_name": "aaron-he-zhu/aaron-marketing-skills",
+      "total_heat": 918.9,
+      "weeks_ranked": 0,
+      "best_rank": 12,
       "current_streak": 0,
       "weekly_scores": [
         {
-          "week": "2026-08-03",
-          "heat_score": 58.9,
-          "rank": 9
-        },
-        {
-          "week": "2026-08-10",
-          "heat_score": 51.8,
-          "rank": 9
-        },
-        {
-          "week": "2026-08-17",
-          "heat_score": 55.8,
-          "rank": 9
-        },
-        {
-          "week": "2026-08-24",
-          "heat_score": 58.4,
-          "rank": 8
-        },
-        {
-          "week": "2026-08-31",
-          "heat_score": 64.2,
-          "rank": 8
-        },
-        {
           "week": "2026-09-07",
-          "heat_score": 88.8,
-          "rank": 7
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 73.7,
-          "rank": 10
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 78.4,
+          "heat_score": 66.8,
           "rank": 16
         },
         {
+          "week": "2026-09-14",
+          "heat_score": 61.2,
+          "rank": 15
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 70,
+          "rank": 19
+        },
+        {
           "week": "2026-09-28",
-          "heat_score": 80.1,
-          "rank": 12
+          "heat_score": 65.5,
+          "rank": 17
         },
         {
           "week": "2026-10-05",
-          "heat_score": 73.9,
-          "rank": 14
+          "heat_score": 70.8,
+          "rank": 16
         },
         {
           "week": "2026-10-12",
-          "heat_score": 81,
-          "rank": 14
+          "heat_score": 81.8,
+          "rank": 12
         },
         {
           "week": "2026-10-19",
-          "heat_score": 80.9,
+          "heat_score": 68.9,
+          "rank": 17
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 68,
+          "rank": 19
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 80.4,
+          "rank": 12
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 73.7,
+          "rank": 14
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 72.7,
+          "rank": 14
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 67.3,
           "rank": 13
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 71.8,
+          "rank": 16
         }
       ],
-      "last_end": "2026-10-26",
+      "last_end": "2026-12-07",
       "current_rank": 16
     },
     {
       "full_name": "first-fluke/oh-my-agent",
-      "total_heat": 857.3,
+      "total_heat": 911.4,
       "weeks_ranked": 0,
       "best_rank": 11,
       "current_streak": 0,
@@ -1468,85 +1543,19 @@
           "week": "2026-11-23",
           "heat_score": 54,
           "rank": 24
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 54.1,
+          "rank": 25
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 17
     },
     {
-      "full_name": "aaron-he-zhu/aaron-marketing-skills",
-      "total_heat": 847.1,
-      "weeks_ranked": 0,
-      "best_rank": 12,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 66.8,
-          "rank": 16
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 61.2,
-          "rank": 15
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 70,
-          "rank": 19
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 65.5,
-          "rank": 17
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 70.8,
-          "rank": 16
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 81.8,
-          "rank": 12
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 68.9,
-          "rank": 17
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 68,
-          "rank": 19
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 80.4,
-          "rank": 12
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 73.7,
-          "rank": 14
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 72.7,
-          "rank": 14
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 67.3,
-          "rank": 13
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 18
-    },
-    {
       "full_name": "glincker/thesvg",
-      "total_heat": 818.8,
+      "total_heat": 898.1,
       "weeks_ranked": 0,
       "best_rank": 12,
       "current_streak": 0,
@@ -1610,14 +1619,90 @@
           "week": "2026-11-23",
           "heat_score": 67.5,
           "rank": 12
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 79.3,
+          "rank": 12
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
+      "current_rank": 18
+    },
+    {
+      "full_name": "mixelpixx/Konnect",
+      "total_heat": 882.5,
+      "weeks_ranked": 7,
+      "best_rank": 7,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-08-03",
+          "heat_score": 58.9,
+          "rank": 9
+        },
+        {
+          "week": "2026-08-10",
+          "heat_score": 51.8,
+          "rank": 9
+        },
+        {
+          "week": "2026-08-17",
+          "heat_score": 55.8,
+          "rank": 9
+        },
+        {
+          "week": "2026-08-24",
+          "heat_score": 58.4,
+          "rank": 8
+        },
+        {
+          "week": "2026-08-31",
+          "heat_score": 64.2,
+          "rank": 8
+        },
+        {
+          "week": "2026-09-07",
+          "heat_score": 88.8,
+          "rank": 7
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 73.7,
+          "rank": 10
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 78.4,
+          "rank": 16
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 80.1,
+          "rank": 12
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 73.9,
+          "rank": 14
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 81,
+          "rank": 14
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 80.9,
+          "rank": 13
+        }
+      ],
+      "last_end": "2026-10-26",
       "current_rank": 19
     },
     {
       "full_name": "vishalsachdev/canvas-mcp",
-      "total_heat": 816,
+      "total_heat": 862.5,
       "weeks_ranked": 0,
       "best_rank": 11,
       "current_streak": 0,
@@ -1706,14 +1791,19 @@
           "week": "2026-11-23",
           "heat_score": 47,
           "rank": 30
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 46.5,
+          "rank": 31
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 20
     },
     {
       "full_name": "daha1216/dsh-adult-tension",
-      "total_heat": 771.7,
+      "total_heat": 843.3,
       "weeks_ranked": 0,
       "best_rank": 11,
       "current_streak": 0,
@@ -1777,80 +1867,19 @@
           "week": "2026-11-23",
           "heat_score": 61.5,
           "rank": 18
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 71.6,
+          "rank": 17
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 21
     },
     {
-      "full_name": "alibaba/skill-up",
-      "total_heat": 757,
-      "weeks_ranked": 0,
-      "best_rank": 12,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 60.6,
-          "rank": 24
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 81,
-          "rank": 14
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 66.8,
-          "rank": 15
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 67.1,
-          "rank": 19
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 63.1,
-          "rank": 21
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 81.3,
-          "rank": 12
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 74.9,
-          "rank": 16
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 67.7,
-          "rank": 19
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 71.6,
-          "rank": 15
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 68.2,
-          "rank": 19
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 54.7,
-          "rank": 23
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 22
-    },
-    {
       "full_name": "jeremylongshore/tons-of-skills-marketplace",
-      "total_heat": 731.5,
+      "total_heat": 801.3,
       "weeks_ranked": 0,
       "best_rank": 13,
       "current_streak": 0,
@@ -1914,14 +1943,90 @@
           "week": "2026-11-23",
           "heat_score": 52.4,
           "rank": 25
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 69.8,
+          "rank": 20
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
+      "current_rank": 22
+    },
+    {
+      "full_name": "alibaba/skill-up",
+      "total_heat": 798.6,
+      "weeks_ranked": 0,
+      "best_rank": 12,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 60.6,
+          "rank": 24
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 81,
+          "rank": 14
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 66.8,
+          "rank": 15
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 67.1,
+          "rank": 19
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 63.1,
+          "rank": 21
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 81.3,
+          "rank": 12
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 74.9,
+          "rank": 16
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 67.7,
+          "rank": 19
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 71.6,
+          "rank": 15
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 68.2,
+          "rank": 19
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 54.7,
+          "rank": 23
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 41.6,
+          "rank": 37
+        }
+      ],
+      "last_end": "2026-12-07",
       "current_rank": 23
     },
     {
       "full_name": "Ar9av/obsidian-wiki",
-      "total_heat": 724.9,
+      "total_heat": 797.9,
       "weeks_ranked": 0,
       "best_rank": 13,
       "current_streak": 0,
@@ -1980,14 +2085,19 @@
           "week": "2026-11-23",
           "heat_score": 65.8,
           "rank": 15
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 73,
+          "rank": 14
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 24
     },
     {
       "full_name": "apache/magpie",
-      "total_heat": 695.6,
+      "total_heat": 747.6,
       "weeks_ranked": 0,
       "best_rank": 17,
       "current_streak": 0,
@@ -2076,16 +2186,21 @@
           "week": "2026-11-23",
           "heat_score": 46.6,
           "rank": 31
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 52,
+          "rank": 28
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 25
     },
     {
       "full_name": "ThinkInAIXYZ/deepchat",
-      "total_heat": 651.1,
+      "total_heat": 724,
       "weeks_ranked": 0,
-      "best_rank": 17,
+      "best_rank": 15,
       "current_streak": 0,
       "weekly_scores": [
         {
@@ -2147,14 +2262,19 @@
           "week": "2026-11-23",
           "heat_score": 55.9,
           "rank": 22
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 72.9,
+          "rank": 15
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 26
     },
     {
       "full_name": "LC044/TrailSnap",
-      "total_heat": 632.2,
+      "total_heat": 694.1,
       "weeks_ranked": 0,
       "best_rank": 13,
       "current_streak": 0,
@@ -2213,14 +2333,19 @@
           "week": "2026-11-23",
           "heat_score": 64.7,
           "rank": 16
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 61.9,
+          "rank": 21
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 27
     },
     {
       "full_name": "guaardvark/guaardvark",
-      "total_heat": 625.7,
+      "total_heat": 686.8,
       "weeks_ranked": 0,
       "best_rank": 17,
       "current_streak": 0,
@@ -2284,14 +2409,237 @@
           "week": "2026-11-23",
           "heat_score": 57.3,
           "rank": 21
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 61.1,
+          "rank": 22
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 28
     },
     {
+      "full_name": "Clipcat-ai/clipcat-skill",
+      "total_heat": 677.6,
+      "weeks_ranked": 0,
+      "best_rank": 17,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 52.4,
+          "rank": 34
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 47.4,
+          "rank": 39
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 50.9,
+          "rank": 28
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 43.7,
+          "rank": 38
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 49.8,
+          "rank": 32
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 68,
+          "rank": 18
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 72.4,
+          "rank": 17
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 66.6,
+          "rank": 20
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 53.3,
+          "rank": 27
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 54,
+          "rank": 30
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 60.4,
+          "rank": 19
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 58.7,
+          "rank": 23
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 29
+    },
+    {
+      "full_name": "silverstein/minutes",
+      "total_heat": 670.3,
+      "weeks_ranked": 0,
+      "best_rank": 21,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 53.1,
+          "rank": 33
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 60.4,
+          "rank": 24
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 59.4,
+          "rank": 21
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 48.3,
+          "rank": 33
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 62.5,
+          "rank": 22
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 54.6,
+          "rank": 27
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 56.1,
+          "rank": 24
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 54.9,
+          "rank": 23
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 55.1,
+          "rank": 25
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 56.8,
+          "rank": 27
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 51.1,
+          "rank": 27
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 58,
+          "rank": 24
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 30
+    },
+    {
+      "full_name": "artokun/comfyui-mcp",
+      "total_heat": 661.7,
+      "weeks_ranked": 0,
+      "best_rank": 23,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 60,
+          "rank": 26
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 41.5,
+          "rank": 30
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 36.8,
+          "rank": 47
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 57.2,
+          "rank": 23
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 47.2,
+          "rank": 34
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 55,
+          "rank": 27
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 55.8,
+          "rank": 26
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 51.1,
+          "rank": 31
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 49.9,
+          "rank": 28
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 53.9,
+          "rank": 26
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 59.5,
+          "rank": 23
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 47.2,
+          "rank": 29
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 46.6,
+          "rank": 30
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 31
+    },
+    {
       "full_name": "JackyST0/awesome-agent-skills",
-      "total_heat": 620.2,
+      "total_heat": 652.7,
       "weeks_ranked": 0,
       "best_rank": 16,
       "current_streak": 0,
@@ -2380,217 +2728,19 @@
           "week": "2026-11-23",
           "heat_score": 43,
           "rank": 32
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 32.5,
+          "rank": 42
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 29
-    },
-    {
-      "full_name": "Clipcat-ai/clipcat-skill",
-      "total_heat": 618.9,
-      "weeks_ranked": 0,
-      "best_rank": 17,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 52.4,
-          "rank": 34
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 47.4,
-          "rank": 39
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 50.9,
-          "rank": 28
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 43.7,
-          "rank": 38
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 49.8,
-          "rank": 32
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 68,
-          "rank": 18
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 72.4,
-          "rank": 17
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 66.6,
-          "rank": 20
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 53.3,
-          "rank": 27
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 54,
-          "rank": 30
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 60.4,
-          "rank": 19
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 30
-    },
-    {
-      "full_name": "artokun/comfyui-mcp",
-      "total_heat": 615.1,
-      "weeks_ranked": 0,
-      "best_rank": 23,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 60,
-          "rank": 26
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 41.5,
-          "rank": 30
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 36.8,
-          "rank": 47
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 57.2,
-          "rank": 23
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 47.2,
-          "rank": 34
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 55,
-          "rank": 27
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 55.8,
-          "rank": 26
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 51.1,
-          "rank": 31
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 49.9,
-          "rank": 28
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 53.9,
-          "rank": 26
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 59.5,
-          "rank": 23
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 47.2,
-          "rank": 29
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 31
-    },
-    {
-      "full_name": "silverstein/minutes",
-      "total_heat": 612.3,
-      "weeks_ranked": 0,
-      "best_rank": 21,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 53.1,
-          "rank": 33
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 60.4,
-          "rank": 24
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 59.4,
-          "rank": 21
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 48.3,
-          "rank": 33
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 62.5,
-          "rank": 22
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 54.6,
-          "rank": 27
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 56.1,
-          "rank": 24
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 54.9,
-          "rank": 23
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 55.1,
-          "rank": 25
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 56.8,
-          "rank": 27
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 51.1,
-          "rank": 27
-        }
-      ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 32
     },
     {
       "full_name": "Cotal-AI/Cotal",
-      "total_heat": 598.7,
+      "total_heat": 642.8,
       "weeks_ranked": 0,
       "best_rank": 22,
       "current_streak": 0,
@@ -2654,14 +2804,19 @@
           "week": "2026-11-23",
           "heat_score": 40.9,
           "rank": 36
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 44.1,
+          "rank": 34
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 33
     },
     {
       "full_name": "xuzhougeng/wisp-science",
-      "total_heat": 596.5,
+      "total_heat": 641,
       "weeks_ranked": 0,
       "best_rank": 17,
       "current_streak": 0,
@@ -2725,14 +2880,19 @@
           "week": "2026-11-23",
           "heat_score": 42.5,
           "rank": 33
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 44.5,
+          "rank": 33
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 34
     },
     {
       "full_name": "xr843/Master-skill",
-      "total_heat": 579.8,
+      "total_heat": 620.3,
       "weeks_ranked": 0,
       "best_rank": 12,
       "current_streak": 0,
@@ -2796,14 +2956,19 @@
           "week": "2026-11-23",
           "heat_score": 51.4,
           "rank": 26
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 40.5,
+          "rank": 40
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 35
     },
     {
       "full_name": "BlackBeltTechnology/pi-agent-dashboard",
-      "total_heat": 539.3,
+      "total_heat": 580.3,
       "weeks_ranked": 0,
       "best_rank": 28,
       "current_streak": 0,
@@ -2867,14 +3032,90 @@
           "week": "2026-11-23",
           "heat_score": 41.2,
           "rank": 35
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 41,
+          "rank": 39
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 36
     },
     {
+      "full_name": "gitroomhq/postiz-agent",
+      "total_heat": 543.7,
+      "weeks_ranked": 0,
+      "best_rank": 26,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 48.6,
+          "rank": 39
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 51.6,
+          "rank": 34
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 33.2,
+          "rank": 41
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 42.5,
+          "rank": 40
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 54.9,
+          "rank": 28
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 54.3,
+          "rank": 28
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 55.4,
+          "rank": 26
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 24.5,
+          "rank": 52
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 43.2,
+          "rank": 37
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 51.8,
+          "rank": 33
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 38.6,
+          "rank": 37
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 45.1,
+          "rank": 32
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 37
+    },
+    {
       "full_name": "kgraph57/mckinsey-style-visualization-skill",
-      "total_heat": 509.5,
+      "total_heat": 540.8,
       "weeks_ranked": 0,
       "best_rank": 15,
       "current_streak": 0,
@@ -2963,80 +3204,237 @@
           "week": "2026-11-23",
           "heat_score": 31.9,
           "rank": 42
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 31.3,
+          "rank": 44
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 37
+      "last_end": "2026-12-07",
+      "current_rank": 38
     },
     {
-      "full_name": "gitroomhq/postiz-agent",
-      "total_heat": 498.6,
+      "full_name": "coco-research/coco",
+      "total_heat": 539.2,
       "weeks_ranked": 0,
-      "best_rank": 26,
+      "best_rank": 11,
       "current_streak": 0,
       "weekly_scores": [
         {
           "week": "2026-09-07",
-          "heat_score": 48.6,
-          "rank": 39
+          "heat_score": 16.7,
+          "rank": 83
         },
         {
           "week": "2026-09-21",
-          "heat_score": 51.6,
-          "rank": 34
+          "heat_score": 72.7,
+          "rank": 18
         },
         {
           "week": "2026-09-28",
-          "heat_score": 33.2,
-          "rank": 41
+          "heat_score": 12.7,
+          "rank": 80
         },
         {
           "week": "2026-10-05",
-          "heat_score": 42.5,
-          "rank": 40
+          "heat_score": 73.1,
+          "rank": 15
         },
         {
           "week": "2026-10-12",
-          "heat_score": 54.9,
-          "rank": 28
+          "heat_score": 79,
+          "rank": 16
         },
         {
           "week": "2026-10-19",
-          "heat_score": 54.3,
-          "rank": 28
+          "heat_score": 66.6,
+          "rank": 20
         },
         {
           "week": "2026-10-26",
-          "heat_score": 55.4,
-          "rank": 26
+          "heat_score": 42.7,
+          "rank": 41
         },
         {
           "week": "2026-11-02",
-          "heat_score": 24.5,
-          "rank": 52
+          "heat_score": 17.7,
+          "rank": 62
         },
         {
           "week": "2026-11-09",
-          "heat_score": 43.2,
-          "rank": 37
+          "heat_score": 31,
+          "rank": 48
         },
         {
           "week": "2026-11-16",
-          "heat_score": 51.8,
-          "rank": 33
+          "heat_score": 24.2,
+          "rank": 55
         },
         {
           "week": "2026-11-23",
-          "heat_score": 38.6,
-          "rank": 37
+          "heat_score": 22.2,
+          "rank": 55
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 80.6,
+          "rank": 11
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 38
+      "last_end": "2026-12-07",
+      "current_rank": 39
+    },
+    {
+      "full_name": "kangarooking/director-skills",
+      "total_heat": 538.2,
+      "weeks_ranked": 0,
+      "best_rank": 27,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 21,
+          "rank": 74
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 53.7,
+          "rank": 32
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 48.5,
+          "rank": 29
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 49.6,
+          "rank": 31
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 45.2,
+          "rank": 37
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 53.9,
+          "rank": 31
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 43.2,
+          "rank": 38
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 41.1,
+          "rank": 34
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 48.6,
+          "rank": 33
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 44.8,
+          "rank": 36
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 36.3,
+          "rank": 39
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 52.3,
+          "rank": 27
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 40
+    },
+    {
+      "full_name": "agentlas-ai/Agentlas-OS",
+      "total_heat": 513.1,
+      "weeks_ranked": 1,
+      "best_rank": 7,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 42.5,
+          "rank": 47
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 17.6,
+          "rank": 52
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 88.9,
+          "rank": 7
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 19,
+          "rank": 67
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 55.2,
+          "rank": 26
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 63.9,
+          "rank": 20
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 17.5,
+          "rank": 67
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 48.6,
+          "rank": 35
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 21.3,
+          "rank": 57
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 55.2,
+          "rank": 24
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 13.8,
+          "rank": 74
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 35.9,
+          "rank": 40
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 26.1,
+          "rank": 49
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 41
     },
     {
       "full_name": "jabrena/plinth",
-      "total_heat": 491,
+      "total_heat": 510.8,
       "weeks_ranked": 0,
       "best_rank": 17,
       "current_streak": 0,
@@ -3125,151 +3523,19 @@
           "week": "2026-11-23",
           "heat_score": 30.7,
           "rank": 45
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 19.8,
+          "rank": 56
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 39
-    },
-    {
-      "full_name": "agentlas-ai/Agentlas-OS",
-      "total_heat": 487,
-      "weeks_ranked": 1,
-      "best_rank": 7,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 42.5,
-          "rank": 47
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 17.6,
-          "rank": 52
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 88.9,
-          "rank": 7
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 19,
-          "rank": 67
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 55.2,
-          "rank": 26
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 63.9,
-          "rank": 20
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 17.5,
-          "rank": 67
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 48.6,
-          "rank": 35
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 21.3,
-          "rank": 57
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 55.2,
-          "rank": 24
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 13.8,
-          "rank": 74
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 35.9,
-          "rank": 40
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 40
-    },
-    {
-      "full_name": "kangarooking/director-skills",
-      "total_heat": 485.9,
-      "weeks_ranked": 0,
-      "best_rank": 29,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 21,
-          "rank": 74
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 53.7,
-          "rank": 32
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 48.5,
-          "rank": 29
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 49.6,
-          "rank": 31
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 45.2,
-          "rank": 37
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 53.9,
-          "rank": 31
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 43.2,
-          "rank": 38
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 41.1,
-          "rank": 34
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 48.6,
-          "rank": 33
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 44.8,
-          "rank": 36
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 36.3,
-          "rank": 39
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 41
+      "last_end": "2026-12-07",
+      "current_rank": 42
     },
     {
       "full_name": "xiaomoBoy/pi-bluebook",
-      "total_heat": 463.4,
+      "total_heat": 495.2,
       "weeks_ranked": 1,
       "best_rank": 9,
       "current_streak": 0,
@@ -3333,10 +3599,86 @@
           "week": "2026-11-23",
           "heat_score": 15.6,
           "rank": 64
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 31.8,
+          "rank": 43
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 42
+      "last_end": "2026-12-07",
+      "current_rank": 43
+    },
+    {
+      "full_name": "aliyun/alibabacloud-aiops-skills",
+      "total_heat": 474.9,
+      "weeks_ranked": 0,
+      "best_rank": 32,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 44.7,
+          "rank": 44
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 40.8,
+          "rank": 43
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 28.5,
+          "rank": 47
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 34.9,
+          "rank": 46
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 31.9,
+          "rank": 47
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 46.2,
+          "rank": 37
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 51,
+          "rank": 32
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 38.3,
+          "rank": 39
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 39,
+          "rank": 40
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 40.9,
+          "rank": 38
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 37.5,
+          "rank": 38
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 41.2,
+          "rank": 38
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 44
     },
     {
       "full_name": "Doist/todoist-cli",
@@ -3417,77 +3759,11 @@
         }
       ],
       "last_end": "2026-11-09",
-      "current_rank": 43
-    },
-    {
-      "full_name": "coco-research/coco",
-      "total_heat": 458.6,
-      "weeks_ranked": 0,
-      "best_rank": 15,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 16.7,
-          "rank": 83
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 72.7,
-          "rank": 18
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 12.7,
-          "rank": 80
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 73.1,
-          "rank": 15
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 79,
-          "rank": 16
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 66.6,
-          "rank": 20
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 42.7,
-          "rank": 41
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 17.7,
-          "rank": 62
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 31,
-          "rank": 48
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 24.2,
-          "rank": 55
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 22.2,
-          "rank": 55
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 44
+      "current_rank": 45
     },
     {
       "full_name": "lsaint/aikito",
-      "total_heat": 441.4,
+      "total_heat": 450.1,
       "weeks_ranked": 1,
       "best_rank": 10,
       "current_streak": 0,
@@ -3576,80 +3852,90 @@
           "week": "2026-11-23",
           "heat_score": 15,
           "rank": 67
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 8.7,
+          "rank": 75
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 45
+      "last_end": "2026-12-07",
+      "current_rank": 46
     },
     {
-      "full_name": "aliyun/alibabacloud-aiops-skills",
-      "total_heat": 433.7,
+      "full_name": "langfuse/langfuse-docs",
+      "total_heat": 447.9,
       "weeks_ranked": 0,
-      "best_rank": 32,
+      "best_rank": 26,
       "current_streak": 0,
       "weekly_scores": [
         {
           "week": "2026-09-07",
-          "heat_score": 44.7,
-          "rank": 44
+          "heat_score": 28.6,
+          "rank": 65
         },
         {
           "week": "2026-09-21",
-          "heat_score": 40.8,
-          "rank": 43
+          "heat_score": 37.3,
+          "rank": 45
         },
         {
           "week": "2026-09-28",
-          "heat_score": 28.5,
-          "rank": 47
+          "heat_score": 30,
+          "rank": 45
         },
         {
           "week": "2026-10-05",
-          "heat_score": 34.9,
-          "rank": 46
+          "heat_score": 37.8,
+          "rank": 43
         },
         {
           "week": "2026-10-12",
-          "heat_score": 31.9,
-          "rank": 47
+          "heat_score": 27.7,
+          "rank": 55
         },
         {
           "week": "2026-10-19",
-          "heat_score": 46.2,
-          "rank": 37
+          "heat_score": 36.3,
+          "rank": 43
         },
         {
           "week": "2026-10-26",
-          "heat_score": 51,
-          "rank": 32
+          "heat_score": 31.6,
+          "rank": 48
         },
         {
           "week": "2026-11-02",
-          "heat_score": 38.3,
-          "rank": 39
+          "heat_score": 41.7,
+          "rank": 33
         },
         {
           "week": "2026-11-09",
-          "heat_score": 39,
-          "rank": 40
+          "heat_score": 42.9,
+          "rank": 38
         },
         {
           "week": "2026-11-16",
-          "heat_score": 40.9,
-          "rank": 38
+          "heat_score": 31,
+          "rank": 43
         },
         {
           "week": "2026-11-23",
-          "heat_score": 37.5,
-          "rank": 38
+          "heat_score": 50.4,
+          "rank": 28
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 52.6,
+          "rank": 26
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 46
+      "last_end": "2026-12-07",
+      "current_rank": 47
     },
     {
       "full_name": "CorpusIQ/corpusiq-docs",
-      "total_heat": 410.1,
+      "total_heat": 441.2,
       "weeks_ranked": 0,
       "best_rank": 17,
       "current_streak": 0,
@@ -3738,80 +4024,95 @@
           "week": "2026-11-23",
           "heat_score": 18,
           "rank": 59
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 31.1,
+          "rank": 45
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 47
+      "last_end": "2026-12-07",
+      "current_rank": 48
     },
     {
-      "full_name": "langfuse/langfuse-docs",
-      "total_heat": 395.3,
+      "full_name": "gosuda/portal-tunnel",
+      "total_heat": 403.4,
       "weeks_ranked": 0,
-      "best_rank": 28,
+      "best_rank": 24,
       "current_streak": 0,
       "weekly_scores": [
         {
           "week": "2026-09-07",
-          "heat_score": 28.6,
-          "rank": 65
+          "heat_score": 26,
+          "rank": 68
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 33.6,
+          "rank": 36
         },
         {
           "week": "2026-09-21",
-          "heat_score": 37.3,
-          "rank": 45
+          "heat_score": 29,
+          "rank": 54
         },
         {
           "week": "2026-09-28",
-          "heat_score": 30,
-          "rank": 45
+          "heat_score": 22,
+          "rank": 58
         },
         {
           "week": "2026-10-05",
-          "heat_score": 37.8,
-          "rank": 43
+          "heat_score": 56.8,
+          "rank": 24
         },
         {
           "week": "2026-10-12",
-          "heat_score": 27.7,
-          "rank": 55
+          "heat_score": 20.8,
+          "rank": 62
         },
         {
           "week": "2026-10-19",
-          "heat_score": 36.3,
-          "rank": 43
+          "heat_score": 26.8,
+          "rank": 51
         },
         {
           "week": "2026-10-26",
-          "heat_score": 31.6,
-          "rank": 48
+          "heat_score": 40.3,
+          "rank": 44
         },
         {
           "week": "2026-11-02",
-          "heat_score": 41.7,
-          "rank": 33
+          "heat_score": 46.7,
+          "rank": 30
         },
         {
           "week": "2026-11-09",
-          "heat_score": 42.9,
-          "rank": 38
+          "heat_score": 33.7,
+          "rank": 45
         },
         {
           "week": "2026-11-16",
-          "heat_score": 31,
-          "rank": 43
+          "heat_score": 28.2,
+          "rank": 48
         },
         {
           "week": "2026-11-23",
-          "heat_score": 50.4,
-          "rank": 28
+          "heat_score": 13.8,
+          "rank": 72
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 25.7,
+          "rank": 50
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 48
+      "last_end": "2026-12-07",
+      "current_rank": 49
     },
     {
       "full_name": "KCNyu/clawock",
-      "total_heat": 381.7,
+      "total_heat": 398.3,
       "weeks_ranked": 0,
       "best_rank": 19,
       "current_streak": 0,
@@ -3900,85 +4201,19 @@
           "week": "2026-11-23",
           "heat_score": 28.9,
           "rank": 47
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 16.6,
+          "rank": 63
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 49
-    },
-    {
-      "full_name": "gosuda/portal-tunnel",
-      "total_heat": 377.7,
-      "weeks_ranked": 0,
-      "best_rank": 24,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 26,
-          "rank": 68
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 33.6,
-          "rank": 36
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 29,
-          "rank": 54
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 22,
-          "rank": 58
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 56.8,
-          "rank": 24
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 20.8,
-          "rank": 62
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 26.8,
-          "rank": 51
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 40.3,
-          "rank": 44
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 46.7,
-          "rank": 30
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 33.7,
-          "rank": 45
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 28.2,
-          "rank": 48
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 13.8,
-          "rank": 72
-        }
-      ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 50
     },
     {
       "full_name": "TserenTserenov/FMT-exocortex-template",
-      "total_heat": 346.9,
+      "total_heat": 367.7,
       "weeks_ranked": 0,
       "best_rank": 34,
       "current_streak": 0,
@@ -4042,14 +4277,19 @@
           "week": "2026-11-23",
           "heat_score": 23.8,
           "rank": 52
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 20.8,
+          "rank": 55
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 51
     },
     {
       "full_name": "mxyhi/ok-skills",
-      "total_heat": 315.9,
+      "total_heat": 333.8,
       "weeks_ranked": 0,
       "best_rank": 41,
       "current_streak": 0,
@@ -4113,14 +4353,313 @@
           "week": "2026-11-23",
           "heat_score": 13.2,
           "rank": 73
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 17.9,
+          "rank": 59
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 52
     },
     {
+      "full_name": "eugenelim/agent-ready-repo",
+      "total_heat": 326.8,
+      "weeks_ranked": 0,
+      "best_rank": 43,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 25.7,
+          "rank": 70
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 24.6,
+          "rank": 46
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 28.2,
+          "rank": 57
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 21.2,
+          "rank": 61
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 17.8,
+          "rank": 69
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 17.8,
+          "rank": 66
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 29.8,
+          "rank": 47
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 29.7,
+          "rank": 51
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 26.1,
+          "rank": 50
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 34.3,
+          "rank": 43
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 23,
+          "rank": 59
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 31.9,
+          "rank": 43
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 16.7,
+          "rank": 62
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 53
+    },
+    {
+      "full_name": "runxhq/runx",
+      "total_heat": 323.6,
+      "weeks_ranked": 0,
+      "best_rank": 35,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 42.8,
+          "rank": 46
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 34.1,
+          "rank": 35
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 26.2,
+          "rank": 63
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 16.5,
+          "rank": 72
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 37.4,
+          "rank": 44
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 45.8,
+          "rank": 36
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 26.6,
+          "rank": 52
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 16.9,
+          "rank": 66
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 13.3,
+          "rank": 73
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 17.1,
+          "rank": 65
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 25,
+          "rank": 54
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 4.1,
+          "rank": 86
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 17.8,
+          "rank": 60
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 54
+    },
+    {
+      "full_name": "hieuphung97/dely",
+      "total_heat": 323.3,
+      "weeks_ranked": 0,
+      "best_rank": 29,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 39.3,
+          "rank": 50
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 56.8,
+          "rank": 29
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 35.8,
+          "rank": 37
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 23.8,
+          "rank": 58
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 19.5,
+          "rank": 63
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 15.9,
+          "rank": 69
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 15.7,
+          "rank": 70
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 32.6,
+          "rank": 46
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 20.3,
+          "rank": 63
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 28.3,
+          "rank": 47
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 22.3,
+          "rank": 53
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 13,
+          "rank": 67
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 55
+    },
+    {
+      "full_name": "PVRLabs/aibadger",
+      "total_heat": 316.1,
+      "weeks_ranked": 0,
+      "best_rank": 24,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 34.9,
+          "rank": 58
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 22.3,
+          "rank": 69
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 15.5,
+          "rank": 73
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 8.3,
+          "rank": 86
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 60.2,
+          "rank": 24
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 46.2,
+          "rank": 36
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 26.4,
+          "rank": 56
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 3.8,
+          "rank": 85
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 41.6,
+          "rank": 39
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 15.6,
+          "rank": 71
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 28.3,
+          "rank": 48
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 13,
+          "rank": 68
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 56
+    },
+    {
       "full_name": "zxc663/shisan-xinuo-workflow",
-      "total_heat": 312.2,
+      "total_heat": 315.5,
       "weeks_ranked": 0,
       "best_rank": 14,
       "current_streak": 0,
@@ -4194,354 +4733,90 @@
           "week": "2026-11-23",
           "heat_score": 11.1,
           "rank": 77
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 53
-    },
-    {
-      "full_name": "hieuphung97/dely",
-      "total_heat": 310.3,
-      "weeks_ranked": 0,
-      "best_rank": 29,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 39.3,
-          "rank": 50
         },
         {
-          "week": "2026-09-21",
-          "heat_score": 56.8,
-          "rank": 29
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 35.8,
-          "rank": 37
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 23.8,
-          "rank": 58
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 19.5,
-          "rank": 63
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 15.9,
-          "rank": 69
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 15.7,
-          "rank": 70
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 32.6,
-          "rank": 46
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 20.3,
-          "rank": 63
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 28.3,
-          "rank": 47
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 22.3,
-          "rank": 53
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 54
-    },
-    {
-      "full_name": "eugenelim/agent-ready-repo",
-      "total_heat": 310.1,
-      "weeks_ranked": 0,
-      "best_rank": 43,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 25.7,
-          "rank": 70
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 24.6,
-          "rank": 46
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 28.2,
-          "rank": 57
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 21.2,
-          "rank": 61
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 17.8,
-          "rank": 69
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 17.8,
-          "rank": 66
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 29.8,
-          "rank": 47
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 29.7,
-          "rank": 51
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 26.1,
-          "rank": 50
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 34.3,
-          "rank": 43
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 23,
-          "rank": 59
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 31.9,
-          "rank": 43
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 55
-    },
-    {
-      "full_name": "runxhq/runx",
-      "total_heat": 305.8,
-      "weeks_ranked": 0,
-      "best_rank": 35,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 42.8,
-          "rank": 46
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 34.1,
-          "rank": 35
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 26.2,
-          "rank": 63
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 16.5,
-          "rank": 72
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 37.4,
-          "rank": 44
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 45.8,
-          "rank": 36
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 26.6,
-          "rank": 52
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 16.9,
-          "rank": 66
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 13.3,
-          "rank": 73
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 17.1,
-          "rank": 65
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 25,
-          "rank": 54
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 4.1,
-          "rank": 86
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 56
-    },
-    {
-      "full_name": "PVRLabs/aibadger",
-      "total_heat": 303.1,
-      "weeks_ranked": 0,
-      "best_rank": 24,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 34.9,
-          "rank": 58
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 22.3,
-          "rank": 69
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 15.5,
-          "rank": 73
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 8.3,
-          "rank": 86
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 60.2,
-          "rank": 24
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 46.2,
-          "rank": 36
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 26.4,
-          "rank": 56
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 3.8,
-          "rank": 85
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 41.6,
-          "rank": 39
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 15.6,
-          "rank": 71
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 28.3,
-          "rank": 48
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 57
-    },
-    {
-      "full_name": "PyModel/niblet-skill-mcp",
-      "total_heat": 292.9,
-      "weeks_ranked": 0,
-      "best_rank": 16,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 42.1,
-          "rank": 48
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 24.5,
-          "rank": 66
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 66.5,
-          "rank": 16
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 11.8,
-          "rank": 80
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 9.8,
-          "rank": 80
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 30.8,
-          "rank": 46
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 40.8,
-          "rank": 43
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 3.8,
-          "rank": 86
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 35,
-          "rank": 42
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 23.9,
-          "rank": 56
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 3.9,
+          "week": "2026-11-30",
+          "heat_score": 3.3,
           "rank": 88
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
+      "current_rank": 57
+    },
+    {
+      "full_name": "aAAaqwq/AGI-Super-Team",
+      "total_heat": 305.5,
+      "weeks_ranked": 0,
+      "best_rank": 41,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 33.9,
+          "rank": 59
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 26.7,
+          "rank": 61
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 28.4,
+          "rank": 48
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 10.2,
+          "rank": 83
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 22.6,
+          "rank": 60
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 29.1,
+          "rank": 49
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 18.6,
+          "rank": 63
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 36.1,
+          "rank": 43
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 28.6,
+          "rank": 49
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 19.9,
+          "rank": 61
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 17.8,
+          "rank": 60
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 33.6,
+          "rank": 41
+        }
+      ],
+      "last_end": "2026-12-07",
       "current_rank": 58
     },
     {
       "full_name": "vinta/hal-9000",
-      "total_heat": 281.8,
+      "total_heat": 303.3,
       "weeks_ranked": 0,
       "best_rank": 46,
       "current_streak": 0,
@@ -4600,10 +4875,238 @@
           "week": "2026-11-23",
           "heat_score": 29.2,
           "rank": 46
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 21.5,
+          "rank": 54
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 59
+    },
+    {
+      "full_name": "PyModel/niblet-skill-mcp",
+      "total_heat": 296.8,
+      "weeks_ranked": 0,
+      "best_rank": 16,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 42.1,
+          "rank": 48
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 24.5,
+          "rank": 66
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 66.5,
+          "rank": 16
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 11.8,
+          "rank": 80
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 9.8,
+          "rank": 80
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 30.8,
+          "rank": 46
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 40.8,
+          "rank": 43
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 3.8,
+          "rank": 86
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 35,
+          "rank": 42
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 23.9,
+          "rank": 56
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 3.9,
+          "rank": 88
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 3.9,
+          "rank": 85
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 60
+    },
+    {
+      "full_name": "hyperb1iss/sibyl",
+      "total_heat": 287.8,
+      "weeks_ranked": 0,
+      "best_rank": 40,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 26,
+          "rank": 69
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 28.8,
+          "rank": 40
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 28.8,
+          "rank": 55
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 17.3,
+          "rank": 71
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 33.5,
+          "rank": 48
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 15.9,
+          "rank": 69
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 11,
+          "rank": 80
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 25.1,
+          "rank": 58
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 17.4,
+          "rank": 63
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 22,
+          "rank": 60
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 27.1,
+          "rank": 49
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 21,
+          "rank": 57
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 13.9,
+          "rank": 66
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 61
+    },
+    {
+      "full_name": "ljx-chase/research-field-onboarding",
+      "total_heat": 286.8,
+      "weeks_ranked": 0,
+      "best_rank": 18,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 65.9,
+          "rank": 18
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 39,
+          "rank": 31
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 15.7,
+          "rank": 79
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 33.8,
+          "rank": 40
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 30,
+          "rank": 50
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 16.1,
+          "rank": 68
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 3.8,
+          "rank": 88
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 3.8,
+          "rank": 82
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 16.8,
+          "rank": 64
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 26.8,
+          "rank": 51
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 3.8,
+          "rank": 88
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 11.6,
+          "rank": 75
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 19.7,
+          "rank": 58
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 62
     },
     {
       "full_name": "invergent-ai/surogates",
@@ -4694,219 +5197,11 @@
         }
       ],
       "last_end": "2026-11-23",
-      "current_rank": 60
-    },
-    {
-      "full_name": "hyperb1iss/sibyl",
-      "total_heat": 273.9,
-      "weeks_ranked": 0,
-      "best_rank": 40,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 26,
-          "rank": 69
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 28.8,
-          "rank": 40
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 28.8,
-          "rank": 55
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 17.3,
-          "rank": 71
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 33.5,
-          "rank": 48
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 15.9,
-          "rank": 69
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 11,
-          "rank": 80
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 25.1,
-          "rank": 58
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 17.4,
-          "rank": 63
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 22,
-          "rank": 60
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 27.1,
-          "rank": 49
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 21,
-          "rank": 57
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 61
-    },
-    {
-      "full_name": "aAAaqwq/AGI-Super-Team",
-      "total_heat": 271.9,
-      "weeks_ranked": 0,
-      "best_rank": 43,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 33.9,
-          "rank": 59
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 26.7,
-          "rank": 61
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 28.4,
-          "rank": 48
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 10.2,
-          "rank": 83
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 22.6,
-          "rank": 60
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 29.1,
-          "rank": 49
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 18.6,
-          "rank": 63
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 36.1,
-          "rank": 43
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 28.6,
-          "rank": 49
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 19.9,
-          "rank": 61
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 17.8,
-          "rank": 60
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 62
-    },
-    {
-      "full_name": "ljx-chase/research-field-onboarding",
-      "total_heat": 267.1,
-      "weeks_ranked": 0,
-      "best_rank": 18,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 65.9,
-          "rank": 18
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 39,
-          "rank": 31
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 15.7,
-          "rank": 79
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 33.8,
-          "rank": 40
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 30,
-          "rank": 50
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 16.1,
-          "rank": 68
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 3.8,
-          "rank": 88
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 3.8,
-          "rank": 82
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 16.8,
-          "rank": 64
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 26.8,
-          "rank": 51
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 3.8,
-          "rank": 88
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 11.6,
-          "rank": 75
-        }
-      ],
-      "last_end": "2026-11-30",
       "current_rank": 63
     },
     {
       "full_name": "webkubor/kyvault",
-      "total_heat": 266.3,
+      "total_heat": 272.8,
       "weeks_ranked": 0,
       "best_rank": 33,
       "current_streak": 0,
@@ -4970,14 +5265,19 @@
           "week": "2026-11-23",
           "heat_score": 15.8,
           "rank": 63
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 6.5,
+          "rank": 77
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 64
     },
     {
       "full_name": "weilun88313/B2B-Playbook",
-      "total_heat": 265.3,
+      "total_heat": 269.8,
       "weeks_ranked": 0,
       "best_rank": 29,
       "current_streak": 0,
@@ -5041,217 +5341,19 @@
           "week": "2026-11-23",
           "heat_score": 16.8,
           "rank": 61
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 4.5,
+          "rank": 82
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 65
     },
     {
-      "full_name": "cdeust/Cortex",
-      "total_heat": 245.5,
-      "weeks_ranked": 0,
-      "best_rank": 46,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 27.9,
-          "rank": 67
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 22.7,
-          "rank": 68
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 14.6,
-          "rank": 77
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 19.5,
-          "rank": 63
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 28.3,
-          "rank": 53
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 20.3,
-          "rank": 61
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 28.6,
-          "rank": 53
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 16.2,
-          "rank": 66
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 26.3,
-          "rank": 54
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 29.2,
-          "rank": 46
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 11.9,
-          "rank": 74
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 66
-    },
-    {
-      "full_name": "orziz/odai",
-      "total_heat": 243.4,
-      "weeks_ranked": 0,
-      "best_rank": 35,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 28.2,
-          "rank": 66
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 33.3,
-          "rank": 37
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 30.9,
-          "rank": 53
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 10.6,
-          "rank": 84
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 4.1,
-          "rank": 92
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 22.7,
-          "rank": 59
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 12.3,
-          "rank": 77
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 14.4,
-          "rank": 73
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 40.4,
-          "rank": 35
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 26.7,
-          "rank": 53
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 11.1,
-          "rank": 82
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 8.7,
-          "rank": 83
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 67
-    },
-    {
-      "full_name": "constellation-works/orbit",
-      "total_heat": 233.1,
-      "weeks_ranked": 0,
-      "best_rank": 44,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 21.4,
-          "rank": 73
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 16.7,
-          "rank": 76
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 13.3,
-          "rank": 79
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 29,
-          "rank": 52
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 13.5,
-          "rank": 73
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 21.1,
-          "rank": 59
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 33.2,
-          "rank": 47
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 13.7,
-          "rank": 71
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 26.8,
-          "rank": 52
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 30.5,
-          "rank": 44
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 13.9,
-          "rank": 70
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 68
-    },
-    {
       "full_name": "mini-yifan/open-source-video-gen-skill",
-      "total_heat": 229.3,
+      "total_heat": 256.1,
       "weeks_ranked": 0,
       "best_rank": 43,
       "current_streak": 0,
@@ -5315,14 +5417,19 @@
           "week": "2026-11-23",
           "heat_score": 13.8,
           "rank": 71
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 26.8,
+          "rank": 46
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 69
+      "last_end": "2026-12-07",
+      "current_rank": 66
     },
     {
       "full_name": "lovstudio/skills",
-      "total_heat": 228.7,
+      "total_heat": 255.2,
       "weeks_ranked": 0,
       "best_rank": 43,
       "current_streak": 0,
@@ -5386,14 +5493,90 @@
           "week": "2026-11-23",
           "heat_score": 14.9,
           "rank": 68
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 26.5,
+          "rank": 47
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 70
+      "last_end": "2026-12-07",
+      "current_rank": 67
+    },
+    {
+      "full_name": "cdeust/Cortex",
+      "total_heat": 254.7,
+      "weeks_ranked": 0,
+      "best_rank": 46,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 27.9,
+          "rank": 67
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 22.7,
+          "rank": 68
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 14.6,
+          "rank": 77
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 19.5,
+          "rank": 63
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 28.3,
+          "rank": 53
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 20.3,
+          "rank": 61
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 28.6,
+          "rank": 53
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 16.2,
+          "rank": 66
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 26.3,
+          "rank": 54
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 29.2,
+          "rank": 46
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 11.9,
+          "rank": 74
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 9.2,
+          "rank": 74
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 68
     },
     {
       "full_name": "Nagarjuna2997/ios-agent-skill",
-      "total_heat": 225.1,
+      "total_heat": 248,
       "weeks_ranked": 0,
       "best_rank": 50,
       "current_streak": 0,
@@ -5452,14 +5635,242 @@
           "week": "2026-11-23",
           "heat_score": 24.1,
           "rank": 50
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 22.9,
+          "rank": 53
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
+      "current_rank": 69
+    },
+    {
+      "full_name": "orziz/odai",
+      "total_heat": 247.6,
+      "weeks_ranked": 0,
+      "best_rank": 35,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 28.2,
+          "rank": 66
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 33.3,
+          "rank": 37
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 30.9,
+          "rank": 53
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 10.6,
+          "rank": 84
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 4.1,
+          "rank": 92
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 22.7,
+          "rank": 59
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 12.3,
+          "rank": 77
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 14.4,
+          "rank": 73
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 40.4,
+          "rank": 35
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 26.7,
+          "rank": 53
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 11.1,
+          "rank": 82
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 8.7,
+          "rank": 83
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 4.2,
+          "rank": 83
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 70
+    },
+    {
+      "full_name": "constellation-works/orbit",
+      "total_heat": 247,
+      "weeks_ranked": 0,
+      "best_rank": 44,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 21.4,
+          "rank": 73
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 16.7,
+          "rank": 76
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 13.3,
+          "rank": 79
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 29,
+          "rank": 52
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 13.5,
+          "rank": 73
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 21.1,
+          "rank": 59
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 33.2,
+          "rank": 47
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 13.7,
+          "rank": 71
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 26.8,
+          "rank": 52
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 30.5,
+          "rank": 44
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 13.9,
+          "rank": 70
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 13.9,
+          "rank": 65
+        }
+      ],
+      "last_end": "2026-12-07",
       "current_rank": 71
     },
     {
+      "full_name": "smith-horn/skillsmith",
+      "total_heat": 244,
+      "weeks_ranked": 0,
+      "best_rank": 48,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 18.8,
+          "rank": 78
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 18.8,
+          "rank": 50
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 18.8,
+          "rank": 73
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 18.8,
+          "rank": 68
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 18.8,
+          "rank": 66
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 18.8,
+          "rank": 64
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 18.8,
+          "rank": 63
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 25.2,
+          "rank": 57
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 12.7,
+          "rank": 74
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 13.9,
+          "rank": 75
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 18.2,
+          "rank": 65
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 15.9,
+          "rank": 62
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 26.5,
+          "rank": 48
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 72
+    },
+    {
       "full_name": "TsCarpe/claude-sdlc-skills",
-      "total_heat": 222.5,
+      "total_heat": 234.6,
       "weeks_ranked": 0,
       "best_rank": 42,
       "current_streak": 0,
@@ -5518,14 +5929,186 @@
           "week": "2026-11-23",
           "heat_score": 22,
           "rank": 56
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 12.1,
+          "rank": 71
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 72
+      "last_end": "2026-12-07",
+      "current_rank": 73
+    },
+    {
+      "full_name": "kesslernity/awesome-copilot-cowork-skills",
+      "total_heat": 230.9,
+      "weeks_ranked": 0,
+      "best_rank": 47,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 13.4,
+          "rank": 91
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 10.6,
+          "rank": 87
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 22.3,
+          "rank": 56
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 21.8,
+          "rank": 60
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 20.9,
+          "rank": 61
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 23.8,
+          "rank": 55
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 3.2,
+          "rank": 85
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 30.7,
+          "rank": 47
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 11.5,
+          "rank": 81
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 25.3,
+          "rank": 52
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 24.2,
+          "rank": 49
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 23.2,
+          "rank": 52
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 74
+    },
+    {
+      "full_name": "JellyBrick/korean-prose-skill",
+      "total_heat": 225.1,
+      "weeks_ranked": 0,
+      "best_rank": 14,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-08-10",
+          "heat_score": 35.5,
+          "rank": 14
+        },
+        {
+          "week": "2026-08-17",
+          "heat_score": 12.7,
+          "rank": 22
+        },
+        {
+          "week": "2026-08-24",
+          "heat_score": 8.3,
+          "rank": 25
+        },
+        {
+          "week": "2026-08-31",
+          "heat_score": 2.6,
+          "rank": 25
+        },
+        {
+          "week": "2026-09-07",
+          "heat_score": 5.7,
+          "rank": 95
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 2.6,
+          "rank": 65
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 2.6,
+          "rank": 97
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 2.6,
+          "rank": 95
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 2.6,
+          "rank": 96
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 2.6,
+          "rank": 91
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 25.4,
+          "rank": 53
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 16.2,
+          "rank": 69
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 8.3,
+          "rank": 79
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 2.9,
+          "rank": 92
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 58.5,
+          "rank": 24
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 20.3,
+          "rank": 58
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 15.7,
+          "rank": 64
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 75
     },
     {
       "full_name": "kazukinagata/shinkoku",
-      "total_heat": 217.6,
+      "total_heat": 222.7,
       "weeks_ranked": 0,
       "best_rank": 23,
       "current_streak": 0,
@@ -5614,242 +6197,19 @@
           "week": "2026-11-23",
           "heat_score": 5.1,
           "rank": 85
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 73
-    },
-    {
-      "full_name": "smith-horn/skillsmith",
-      "total_heat": 217.5,
-      "weeks_ranked": 0,
-      "best_rank": 50,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 18.8,
-          "rank": 78
         },
         {
-          "week": "2026-09-14",
-          "heat_score": 18.8,
-          "rank": 50
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 18.8,
-          "rank": 73
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 18.8,
-          "rank": 68
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 18.8,
-          "rank": 66
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 18.8,
-          "rank": 64
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 18.8,
-          "rank": 63
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 25.2,
-          "rank": 57
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 12.7,
-          "rank": 74
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 13.9,
-          "rank": 75
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 18.2,
-          "rank": 65
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 15.9,
-          "rank": 62
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 74
-    },
-    {
-      "full_name": "JellyBrick/korean-prose-skill",
-      "total_heat": 209.4,
-      "weeks_ranked": 0,
-      "best_rank": 14,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-08-10",
-          "heat_score": 35.5,
-          "rank": 14
-        },
-        {
-          "week": "2026-08-17",
-          "heat_score": 12.7,
-          "rank": 22
-        },
-        {
-          "week": "2026-08-24",
-          "heat_score": 8.3,
-          "rank": 25
-        },
-        {
-          "week": "2026-08-31",
-          "heat_score": 2.6,
-          "rank": 25
-        },
-        {
-          "week": "2026-09-07",
-          "heat_score": 5.7,
-          "rank": 95
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 2.6,
-          "rank": 65
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 2.6,
-          "rank": 97
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 2.6,
-          "rank": 95
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 2.6,
-          "rank": 96
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 2.6,
-          "rank": 91
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 25.4,
-          "rank": 53
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 16.2,
-          "rank": 69
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 8.3,
-          "rank": 79
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 2.9,
-          "rank": 92
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 58.5,
-          "rank": 24
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 20.3,
-          "rank": 58
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 75
-    },
-    {
-      "full_name": "kesslernity/awesome-copilot-cowork-skills",
-      "total_heat": 207.7,
-      "weeks_ranked": 0,
-      "best_rank": 47,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 13.4,
-          "rank": 91
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 10.6,
-          "rank": 87
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 22.3,
-          "rank": 56
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 21.8,
-          "rank": 60
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 20.9,
-          "rank": 61
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 23.8,
-          "rank": 55
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 3.2,
-          "rank": 85
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 30.7,
-          "rank": 47
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 11.5,
+          "week": "2026-11-30",
+          "heat_score": 5.1,
           "rank": 81
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 25.3,
-          "rank": 52
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 24.2,
-          "rank": 49
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 76
     },
     {
       "full_name": "aks129/HealthClawGuardrails",
-      "total_heat": 196.9,
+      "total_heat": 209,
       "weeks_ranked": 0,
       "best_rank": 49,
       "current_streak": 0,
@@ -5913,14 +6273,19 @@
           "week": "2026-11-23",
           "heat_score": 15.5,
           "rank": 65
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 12.1,
+          "rank": 70
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 77
     },
     {
       "full_name": "maoyadongsh/siq-agent-security",
-      "total_heat": 192,
+      "total_heat": 195.4,
       "weeks_ranked": 0,
       "best_rank": 22,
       "current_streak": 0,
@@ -5979,14 +6344,50 @@
           "week": "2026-11-23",
           "heat_score": 11.2,
           "rank": 76
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 3.4,
+          "rank": 87
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 78
     },
     {
+      "full_name": "antfu/skills",
+      "total_heat": 192.4,
+      "weeks_ranked": 0,
+      "best_rank": 29,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-11-09",
+          "heat_score": 50.4,
+          "rank": 31
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 53.1,
+          "rank": 31
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 41.6,
+          "rank": 34
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 47.3,
+          "rank": 29
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 79
+    },
+    {
       "full_name": "Syh1906/openai-compatible-imagegen",
-      "total_heat": 187.3,
+      "total_heat": 190.9,
       "weeks_ranked": 0,
       "best_rank": 53,
       "current_streak": 0,
@@ -6050,14 +6451,19 @@
           "week": "2026-11-23",
           "heat_score": 3.6,
           "rank": 89
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 3.6,
+          "rank": 86
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 79
+      "last_end": "2026-12-07",
+      "current_rank": 80
     },
     {
       "full_name": "deancourse/claude-code-docker-container",
-      "total_heat": 172.4,
+      "total_heat": 178.7,
       "weeks_ranked": 0,
       "best_rank": 41,
       "current_streak": 0,
@@ -6121,14 +6527,19 @@
           "week": "2026-11-23",
           "heat_score": 5.7,
           "rank": 84
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 6.3,
+          "rank": 78
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 80
+      "last_end": "2026-12-07",
+      "current_rank": 81
     },
     {
       "full_name": "allagentsdev/allagents",
-      "total_heat": 164.5,
+      "total_heat": 176.4,
       "weeks_ranked": 0,
       "best_rank": 54,
       "current_streak": 0,
@@ -6187,14 +6598,19 @@
           "week": "2026-11-23",
           "heat_score": 9.2,
           "rank": 82
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 11.9,
+          "rank": 72
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 81
+      "last_end": "2026-12-07",
+      "current_rank": 82
     },
     {
       "full_name": "momentic-ai/skills",
-      "total_heat": 157.5,
+      "total_heat": 175.1,
       "weeks_ranked": 0,
       "best_rank": 51,
       "current_streak": 0,
@@ -6253,14 +6669,19 @@
           "week": "2026-11-23",
           "heat_score": 24,
           "rank": 51
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 17.6,
+          "rank": 61
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 82
+      "last_end": "2026-12-07",
+      "current_rank": 83
     },
     {
       "full_name": "vmware-skills/VMware-Monitor",
-      "total_heat": 149.6,
+      "total_heat": 155.7,
       "weeks_ranked": 0,
       "best_rank": 52,
       "current_streak": 0,
@@ -6319,111 +6740,19 @@
           "week": "2026-11-23",
           "heat_score": 10.4,
           "rank": 79
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 83
-    },
-    {
-      "full_name": "antfu/skills",
-      "total_heat": 145.1,
-      "weeks_ranked": 0,
-      "best_rank": 31,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-11-09",
-          "heat_score": 50.4,
-          "rank": 31
         },
         {
-          "week": "2026-11-16",
-          "heat_score": 53.1,
-          "rank": 31
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 41.6,
-          "rank": 34
+          "week": "2026-11-30",
+          "heat_score": 6.1,
+          "rank": 80
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 84
     },
     {
-      "full_name": "bostonaholic/team",
-      "total_heat": 140.3,
-      "weeks_ranked": 0,
-      "best_rank": 55,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 17.2,
-          "rank": 79
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 15.9,
-          "rank": 55
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 15.9,
-          "rank": 77
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 15.3,
-          "rank": 74
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 14.1,
-          "rank": 76
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 2.2,
-          "rank": 94
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 12.8,
-          "rank": 75
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 9.6,
-          "rank": 77
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 6.6,
-          "rank": 81
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 14.6,
-          "rank": 71
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 13.9,
-          "rank": 73
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 2.2,
-          "rank": 95
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 85
-    },
-    {
       "full_name": "fabricioctelles/jump-skills",
-      "total_heat": 138.3,
+      "total_heat": 144.8,
       "weeks_ranked": 0,
       "best_rank": 58,
       "current_streak": 0,
@@ -6487,10 +6816,127 @@
           "week": "2026-11-23",
           "heat_score": 10.8,
           "rank": 78
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 6.5,
+          "rank": 76
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
+      "current_rank": 85
+    },
+    {
+      "full_name": "bostonaholic/team",
+      "total_heat": 142.5,
+      "weeks_ranked": 0,
+      "best_rank": 55,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 17.2,
+          "rank": 79
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 15.9,
+          "rank": 55
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 15.9,
+          "rank": 77
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 15.3,
+          "rank": 74
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 14.1,
+          "rank": 76
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 2.2,
+          "rank": 94
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 12.8,
+          "rank": 75
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 9.6,
+          "rank": 77
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 6.6,
+          "rank": 81
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 14.6,
+          "rank": 71
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 13.9,
+          "rank": 73
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 2.2,
+          "rank": 95
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 2.2,
+          "rank": 94
+        }
+      ],
+      "last_end": "2026-12-07",
       "current_rank": 86
+    },
+    {
+      "full_name": "code-yeongyu/omowright",
+      "total_heat": 139.6,
+      "weeks_ranked": 0,
+      "best_rank": 41,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-11-02",
+          "heat_score": 37.3,
+          "rank": 41
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 32,
+          "rank": 46
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 23.3,
+          "rank": 57
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 22.2,
+          "rank": 54
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 24.8,
+          "rank": 51
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 87
     },
     {
       "full_name": "hraness/wordcell",
@@ -6541,42 +6987,11 @@
         }
       ],
       "last_end": "2026-11-02",
-      "current_rank": 87
-    },
-    {
-      "full_name": "code-yeongyu/omowright",
-      "total_heat": 114.8,
-      "weeks_ranked": 0,
-      "best_rank": 41,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-11-02",
-          "heat_score": 37.3,
-          "rank": 41
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 32,
-          "rank": 46
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 23.3,
-          "rank": 57
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 22.2,
-          "rank": 54
-        }
-      ],
-      "last_end": "2026-11-30",
       "current_rank": 88
     },
     {
       "full_name": "moonrunnerkc/tracemantle",
-      "total_heat": 112.2,
+      "total_heat": 115,
       "weeks_ranked": 0,
       "best_rank": 64,
       "current_streak": 0,
@@ -6640,14 +7055,45 @@
           "week": "2026-11-23",
           "heat_score": 15.3,
           "rank": 66
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 2.8,
+          "rank": 90
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 89
     },
     {
+      "full_name": "todoist/todoist-cli",
+      "total_heat": 114.3,
+      "weeks_ranked": 0,
+      "best_rank": 35,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-11-16",
+          "heat_score": 39.9,
+          "rank": 39
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 31,
+          "rank": 44
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 43.4,
+          "rank": 35
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 90
+    },
+    {
       "full_name": "YiShu5/claude-skills",
-      "total_heat": 104.5,
+      "total_heat": 108.6,
       "weeks_ranked": 0,
       "best_rank": 52,
       "current_streak": 0,
@@ -6706,14 +7152,19 @@
           "week": "2026-11-23",
           "heat_score": 4.1,
           "rank": 87
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 4.1,
+          "rank": 84
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 90
+      "last_end": "2026-12-07",
+      "current_rank": 91
     },
     {
       "full_name": "preset-io/agent-skills",
-      "total_heat": 93.7,
+      "total_heat": 96.1,
       "weeks_ranked": 0,
       "best_rank": 61,
       "current_streak": 0,
@@ -6777,14 +7228,19 @@
           "week": "2026-11-23",
           "heat_score": 14.7,
           "rank": 69
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 2.4,
+          "rank": 92
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 91
+      "last_end": "2026-12-07",
+      "current_rank": 92
     },
     {
       "full_name": "Soushi888/holochain-agent-skills",
-      "total_heat": 89.6,
+      "total_heat": 95.8,
       "weeks_ranked": 0,
       "best_rank": 60,
       "current_streak": 0,
@@ -6848,14 +7304,95 @@
           "week": "2026-11-23",
           "heat_score": 2.8,
           "rank": 92
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 6.2,
+          "rank": 79
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 92
+      "last_end": "2026-12-07",
+      "current_rank": 93
+    },
+    {
+      "full_name": "renky1025/agent-skills",
+      "total_heat": 90,
+      "weeks_ranked": 0,
+      "best_rank": 57,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 16.4,
+          "rank": 85
+        },
+        {
+          "week": "2026-09-14",
+          "heat_score": 2.2,
+          "rank": 66
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 5.1,
+          "rank": 92
+        },
+        {
+          "week": "2026-09-28",
+          "heat_score": 2.1,
+          "rank": 99
+        },
+        {
+          "week": "2026-10-05",
+          "heat_score": 12.9,
+          "rank": 78
+        },
+        {
+          "week": "2026-10-12",
+          "heat_score": 2.2,
+          "rank": 95
+        },
+        {
+          "week": "2026-10-19",
+          "heat_score": 2.2,
+          "rank": 95
+        },
+        {
+          "week": "2026-10-26",
+          "heat_score": 2.2,
+          "rank": 94
+        },
+        {
+          "week": "2026-11-02",
+          "heat_score": 2.2,
+          "rank": 94
+        },
+        {
+          "week": "2026-11-09",
+          "heat_score": 2.2,
+          "rank": 95
+        },
+        {
+          "week": "2026-11-16",
+          "heat_score": 10.5,
+          "rank": 83
+        },
+        {
+          "week": "2026-11-23",
+          "heat_score": 10,
+          "rank": 81
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 19.8,
+          "rank": 57
+        }
+      ],
+      "last_end": "2026-12-07",
+      "current_rank": 94
     },
     {
       "full_name": "timwukp/agent-skills-best-practice",
-      "total_heat": 86.4,
+      "total_heat": 88.8,
       "weeks_ranked": 0,
       "best_rank": 57,
       "current_streak": 0,
@@ -6919,108 +7456,21 @@
           "week": "2026-11-23",
           "heat_score": 10.1,
           "rank": 80
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 2.4,
+          "rank": 93
         }
       ],
-      "last_end": "2026-11-30",
-      "current_rank": 93
-    },
-    {
-      "full_name": "todoist/todoist-cli",
-      "total_heat": 70.9,
-      "weeks_ranked": 0,
-      "best_rank": 39,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-11-16",
-          "heat_score": 39.9,
-          "rank": 39
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 31,
-          "rank": 44
-        }
-      ],
-      "last_end": "2026-11-30",
-      "current_rank": 94
-    },
-    {
-      "full_name": "renky1025/agent-skills",
-      "total_heat": 70.2,
-      "weeks_ranked": 0,
-      "best_rank": 66,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 16.4,
-          "rank": 85
-        },
-        {
-          "week": "2026-09-14",
-          "heat_score": 2.2,
-          "rank": 66
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 5.1,
-          "rank": 92
-        },
-        {
-          "week": "2026-09-28",
-          "heat_score": 2.1,
-          "rank": 99
-        },
-        {
-          "week": "2026-10-05",
-          "heat_score": 12.9,
-          "rank": 78
-        },
-        {
-          "week": "2026-10-12",
-          "heat_score": 2.2,
-          "rank": 95
-        },
-        {
-          "week": "2026-10-19",
-          "heat_score": 2.2,
-          "rank": 95
-        },
-        {
-          "week": "2026-10-26",
-          "heat_score": 2.2,
-          "rank": 94
-        },
-        {
-          "week": "2026-11-02",
-          "heat_score": 2.2,
-          "rank": 94
-        },
-        {
-          "week": "2026-11-09",
-          "heat_score": 2.2,
-          "rank": 95
-        },
-        {
-          "week": "2026-11-16",
-          "heat_score": 10.5,
-          "rank": 83
-        },
-        {
-          "week": "2026-11-23",
-          "heat_score": 10,
-          "rank": 81
-        }
-      ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 95
     },
     {
       "full_name": "Hanyuyuan6/remote-gpu-trainer",
-      "total_heat": 67.9,
+      "total_heat": 80.2,
       "weeks_ranked": 0,
-      "best_rank": 79,
+      "best_rank": 69,
       "current_streak": 0,
       "weekly_scores": [
         {
@@ -7077,14 +7527,19 @@
           "week": "2026-11-23",
           "heat_score": 3.3,
           "rank": 90
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 12.3,
+          "rank": 69
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 96
     },
     {
       "full_name": "wei18/apple-dev-skills",
-      "total_heat": 58.7,
+      "total_heat": 70.3,
       "weeks_ranked": 0,
       "best_rank": 62,
       "current_streak": 0,
@@ -7148,35 +7603,19 @@
           "week": "2026-11-23",
           "heat_score": 2.6,
           "rank": 93
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 11.6,
+          "rank": 73
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 97
     },
     {
-      "full_name": "axelfreeman/marketing-mindset",
-      "total_heat": 56.9,
-      "weeks_ranked": 0,
-      "best_rank": 49,
-      "current_streak": 0,
-      "weekly_scores": [
-        {
-          "week": "2026-09-07",
-          "heat_score": 39.3,
-          "rank": 49
-        },
-        {
-          "week": "2026-09-21",
-          "heat_score": 17.6,
-          "rank": 75
-        }
-      ],
-      "last_end": "2026-09-28",
-      "current_rank": 98
-    },
-    {
       "full_name": "rindag-devs/hull",
-      "total_heat": 55.1,
+      "total_heat": 58.1,
       "weeks_ranked": 0,
       "best_rank": 78,
       "current_streak": 0,
@@ -7235,14 +7674,40 @@
           "week": "2026-11-23",
           "heat_score": 3,
           "rank": 91
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 3,
+          "rank": 89
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
+      "current_rank": 98
+    },
+    {
+      "full_name": "axelfreeman/marketing-mindset",
+      "total_heat": 56.9,
+      "weeks_ranked": 0,
+      "best_rank": 49,
+      "current_streak": 0,
+      "weekly_scores": [
+        {
+          "week": "2026-09-07",
+          "heat_score": 39.3,
+          "rank": 49
+        },
+        {
+          "week": "2026-09-21",
+          "heat_score": 17.6,
+          "rank": 75
+        }
+      ],
+      "last_end": "2026-09-28",
       "current_rank": 99
     },
     {
       "full_name": "yarrasys/yarramate",
-      "total_heat": 40.3,
+      "total_heat": 42.5,
       "weeks_ranked": 0,
       "best_rank": 86,
       "current_streak": 0,
@@ -7301,9 +7766,14 @@
           "week": "2026-11-23",
           "heat_score": 2.2,
           "rank": 96
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 2.2,
+          "rank": 95
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 100
     },
     {
@@ -7339,7 +7809,7 @@
     },
     {
       "full_name": "girish6055/NanoBanana-PPT-Skills",
-      "total_heat": 35.4,
+      "total_heat": 37.8,
       "weeks_ranked": 0,
       "best_rank": 84,
       "current_streak": 0,
@@ -7398,9 +7868,14 @@
           "week": "2026-11-23",
           "heat_score": 2.4,
           "rank": 94
+        },
+        {
+          "week": "2026-11-30",
+          "heat_score": 2.4,
+          "rank": 91
         }
       ],
-      "last_end": "2026-11-30",
+      "last_end": "2026-12-07",
       "current_rank": 102
     },
     {
