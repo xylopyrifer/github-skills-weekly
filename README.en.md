@@ -2,24 +2,13 @@
 
 [中文](README.md) · **English** · [Visit the website](https://xylopyrifer.github.io/github-skills-weekly/)
 
-Discover trending AI Agent Skills on GitHub, understand what they do, and find tools by capability.
+Discover trending AI agent skills on GitHub and find tools by what they do.
 
 ## Features
 
-- Chinese and English interfaces, five recent weekly rankings and cumulative leaders.
-- Practical capability descriptions, stars, forks, weekly growth and rank changes.
-- Search names, descriptions and tags; sort by heat, stars, update time or name.
-- Sign in on GitHub to choose existing tags or submit custom tags through “Other”.
-
-## Updates and tags
-
-Data collection starts daily at **00:00 UTC / 08:00 Beijing time**. Monday runs settle the previous week. GitHub scheduling may be delayed; actual collection times are displayed.
-
-Custom tags become public after submission and successful publication, before review. Weekly review retains tags that match a project's capabilities, or whose previous-week distinct supporters **exceed one third of estimated repository visitors, with a minimum of 5 accounts**. Unrelated tags are removed; unavailable evidence defers a decision. Each account counts once, and a new submission replaces its previous selections. Submit up to five custom tags, 2–32 characters each. Custom labels retain their original text in both interface languages.
-
-System classifications, community submissions and review decisions are stored separately and combined for display. Accepted tags persist on their project even after withdrawal of the original submission; rejection records prevent reappearance during synchronization. Fixed capability tags continue to update automatically. Semantic weekly review runs through this project's Codex automation; forks must configure their own review task.
-
-Earlier weeks use GitHub historical records; subsequent weeks use ongoing collections. All weeks share one leaderboard, continuous rank changes and cumulative scores. Source metadata is retained internally. Latest week shows the current in-progress week with its collection cutoff and refreshes daily. Sunday remains in progress; a successful Monday collection settles the previous week. Only settled weeks count toward cumulative scores. Current metadata and the in-progress ranking are overwritten daily; completed rankings are retained and boundary snapshots are kept for about eight weeks.
+- Browse weekly, newly listed, and all-time rankings. Compare stars, forks, and rank changes.
+- Search by project name, description, or capability tag.
+- Sign in with GitHub to submit project tags.
 
 ## Run locally
 
@@ -30,10 +19,8 @@ npm ci
 npm run dev
 ```
 
-Use `npm test` to validate changes and `npm run build` to generate `dist/` for GitHub Pages or a static web server.
-
-Deployment, scoring and maintenance details: [English developer guide](docs/DEVELOPMENT.en.md) · [中文开发文档](docs/DEVELOPMENT.zh.md) · [Tag review](docs/TAG-REVIEW.md). Automated publishing remains in `.github/workflows/`; daily use requires no manual deployment.
+Run `npm test` for tests and `npm run build` to generate the static site in `dist/`. See the [developer guide](docs/DEVELOPMENT.en.md) for deployment.
 
 ## License
 
-© 2026 **若蘅 Xylopyrifer** · [MIT License](LICENSE). Use, modify, distribute and commercialize while retaining copyright and license notices. Listed third-party projects keep their own licenses.
+© 2026 **若蘅 Xylopyrifer** · [MIT License](LICENSE). Listed projects retain their own licenses.
