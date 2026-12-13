@@ -714,19 +714,19 @@
     {
       "start": "2026-12-07",
       "end": "2026-12-14",
-      "updated_at": "2026-12-12T13:29:41.506Z",
+      "updated_at": "2026-12-13T11:25:31.262Z",
       "repositories": [
         {
           "full_name": "pbakaus/impeccable",
           "name": "impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
           "language": "Rust",
-          "stars": 125643,
-          "forks": 7644,
+          "stars": 125946,
+          "forks": 7673,
           "created_at": "2025-11-16T01:52:04Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:42.732Z",
-          "pushed_at": "2026-12-12T11:14:41Z",
+          "last_updated": "2026-12-13T11:25:32.200Z",
+          "pushed_at": "2026-12-13T11:09:13Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -766,12 +766,12 @@
           "name": "diagram-design",
           "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 81654,
-          "forks": 5618,
+          "stars": 81815,
+          "forks": 5641,
           "created_at": "2026-04-16T18:01:16Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:29:43.472Z",
-          "pushed_at": "2026-12-11T23:36:22Z",
+          "last_updated": "2026-12-13T11:25:32.886Z",
+          "pushed_at": "2026-12-13T06:02:41Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -835,12 +835,12 @@
           "name": "ccusage",
           "description": "npx ccusage",
           "language": "Rust",
-          "stars": 19852,
-          "forks": 973,
+          "stars": 19861,
+          "forks": 972,
           "created_at": "2025-05-29T16:56:50Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:29:44.267Z",
-          "pushed_at": "2026-12-12T09:51:30Z",
+          "last_updated": "2026-12-13T11:25:33.617Z",
+          "pushed_at": "2026-12-13T09:47:07Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -873,12 +873,12 @@
           "name": "pstack",
           "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
           "language": "TypeScript",
-          "stars": 6951,
-          "forks": 507,
+          "stars": 7079,
+          "forks": 516,
           "created_at": "2026-05-27T02:30:34Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:45.861Z",
-          "pushed_at": "2026-12-12T05:20:12Z",
+          "last_updated": "2026-12-13T11:25:34.252Z",
+          "pushed_at": "2026-12-13T05:16:13Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -928,12 +928,12 @@
           "name": "AutoRAG",
           "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
           "language": "TypeScript",
-          "stars": 6680,
-          "forks": 582,
+          "stars": 6810,
+          "forks": 591,
           "created_at": "2024-01-10T12:25:00Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:45.096Z",
-          "pushed_at": "2026-12-12T07:06:45Z",
+          "last_updated": "2026-12-13T11:25:34.944Z",
+          "pushed_at": "2026-12-13T09:33:19Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -974,11 +974,11 @@
           "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
           "language": "Python",
           "stars": 4510,
-          "forks": 505,
+          "forks": 509,
           "created_at": "2023-03-24T16:25:01Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:29:46.740Z",
-          "pushed_at": "2026-12-12T13:26:41Z",
+          "last_updated": "2026-12-13T11:25:35.648Z",
+          "pushed_at": "2026-12-13T11:00:31Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1039,8 +1039,8 @@
           "forks": 7,
           "created_at": "2026-11-03T09:46:49Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:49.928Z",
-          "pushed_at": "2026-12-09T02:48:26Z",
+          "last_updated": "2026-12-13T11:25:38.507Z",
+          "pushed_at": "2026-12-13T02:41:54Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1123,11 +1123,11 @@
           "name": "skills",
           "description": "AI Agent Skills for content creators — install via npx skills add",
           "language": "Python",
-          "stars": 366,
+          "stars": 367,
           "forks": 50,
           "created_at": "2026-05-25T02:31:37Z",
           "discovered_at": "2026-12-09T09:18:13.871Z",
-          "last_updated": "2026-12-12T13:29:50.798Z",
+          "last_updated": "2026-12-13T11:25:39.251Z",
           "pushed_at": "2026-12-09T09:18:33Z",
           "relevance": {
             "score": 90,
@@ -1175,12 +1175,12 @@
           "name": "music-skill",
           "description": "An Agent Skill that writes original instrumental music as editable notes, then performs, mixes and masters it on free sampled instruments (CC0 or free for any use) and synthesizers. MIDI, stems and game loops; no audio-generation model.",
           "language": "Python",
-          "stars": 348,
-          "forks": 42,
+          "stars": 351,
+          "forks": 43,
           "created_at": "2026-11-02T10:25:32Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:29:51.587Z",
-          "pushed_at": "2026-12-12T06:43:08Z",
+          "last_updated": "2026-12-13T11:25:39.957Z",
+          "pushed_at": "2026-12-12T17:43:48Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -1209,12 +1209,12 @@
           "name": "three.ws",
           "description": "Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed.",
           "language": "JavaScript",
-          "stars": 306,
+          "stars": 308,
           "forks": 85,
           "created_at": "2026-01-08T20:46:03Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:53.010Z",
-          "pushed_at": "2026-12-12T03:30:14Z",
+          "last_updated": "2026-12-13T11:25:41.122Z",
+          "pushed_at": "2026-12-12T20:33:05Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1272,10 +1272,10 @@
           "description": "Local-first skill management platform for AI coding agents: dual SQLite+Git persistence, semantic search, bandit-optimized suggestions, and MCP integration",
           "language": "Rust",
           "stars": 220,
-          "forks": 40,
+          "forks": 39,
           "created_at": "2026-01-13T22:33:32Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:54.092Z",
+          "last_updated": "2026-12-13T11:25:42.023Z",
           "pushed_at": "2026-12-12T04:51:39Z",
           "relevance": {
             "score": 90,
@@ -1333,7 +1333,7 @@
           "forks": 9,
           "created_at": "2026-10-02T10:48:45Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:55.202Z",
+          "last_updated": "2026-12-13T11:25:42.907Z",
           "pushed_at": "2026-12-09T11:20:47Z",
           "relevance": {
             "score": 75,
@@ -1378,8 +1378,8 @@
           "forks": 9,
           "created_at": "2025-03-18T13:11:56Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:56.077Z",
-          "pushed_at": "2026-12-12T13:29:37Z",
+          "last_updated": "2026-12-13T11:25:43.703Z",
+          "pushed_at": "2026-12-13T02:58:46Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1422,56 +1422,16 @@
           ]
         },
         {
-          "full_name": "fei0810/bear-research-skills",
-          "name": "bear-research-skills",
-          "description": "我在学术科研工作中的一些思路和方法，以 Agent Skill 形式沉淀下来和你分享。by 熊言熊语",
-          "language": "Python",
-          "stars": 73,
-          "forks": 16,
-          "created_at": "2026-06-13T13:10:02Z",
-          "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:56.859Z",
-          "pushed_at": "2026-12-12T01:02:55Z",
-          "relevance": {
-            "score": 90,
-            "evidence": [
-              "skill-file",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/bear-counter/SKILL.md",
-              "skills/bear-map/SKILL.md",
-              "skills/bear-onboard/SKILL.md",
-              "skills/bear-paper-evolve/SKILL.md",
-              "skills/bear-propose/SKILL.md",
-              "skills/bear-review/SKILL.md",
-              "skills/bear-scoop/SKILL.md",
-              "skills/bear-support/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "subclip-app/community-video-editing-skills",
           "name": "community-video-editing-skills",
           "description": "The largest free directory of video editing skills for AI agents: Claude Code, Codex, Cursor and Subclip. Looping previews, one command install, open to submissions.",
           "language": "Python",
-          "stars": 67,
+          "stars": 78,
           "forks": 7,
           "created_at": "2026-11-22T20:15:50Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:29:57.720Z",
-          "pushed_at": "2026-12-12T06:07:49Z",
+          "last_updated": "2026-12-13T11:25:45.848Z",
+          "pushed_at": "2026-12-13T03:09:36Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -1510,6 +1470,46 @@
           ]
         },
         {
+          "full_name": "fei0810/bear-research-skills",
+          "name": "bear-research-skills",
+          "description": "我在学术科研工作中的一些思路和方法，以 Agent Skill 形式沉淀下来和你分享。by 熊言熊语",
+          "language": "Python",
+          "stars": 73,
+          "forks": 16,
+          "created_at": "2026-06-13T13:10:02Z",
+          "discovered_at": "2026-12-07T05:56:27.287Z",
+          "last_updated": "2026-12-13T11:25:44.412Z",
+          "pushed_at": "2026-12-12T01:02:55Z",
+          "relevance": {
+            "score": 90,
+            "evidence": [
+              "skill-file",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/bear-counter/SKILL.md",
+              "skills/bear-map/SKILL.md",
+              "skills/bear-onboard/SKILL.md",
+              "skills/bear-paper-evolve/SKILL.md",
+              "skills/bear-propose/SKILL.md",
+              "skills/bear-review/SKILL.md",
+              "skills/bear-scoop/SKILL.md",
+              "skills/bear-support/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "research",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "loophalt/loophalt",
           "name": "loophalt",
           "description": "Loophalt — a lightweight static security scanner that catches hardcoded secrets, SQLi, XSS, command injection, path traversal, weak crypto and more across JS/TS, Python, Go and PHP.",
@@ -1518,8 +1518,8 @@
           "forks": 78,
           "created_at": "2026-10-16T09:35:19Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:29:59.438Z",
-          "pushed_at": "2026-12-12T13:26:39Z",
+          "last_updated": "2026-12-13T11:25:46.524Z",
+          "pushed_at": "2026-12-13T05:55:19Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1569,8 +1569,8 @@
           "forks": 5,
           "created_at": "2026-07-17T07:19:12Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:29:58.631Z",
-          "pushed_at": "2026-12-08T09:35:05Z",
+          "last_updated": "2026-12-13T11:25:47.244Z",
+          "pushed_at": "2026-12-12T15:07:41Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -1585,7 +1585,14 @@
             ],
             "structural": true
           },
-          "system_tags": []
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
         },
         {
           "full_name": "LilMGenius/show-me-the-env",
@@ -1596,8 +1603,8 @@
           "forks": 4,
           "created_at": "2026-03-15T07:45:24Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:00.210Z",
-          "pushed_at": "2026-12-12T13:21:31Z",
+          "last_updated": "2026-12-13T11:25:47.936Z",
+          "pushed_at": "2026-12-13T09:51:50Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1628,8 +1635,8 @@
           "forks": 2,
           "created_at": "2026-05-21T08:05:56Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:02.073Z",
-          "pushed_at": "2026-12-11T15:52:51Z",
+          "last_updated": "2026-12-13T11:25:48.793Z",
+          "pushed_at": "2026-12-13T05:20:47Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1668,7 +1675,7 @@
           "forks": 8,
           "created_at": "2026-06-14T09:50:48Z",
           "discovered_at": "2026-12-09T09:18:13.871Z",
-          "last_updated": "2026-12-12T13:30:01.085Z",
+          "last_updated": "2026-12-13T11:25:49.797Z",
           "pushed_at": "2026-12-10T08:22:10Z",
           "relevance": {
             "score": 75,
@@ -1704,7 +1711,7 @@
           "forks": 1,
           "created_at": "2026-04-10T14:24:02Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:03.003Z",
+          "last_updated": "2026-12-13T11:25:50.449Z",
           "pushed_at": "2026-12-10T21:27:47Z",
           "relevance": {
             "score": 95,
@@ -1737,7 +1744,7 @@
           "forks": 0,
           "created_at": "2026-04-13T09:16:24Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:04.032Z",
+          "last_updated": "2026-12-13T11:25:51.268Z",
           "pushed_at": "2026-12-08T10:08:39Z",
           "relevance": {
             "score": 85,
@@ -1777,7 +1784,7 @@
           "forks": 4,
           "created_at": "2026-10-18T08:34:16Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:05.307Z",
+          "last_updated": "2026-12-13T11:25:52.222Z",
           "pushed_at": "2026-12-08T06:30:44Z",
           "relevance": {
             "score": 75,
@@ -1834,10 +1841,10 @@
           "description": "",
           "language": "Python",
           "stars": 17,
-          "forks": 4,
+          "forks": 5,
           "created_at": "2026-04-29T09:12:13Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:06.239Z",
+          "last_updated": "2026-12-13T11:25:52.969Z",
           "pushed_at": "2026-12-07T05:58:42Z",
           "relevance": {
             "score": 95,
@@ -1870,7 +1877,7 @@
           "forks": 2,
           "created_at": "2026-05-16T11:18:24Z",
           "discovered_at": "2026-12-09T09:18:13.871Z",
-          "last_updated": "2026-12-12T13:30:08.384Z",
+          "last_updated": "2026-12-13T11:25:53.630Z",
           "pushed_at": "2026-12-09T09:17:36Z",
           "relevance": {
             "score": 65,
@@ -1913,8 +1920,8 @@
           "forks": 1,
           "created_at": "2026-11-30T17:33:11Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:07.333Z",
-          "pushed_at": "2026-12-11T10:04:48Z",
+          "last_updated": "2026-12-13T11:25:54.402Z",
+          "pushed_at": "2026-12-12T19:34:26Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1944,11 +1951,11 @@
           "description": "A coding agent built with Svelte, for your terminal and your browser. Bring your own model, live components in replies, shell commands, guardrails and skills.",
           "language": "TypeScript",
           "stars": 14,
-          "forks": 0,
+          "forks": 1,
           "created_at": "2026-12-05T15:21:17Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:09.310Z",
-          "pushed_at": "2026-12-12T13:11:50Z",
+          "last_updated": "2026-12-13T11:25:55.116Z",
+          "pushed_at": "2026-12-13T10:36:25Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1964,11 +1971,18 @@
               ".agents/skills/harness-evals/SKILL.md",
               ".agents/skills/subagent-prs/SKILL.md",
               ".agents/skills/svelte-effects/SKILL.md",
-              ".agents/skills/ui-check/SKILL.md"
+              ".agents/skills/test-cleanup/SKILL.md"
             ],
             "structural": true
           },
-          "system_tags": []
+          "system_tags": [
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
         },
         {
           "full_name": "qrcode-ai-com/qrcode-barcode-scanner-rust",
@@ -1979,8 +1993,8 @@
           "forks": 0,
           "created_at": "2026-01-03T00:31:03Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:10.203Z",
-          "pushed_at": "2026-12-12T13:12:43Z",
+          "last_updated": "2026-12-13T11:25:55.976Z",
+          "pushed_at": "2026-12-13T02:16:36Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2016,7 +2030,7 @@
           "forks": 5,
           "created_at": "2026-12-04T15:06:47Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:12.026Z",
+          "last_updated": "2026-12-13T11:25:56.745Z",
           "pushed_at": "2026-12-09T17:14:38Z",
           "relevance": {
             "score": 65,
@@ -2085,7 +2099,7 @@
           "forks": 0,
           "created_at": "2026-12-06T04:58:31Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:11.077Z",
+          "last_updated": "2026-12-13T11:25:57.403Z",
           "pushed_at": "2026-12-07T09:15:03Z",
           "relevance": {
             "score": 100,
@@ -2139,7 +2153,7 @@
           "forks": 6,
           "created_at": "2026-06-02T18:19:07Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:12.966Z",
+          "last_updated": "2026-12-13T11:25:58.144Z",
           "pushed_at": "2026-12-12T03:42:14Z",
           "relevance": {
             "score": 100,
@@ -2189,7 +2203,7 @@
           "forks": 0,
           "created_at": "2024-09-08T19:11:32Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:14.139Z",
+          "last_updated": "2026-12-13T11:25:59.133Z",
           "pushed_at": "2026-12-11T19:03:13Z",
           "relevance": {
             "score": 100,
@@ -2232,12 +2246,12 @@
           "name": "cedarloom",
           "description": "CedarLoom: Claude Code plugins for planned, reviewed agent work",
           "language": "TypeScript",
-          "stars": 7,
+          "stars": 8,
           "forks": 0,
           "created_at": "2026-11-15T07:50:23Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:15.110Z",
-          "pushed_at": "2026-12-12T11:42:37Z",
+          "last_updated": "2026-12-13T11:25:59.840Z",
+          "pushed_at": "2026-12-13T10:11:13Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -2271,12 +2285,12 @@
           "name": "sideboard",
           "description": "Run Claude Code, Codex, OpenCode, and Grok Build (formerly Cursor) side by side on your Mac: one board, one git worktree per task, a phone remote. A local, open-source alternative to Conductor.",
           "language": "TypeScript",
-          "stars": 7,
+          "stars": 8,
           "forks": 0,
           "created_at": "2026-08-02T20:15:44Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:19.928Z",
-          "pushed_at": "2026-12-12T06:35:29Z",
+          "last_updated": "2026-12-13T11:26:00.685Z",
+          "pushed_at": "2026-12-13T07:26:11Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2332,8 +2346,8 @@
           "forks": 0,
           "created_at": "2026-10-30T19:41:11Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:16.136Z",
-          "pushed_at": "2026-12-11T20:24:35Z",
+          "last_updated": "2026-12-13T11:26:01.676Z",
+          "pushed_at": "2026-12-12T20:08:04Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2381,7 +2395,7 @@
           "forks": 2,
           "created_at": "2026-06-25T07:20:36Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:17.270Z",
+          "last_updated": "2026-12-13T11:26:02.647Z",
           "pushed_at": "2026-12-10T18:03:50Z",
           "relevance": {
             "score": 95,
@@ -2421,7 +2435,7 @@
           "forks": 0,
           "created_at": "2026-11-18T14:56:46Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:18.219Z",
+          "last_updated": "2026-12-13T11:26:03.507Z",
           "pushed_at": "2026-12-08T18:03:24Z",
           "relevance": {
             "score": 95,
@@ -2454,7 +2468,7 @@
           "forks": 0,
           "created_at": "2026-09-23T07:46:57Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:19.080Z",
+          "last_updated": "2026-12-13T11:26:04.256Z",
           "pushed_at": "2026-12-10T17:39:06Z",
           "relevance": {
             "score": 95,
@@ -2495,7 +2509,7 @@
           "forks": 1,
           "created_at": "2026-11-17T11:51:39Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:21.083Z",
+          "last_updated": "2026-12-13T11:26:05.034Z",
           "pushed_at": "2026-12-10T20:03:06Z",
           "relevance": {
             "score": 75,
@@ -2540,6 +2554,45 @@
           ]
         },
         {
+          "full_name": "nodemode-dev/formshot",
+          "name": "formshot",
+          "description": "FormShot - instead of KeyShot: the 3D product renderer from the FormAI family of apps. Drag & drop materials, HDRI & studio lighting & a live path-traced viewport on CPU & GPU, w/ stills, turntables & variants; agents render over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+          "language": "Rust",
+          "stars": 5,
+          "forks": 0,
+          "created_at": "2026-12-02T06:03:52Z",
+          "discovered_at": "2026-12-09T09:18:13.871Z",
+          "last_updated": "2026-12-13T11:26:08.602Z",
+          "pushed_at": "2026-12-13T09:22:52Z",
+          "relevance": {
+            "score": 65,
+            "evidence": [
+              "skill-file",
+              "readme"
+            ],
+            "skill_files": [
+              ".agents/skills/formshot-rendering/SKILL.md",
+              ".claude/skills/formshot-harness/SKILL.md",
+              ".claude/skills/formshot-rendering/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "seranking-planable/smm-skills",
           "name": "smm-skills",
           "description": "Claude SMM Skills — production Claude Agent Skills for the Planable MCP server. Draft post batches, pending approvals roundup, monthly performance summary, content calendar audit, cross-client metrics overview, and content pattern intelligence.",
@@ -2548,7 +2601,7 @@
           "forks": 1,
           "created_at": "2026-05-21T13:50:55Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:22.012Z",
+          "last_updated": "2026-12-13T11:26:05.801Z",
           "pushed_at": "2026-12-11T13:49:03Z",
           "relevance": {
             "score": 100,
@@ -2589,7 +2642,7 @@
           "forks": 0,
           "created_at": "2026-10-19T05:29:21Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:23.363Z",
+          "last_updated": "2026-12-13T11:26:06.988Z",
           "pushed_at": "2026-12-11T05:38:45Z",
           "relevance": {
             "score": 85,
@@ -2640,7 +2693,7 @@
           "forks": 0,
           "created_at": "2026-05-11T15:57:59Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:24.432Z",
+          "last_updated": "2026-12-13T11:26:07.733Z",
           "pushed_at": "2026-12-09T00:58:49Z",
           "relevance": {
             "score": 100,
@@ -2698,45 +2751,6 @@
           ]
         },
         {
-          "full_name": "nodemode-dev/formshot",
-          "name": "formshot",
-          "description": "FormShot - instead of KeyShot: the 3D product renderer from the FormAI family of apps. Drag & drop materials, HDRI & studio lighting & a live path-traced viewport on CPU & GPU, w/ stills, turntables & variants; agents render over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
-          "language": "Rust",
-          "stars": 4,
-          "forks": 0,
-          "created_at": "2026-12-02T06:03:52Z",
-          "discovered_at": "2026-12-09T09:18:13.871Z",
-          "last_updated": "2026-12-12T13:30:25.398Z",
-          "pushed_at": "2026-12-12T11:55:34Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              ".agents/skills/formshot-rendering/SKILL.md",
-              ".claude/skills/formshot-harness/SKILL.md",
-              ".claude/skills/formshot-rendering/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "DocSpring/visualci",
           "name": "visualci",
           "description": "Visual and snapshot testing for AI agents: PDFs, screenshots, JSON, HTML and text snapshots, reviewed over MCP",
@@ -2745,8 +2759,8 @@
           "forks": 2,
           "created_at": "2024-11-01T11:40:46Z",
           "discovered_at": "2026-12-09T09:18:13.871Z",
-          "last_updated": "2026-12-12T13:30:26.465Z",
-          "pushed_at": "2026-12-12T13:30:07Z",
+          "last_updated": "2026-12-13T11:26:09.725Z",
+          "pushed_at": "2026-12-13T02:56:39Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2792,7 +2806,7 @@
           "forks": 1,
           "created_at": "2026-07-31T20:44:17Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:27.471Z",
+          "last_updated": "2026-12-13T11:26:10.562Z",
           "pushed_at": "2026-12-08T09:36:11Z",
           "relevance": {
             "score": 75,
@@ -2830,7 +2844,7 @@
           "forks": 1,
           "created_at": "2026-09-09T11:08:16Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:28.387Z",
+          "last_updated": "2026-12-13T11:26:11.232Z",
           "pushed_at": "2026-12-08T11:28:53Z",
           "relevance": {
             "score": 100,
@@ -2856,8 +2870,8 @@
           "forks": 1,
           "created_at": "2026-12-02T13:50:50Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:29.387Z",
-          "pushed_at": "2026-12-12T12:25:25Z",
+          "last_updated": "2026-12-13T11:26:12.036Z",
+          "pushed_at": "2026-12-12T16:09:55Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2881,8 +2895,8 @@
           "forks": 0,
           "created_at": "2026-07-27T06:33:01Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:30.340Z",
-          "pushed_at": "2026-12-12T13:29:04Z",
+          "last_updated": "2026-12-13T11:26:12.952Z",
+          "pushed_at": "2026-12-13T09:55:24Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2940,7 +2954,7 @@
           "forks": 0,
           "created_at": "2026-09-28T14:01:48Z",
           "discovered_at": "2026-12-08T09:37:25.949Z",
-          "last_updated": "2026-12-12T13:30:31.270Z",
+          "last_updated": "2026-12-13T11:26:13.684Z",
           "pushed_at": "2026-12-08T09:31:39Z",
           "relevance": {
             "score": 85,
@@ -2973,8 +2987,8 @@
           "forks": 0,
           "created_at": "2026-05-10T18:14:42Z",
           "discovered_at": "2026-12-07T05:56:27.287Z",
-          "last_updated": "2026-12-12T13:30:32.144Z",
-          "pushed_at": "2026-12-11T16:11:43Z",
+          "last_updated": "2026-12-13T11:26:14.428Z",
+          "pushed_at": "2026-12-13T10:05:58Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -5292,7 +5306,7 @@
     }
   ],
   "report": {
-    "updated_at": "2026-12-12T13:29:41.506Z",
+    "updated_at": "2026-12-13T11:25:31.262Z",
     "accepted": 0,
     "attempted": 0,
     "skipped": [],
