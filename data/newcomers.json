@@ -765,19 +765,19 @@
     {
       "start": "2026-12-14",
       "end": "2026-12-21",
-      "updated_at": "2026-12-15T18:03:19.539Z",
+      "updated_at": "2026-12-16T10:53:54.808Z",
       "repositories": [
         {
           "full_name": "koala73/worldmonitor",
           "name": "worldmonitor",
           "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
           "language": "TypeScript",
-          "stars": 94950,
-          "forks": 14771,
+          "stars": 95120,
+          "forks": 14784,
           "created_at": "2026-01-08T17:26:06Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:20.587Z",
-          "pushed_at": "2026-12-15T17:55:45Z",
+          "last_updated": "2026-12-16T10:53:55.754Z",
+          "pushed_at": "2026-12-16T10:19:47Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -822,12 +822,12 @@
           "name": "security-audit-skill",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
           "language": "JavaScript",
-          "stars": 87922,
-          "forks": 6241,
+          "stars": 88143,
+          "forks": 6256,
           "created_at": "2026-06-18T14:08:44Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:21.375Z",
-          "pushed_at": "2026-12-15T11:14:46Z",
+          "last_updated": "2026-12-16T10:53:56.523Z",
+          "pushed_at": "2026-12-16T10:35:55Z",
           "relevance": {
             "score": 90,
             "evidence": [
@@ -863,12 +863,12 @@
           "name": "context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "language": "JavaScript",
-          "stars": 41011,
-          "forks": 2736,
+          "stars": 41539,
+          "forks": 2762,
           "created_at": "2026-02-23T05:56:28Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:47.238Z",
-          "pushed_at": "2026-12-15T18:03:16Z",
+          "last_updated": "2026-12-16T10:53:57.240Z",
+          "pushed_at": "2026-12-16T07:06:36Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -908,12 +908,12 @@
           "name": "Vibe-Trading",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
           "language": "Python",
-          "stars": 40094,
-          "forks": 6505,
+          "stars": 40110,
+          "forks": 6508,
           "created_at": "2026-04-01T09:52:20Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:22.243Z",
-          "pushed_at": "2026-12-15T12:56:19Z",
+          "last_updated": "2026-12-16T10:53:58.001Z",
+          "pushed_at": "2026-12-16T10:33:14Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -977,12 +977,12 @@
           "name": "openbot",
           "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
           "language": "TypeScript",
-          "stars": 17120,
-          "forks": 1689,
+          "stars": 17305,
+          "forks": 1717,
           "created_at": "2026-08-12T21:32:03Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:50.262Z",
-          "pushed_at": "2026-12-15T17:59:55Z",
+          "last_updated": "2026-12-16T10:53:59.045Z",
+          "pushed_at": "2026-12-16T10:52:52Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1049,12 +1049,12 @@
           "name": "hermes-agent-self-evolution",
           "description": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA",
           "language": "Python",
-          "stars": 5962,
-          "forks": 731,
+          "stars": 5973,
+          "forks": 738,
           "created_at": "2026-03-09T10:42:48Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:51.617Z",
-          "pushed_at": "2026-12-15T18:03:13Z",
+          "last_updated": "2026-12-16T10:53:59.770Z",
+          "pushed_at": "2026-12-16T10:03:17Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1093,12 +1093,12 @@
           "name": "ACE-Music-V1-Flash",
           "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
           "language": "Python",
-          "stars": 2637,
-          "forks": 224,
+          "stars": 2825,
+          "forks": 231,
           "created_at": "2026-12-11T04:21:45Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:22.980Z",
-          "pushed_at": "2026-12-15T17:04:20Z",
+          "last_updated": "2026-12-16T10:54:00.563Z",
+          "pushed_at": "2026-12-16T09:16:13Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1125,12 +1125,12 @@
           "name": "tinyfish-cookbook",
           "description": "A collection of sample apps and recipes built with the TinyFish web agent. Open-source examples for you to learn & build!",
           "language": "TypeScript",
-          "stars": 2365,
+          "stars": 2366,
           "forks": 371,
           "created_at": "2026-01-22T19:41:14Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:48.692Z",
-          "pushed_at": "2026-12-15T18:01:19Z",
+          "last_updated": "2026-12-16T10:54:01.375Z",
+          "pushed_at": "2026-12-16T08:04:22Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1195,11 +1195,11 @@
           "name": "ToolUniverse",
           "description": "Democratizing AI scientists with ToolUniverse",
           "language": "Python",
-          "stars": 1876,
+          "stars": 1877,
           "forks": 295,
           "created_at": "2025-03-03T21:09:47Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:23.820Z",
+          "last_updated": "2026-12-16T10:54:02.262Z",
           "pushed_at": "2026-12-14T15:15:53Z",
           "relevance": {
             "score": 65,
@@ -1251,11 +1251,11 @@
           "name": "dyz-gongwen-skills",
           "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.",
           "language": "Python",
-          "stars": 1059,
+          "stars": 1061,
           "forks": 57,
           "created_at": "2026-10-15T19:34:19Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:24.791Z",
+          "last_updated": "2026-12-16T10:54:03.236Z",
           "pushed_at": "2026-12-14T12:12:27Z",
           "relevance": {
             "score": 100,
@@ -1318,12 +1318,12 @@
           "name": "netclaw",
           "description": "An AI agent that claws through your network",
           "language": "Python",
-          "stars": 742,
+          "stars": 745,
           "forks": 197,
           "created_at": "2026-02-19T17:32:47Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:53.713Z",
-          "pushed_at": "2026-12-15T17:57:21Z",
+          "last_updated": "2026-12-16T10:54:04.073Z",
+          "pushed_at": "2026-12-15T18:26:39Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1407,12 +1407,12 @@
           "name": "cli",
           "description": "Official Model Studio CLI（阿里云百炼 CLI）built for AI Agent frameworks, exposing models, search, multimodal, and workflow capabilities as structured tool calls.",
           "language": "TypeScript",
-          "stars": 387,
+          "stars": 388,
           "forks": 39,
           "created_at": "2026-05-28T01:46:10Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:25.734Z",
-          "pushed_at": "2026-12-15T17:47:58Z",
+          "last_updated": "2026-12-16T10:54:04.826Z",
+          "pushed_at": "2026-12-16T09:48:17Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1473,8 +1473,8 @@
           "forks": 0,
           "created_at": "2026-11-11T03:17:05Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:26.662Z",
-          "pushed_at": "2026-12-15T17:40:50Z",
+          "last_updated": "2026-12-16T10:54:05.786Z",
+          "pushed_at": "2026-12-16T10:04:28Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1523,13 +1523,13 @@
           "full_name": "what1f/kitter",
           "name": "kitter",
           "description": "A simple, lightweight Skill manager built in Rust. One library, just the Skills each project needs.",
-          "language": "Rust",
+          "language": "Go",
           "stars": 313,
           "forks": 23,
           "created_at": "2026-09-02T15:44:45Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:48.220Z",
-          "pushed_at": "2026-12-15T18:02:29Z",
+          "last_updated": "2026-12-16T10:54:06.528Z",
+          "pushed_at": "2026-12-16T06:32:37Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1556,12 +1556,12 @@
           "name": "awesome-claude",
           "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
           "language": "MDX",
-          "stars": 309,
-          "forks": 288,
+          "stars": 308,
+          "forks": 293,
           "created_at": "2025-09-15T04:40:32Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:47.717Z",
-          "pushed_at": "2026-12-15T18:02:54Z",
+          "last_updated": "2026-12-16T10:54:07.322Z",
+          "pushed_at": "2026-12-16T02:29:56Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1684,8 +1684,8 @@
           "forks": 25,
           "created_at": "2026-03-06T20:04:01Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:27.496Z",
-          "pushed_at": "2026-12-15T16:46:08Z",
+          "last_updated": "2026-12-16T10:54:08.186Z",
+          "pushed_at": "2026-12-16T09:46:13Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1711,8 +1711,8 @@
           "forks": 35,
           "created_at": "2026-08-13T15:41:41Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:28.338Z",
-          "pushed_at": "2026-12-14T12:08:38Z",
+          "last_updated": "2026-12-16T10:54:08.789Z",
+          "pushed_at": "2026-12-16T10:39:44Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1769,8 +1769,8 @@
           "forks": 66,
           "created_at": "2026-01-21T21:13:53Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:29.263Z",
-          "pushed_at": "2026-12-15T17:56:47Z",
+          "last_updated": "2026-12-16T10:54:09.799Z",
+          "pushed_at": "2026-12-16T10:37:14Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1812,10 +1812,10 @@
           "description": "AL development toolkit for Business Central with specialist agents, skills and review workflows for Copilot, Claude Code and Codex.",
           "language": null,
           "stars": 118,
-          "forks": 36,
+          "forks": 35,
           "created_at": "2025-10-15T09:17:55Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:29.980Z",
+          "last_updated": "2026-12-16T10:54:10.677Z",
           "pushed_at": "2026-12-14T12:10:39Z",
           "relevance": {
             "score": 80,
@@ -1878,7 +1878,7 @@
           "forks": 19,
           "created_at": "2026-01-30T17:58:03Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:56.814Z",
+          "last_updated": "2026-12-16T10:54:11.926Z",
           "pushed_at": "2026-12-15T17:55:48Z",
           "relevance": {
             "score": 100,
@@ -1933,11 +1933,11 @@
           "name": "skills",
           "description": "Agent skills for product design research with the Inspicado MCP",
           "language": "JavaScript",
-          "stars": 59,
+          "stars": 60,
           "forks": 1,
           "created_at": "2026-12-07T12:46:28Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:04:01.652Z",
+          "last_updated": "2026-12-16T10:54:12.598Z",
           "pushed_at": "2026-12-15T18:00:28Z",
           "relevance": {
             "score": 90,
@@ -1963,8 +1963,8 @@
           "forks": 0,
           "created_at": "2026-11-04T11:03:26Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:04:02.519Z",
-          "pushed_at": "2026-12-15T17:54:45Z",
+          "last_updated": "2026-12-16T10:54:13.374Z",
+          "pushed_at": "2026-12-16T07:16:03Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2007,12 +2007,12 @@
           "full_name": "pihu26112005/claude-editing-skills",
           "name": "claude-editing-skills",
           "description": "Free, open-source Claude plugin with 170+ motion-graphics skills: animated captions, titles, frames, zooms and explainer animations for Reels, TikTok and Shorts. Your footage stays untouched.",
-          "language": "JavaScript",
+          "language": "Python",
           "stars": 36,
           "forks": 4,
           "created_at": "2026-10-31T11:52:18Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:59.784Z",
+          "last_updated": "2026-12-16T10:54:14.165Z",
           "pushed_at": "2026-12-15T17:53:06Z",
           "relevance": {
             "score": 95,
@@ -2045,7 +2045,7 @@
           "forks": 6,
           "created_at": "2026-10-22T23:47:41Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:49.201Z",
+          "last_updated": "2026-12-16T10:54:15.032Z",
           "pushed_at": "2026-12-15T18:00:45Z",
           "relevance": {
             "score": 75,
@@ -2091,7 +2091,7 @@
           "forks": 0,
           "created_at": "2026-08-18T22:37:30Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:58.303Z",
+          "last_updated": "2026-12-16T10:54:16.205Z",
           "pushed_at": "2026-12-15T17:56:50Z",
           "relevance": {
             "score": 75,
@@ -2131,8 +2131,8 @@
           "forks": 2,
           "created_at": "2026-05-19T17:35:47Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:53.200Z",
-          "pushed_at": "2026-12-15T18:01:29Z",
+          "last_updated": "2026-12-16T10:54:17.060Z",
+          "pushed_at": "2026-12-16T04:36:14Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2182,8 +2182,8 @@
           "forks": 12,
           "created_at": "2026-02-03T04:02:32Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:30.754Z",
-          "pushed_at": "2026-12-15T16:34:46Z",
+          "last_updated": "2026-12-16T10:54:17.793Z",
+          "pushed_at": "2026-12-16T10:33:37Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2235,8 +2235,8 @@
           "forks": 3,
           "created_at": "2026-05-28T17:39:10Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:52.292Z",
-          "pushed_at": "2026-12-15T17:57:58Z",
+          "last_updated": "2026-12-16T10:54:18.878Z",
+          "pushed_at": "2026-12-15T18:55:21Z",
           "relevance": {
             "score": 90,
             "evidence": [
@@ -2293,8 +2293,8 @@
           "forks": 8,
           "created_at": "2026-05-07T14:08:53Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:50.730Z",
-          "pushed_at": "2026-12-15T17:59:42Z",
+          "last_updated": "2026-12-16T10:54:19.492Z",
+          "pushed_at": "2026-12-16T10:00:36Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2344,7 +2344,7 @@
           "forks": 2,
           "created_at": "2026-03-10T23:51:22Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:57.253Z",
+          "last_updated": "2026-12-16T10:54:20.245Z",
           "pushed_at": "2026-12-15T17:55:04Z",
           "relevance": {
             "score": 75,
@@ -2413,13 +2413,13 @@
         {
           "full_name": "finsberg/fenicsx-pulse",
           "name": "fenicsx-pulse",
-          "description": "Next generation cardiac mechanics solver based on FEniCSx",
+          "description": "Cardiac mechanics solver based on FEniCSx",
           "language": "Python",
           "stars": 13,
           "forks": 4,
           "created_at": "2022-12-19T07:19:35Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:31.702Z",
+          "last_updated": "2026-12-16T10:54:21.079Z",
           "pushed_at": "2026-12-15T00:35:07Z",
           "relevance": {
             "score": 75,
@@ -2451,8 +2451,8 @@
           "forks": 3,
           "created_at": "2026-04-14T04:58:20Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:51.173Z",
-          "pushed_at": "2026-12-15T17:59:17Z",
+          "last_updated": "2026-12-16T10:54:21.884Z",
+          "pushed_at": "2026-12-16T08:24:03Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2499,8 +2499,8 @@
           "forks": 1,
           "created_at": "2026-08-26T10:11:57Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:55.123Z",
-          "pushed_at": "2026-12-15T17:56:35Z",
+          "last_updated": "2026-12-16T10:54:22.726Z",
+          "pushed_at": "2026-12-16T10:45:57Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2524,8 +2524,8 @@
           "forks": 1,
           "created_at": "2026-07-20T08:24:58Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:32.738Z",
-          "pushed_at": "2026-12-14T12:09:00Z",
+          "last_updated": "2026-12-16T10:54:23.676Z",
+          "pushed_at": "2026-12-15T23:35:11Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2554,6 +2554,31 @@
           ]
         },
         {
+          "full_name": "kaanarici/computah",
+          "name": "computah",
+          "description": "The native computer use driver. Fast. Cross-platform. Built in Rust.",
+          "language": "Rust",
+          "stars": 7,
+          "forks": 2,
+          "created_at": "2026-12-09T20:57:19Z",
+          "discovered_at": "2026-12-14T12:10:01.889Z",
+          "last_updated": "2026-12-16T10:54:25.025Z",
+          "pushed_at": "2026-12-15T07:30:53Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": []
+        },
+        {
           "full_name": "kushtrimhyseni/shiplog",
           "name": "shiplog",
           "description": "Claude Code plugin that writes your end-of-day ticket log from your sessions, git history and notes, posts the entries you approve to a private Work Log page with charts, and writes your standup update.",
@@ -2562,8 +2587,8 @@
           "forks": 1,
           "created_at": "2026-12-03T21:24:03Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:33.587Z",
-          "pushed_at": "2026-12-15T00:48:05Z",
+          "last_updated": "2026-12-16T10:54:24.286Z",
+          "pushed_at": "2026-12-16T10:49:57Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2574,7 +2599,8 @@
             "skill_files": [
               "skills/note/SKILL.md",
               "skills/standup/SKILL.md",
-              "skills/today/SKILL.md"
+              "skills/today/SKILL.md",
+              "skills/watch/SKILL.md"
             ],
             "structural": true
           },
@@ -2594,31 +2620,6 @@
           ]
         },
         {
-          "full_name": "kaanarici/computah",
-          "name": "computah",
-          "description": "The native computer use driver. Fast. Cross-platform. Built in Rust.",
-          "language": "Rust",
-          "stars": 6,
-          "forks": 2,
-          "created_at": "2026-12-09T20:57:19Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:35.237Z",
-          "pushed_at": "2026-12-15T07:30:53Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
           "full_name": "nanobpm/nano-workforce",
           "name": "nano-workforce",
           "description": "An opinionated agentic SDLC orchestration application written using the Urban framework, for Nano BPM",
@@ -2627,8 +2628,8 @@
           "forks": 4,
           "created_at": "2026-07-27T19:27:52Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:34.396Z",
-          "pushed_at": "2026-12-15T13:28:55Z",
+          "last_updated": "2026-12-16T10:54:25.801Z",
+          "pushed_at": "2026-12-16T10:53:03Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2637,7 +2638,9 @@
             ],
             "skill_files": [
               "skills/nano-workforce-http/SKILL.md",
-              "skills/nano-workforce/SKILL.md"
+              "skills/nano-workforce/SKILL.md",
+              "skills/triaging-issues/SKILL.md",
+              "skills/writing-quality/SKILL.md"
             ],
             "structural": true
           },
@@ -2665,7 +2668,7 @@
           "forks": 1,
           "created_at": "2026-12-12T16:11:32Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:38.013Z",
+          "last_updated": "2026-12-16T10:54:26.603Z",
           "pushed_at": "2026-12-15T17:44:33Z",
           "relevance": {
             "score": 65,
@@ -2715,8 +2718,8 @@
           "forks": 0,
           "created_at": "2026-07-03T08:36:39Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:36.136Z",
-          "pushed_at": "2026-12-14T12:08:43Z",
+          "last_updated": "2026-12-16T10:54:27.481Z",
+          "pushed_at": "2026-12-16T08:09:27Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2740,8 +2743,8 @@
           "forks": 0,
           "created_at": "2026-06-15T17:39:32Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:52.727Z",
-          "pushed_at": "2026-12-15T17:59:48Z",
+          "last_updated": "2026-12-16T10:54:28.505Z",
+          "pushed_at": "2026-12-15T18:13:04Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2770,7 +2773,7 @@
           "forks": 2,
           "created_at": "2026-11-03T13:49:31Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:37.198Z",
+          "last_updated": "2026-12-16T10:54:29.505Z",
           "pushed_at": "2026-12-14T14:04:02Z",
           "relevance": {
             "score": 75,
@@ -2810,8 +2813,8 @@
           "forks": 1,
           "created_at": "2026-09-26T08:55:45Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:39.049Z",
-          "pushed_at": "2026-12-15T15:59:30Z",
+          "last_updated": "2026-12-16T10:54:32.720Z",
+          "pushed_at": "2026-12-16T09:48:12Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2855,8 +2858,8 @@
           "forks": 0,
           "created_at": "2026-04-15T19:09:59Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:49.671Z",
-          "pushed_at": "2026-12-15T18:03:07Z",
+          "last_updated": "2026-12-16T10:54:33.843Z",
+          "pushed_at": "2026-12-16T07:08:22Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2903,8 +2906,8 @@
           "forks": 1,
           "created_at": "2025-11-26T00:42:26Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:44.730Z",
-          "pushed_at": "2026-12-15T16:57:46Z",
+          "last_updated": "2026-12-16T10:54:40.585Z",
+          "pushed_at": "2026-12-16T09:47:28Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2948,8 +2951,8 @@
           "forks": 1,
           "created_at": "2026-12-02T04:25:42Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:55.955Z",
-          "pushed_at": "2026-12-15T17:55:35Z",
+          "last_updated": "2026-12-16T10:54:41.559Z",
+          "pushed_at": "2026-12-16T06:25:41Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2988,8 +2991,8 @@
           "forks": 0,
           "created_at": "2026-12-10T04:44:00Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:55.556Z",
-          "pushed_at": "2026-12-15T17:56:50Z",
+          "last_updated": "2026-12-16T10:54:42.346Z",
+          "pushed_at": "2026-12-16T10:30:18Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -3035,8 +3038,8 @@
           "forks": 0,
           "created_at": "2026-03-18T17:43:11Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:54.132Z",
-          "pushed_at": "2026-12-15T18:02:00Z",
+          "last_updated": "2026-12-16T10:54:43.255Z",
+          "pushed_at": "2026-12-16T04:03:06Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -3076,8 +3079,8 @@
           "forks": 0,
           "created_at": "2026-10-06T17:23:47Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:59.266Z",
-          "pushed_at": "2026-12-15T17:53:26Z",
+          "last_updated": "2026-12-16T10:54:44.329Z",
+          "pushed_at": "2026-12-15T23:11:42Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -3128,7 +3131,7 @@
           "forks": 0,
           "created_at": "2026-04-03T11:16:11Z",
           "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-15T18:03:54.598Z",
+          "last_updated": "2026-12-16T10:54:45.216Z",
           "pushed_at": "2026-12-15T17:56:41Z",
           "relevance": {
             "score": 75,
@@ -3168,7 +3171,7 @@
           "forks": 0,
           "created_at": "2026-11-27T01:29:54Z",
           "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-15T18:03:45.557Z",
+          "last_updated": "2026-12-16T10:54:46.100Z",
           "pushed_at": "2026-12-15T17:20:19Z",
           "relevance": {
             "score": 75,
@@ -5479,9 +5482,9 @@
     }
   ],
   "report": {
-    "updated_at": "2026-12-15T18:03:19.539Z",
-    "accepted": 26,
-    "attempted": 30,
+    "updated_at": "2026-12-16T10:53:54.808Z",
+    "accepted": 0,
+    "attempted": 0,
     "skipped": [],
     "warnings": []
   }
