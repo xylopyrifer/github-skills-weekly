@@ -1,0 +1,582 @@
+{
+  "schema_version": 1,
+  "boundary": "2026-12-21",
+  "repositories": {
+    "anthropics/skills": {
+      "full_name": "anthropics/skills",
+      "stars": 210295,
+      "forks": 24611,
+      "observed_at": "2026-12-21T03:44:20.663Z"
+    },
+    "openai/skills": {
+      "full_name": "openai/skills",
+      "stars": 30581,
+      "forks": 2194,
+      "observed_at": "2026-12-21T03:44:21.710Z"
+    },
+    "obra/superpowers": {
+      "full_name": "obra/superpowers",
+      "stars": 341387,
+      "forks": 30371,
+      "observed_at": "2026-12-21T03:44:22.656Z"
+    },
+    "vercel-labs/agent-skills": {
+      "full_name": "vercel-labs/agent-skills",
+      "stars": 36176,
+      "forks": 3180,
+      "observed_at": "2026-12-21T03:44:23.512Z"
+    },
+    "composiohq/awesome-claude-skills": {
+      "full_name": "ComposioHQ/awesome-claude-skills",
+      "stars": 81982,
+      "forks": 10449,
+      "observed_at": "2026-12-21T03:44:24.466Z"
+    },
+    "huggingface/skills": {
+      "full_name": "huggingface/skills",
+      "stars": 11543,
+      "forks": 835,
+      "observed_at": "2026-12-21T03:44:25.463Z"
+    },
+    "aaaaqwq/agi-super-team": {
+      "full_name": "aAAaqwq/AGI-Super-Team",
+      "stars": 129,
+      "forks": 33,
+      "observed_at": "2026-12-21T03:44:26.430Z"
+    },
+    "aaron-he-zhu/aaron-marketing-skills": {
+      "full_name": "aaron-he-zhu/aaron-marketing-skills",
+      "stars": 3294,
+      "forks": 418,
+      "observed_at": "2026-12-21T03:44:27.635Z"
+    },
+    "agentlas-ai/agentlas-os": {
+      "full_name": "agentlas-ai/Agentlas-OS",
+      "stars": 1419,
+      "forks": 109,
+      "observed_at": "2026-12-21T03:44:28.553Z"
+    },
+    "aks129/healthclawguardrails": {
+      "full_name": "aks129/HealthClawGuardrails",
+      "stars": 36,
+      "forks": 13,
+      "observed_at": "2026-12-21T03:44:29.604Z"
+    },
+    "alibaba/open-code-review": {
+      "full_name": "alibaba/open-code-review",
+      "stars": 59711,
+      "forks": 4725,
+      "observed_at": "2026-12-21T03:44:30.518Z"
+    },
+    "alibaba/skill-up": {
+      "full_name": "alibaba/skill-up",
+      "stars": 1585,
+      "forks": 138,
+      "observed_at": "2026-12-21T03:44:31.483Z"
+    },
+    "aliyun/alibabacloud-aiops-skills": {
+      "full_name": "aliyun/alibabacloud-aiops-skills",
+      "stars": 314,
+      "forks": 46,
+      "observed_at": "2026-12-21T03:44:32.411Z"
+    },
+    "allagentsdev/allagents": {
+      "full_name": "allagentsdev/allagents",
+      "stars": 14,
+      "forks": 6,
+      "observed_at": "2026-12-21T03:44:33.518Z"
+    },
+    "antfu/skills": {
+      "full_name": "antfu/skills",
+      "stars": 6159,
+      "forks": 344,
+      "observed_at": "2026-12-21T03:44:34.677Z"
+    },
+    "apache/magpie": {
+      "full_name": "apache/magpie",
+      "stars": 177,
+      "forks": 155,
+      "observed_at": "2026-12-21T03:44:35.572Z"
+    },
+    "ar9av/obsidian-wiki": {
+      "full_name": "Ar9av/obsidian-wiki",
+      "stars": 4054,
+      "forks": 403,
+      "observed_at": "2026-12-21T03:44:36.909Z"
+    },
+    "artokun/comfyui-mcp": {
+      "full_name": "artokun/comfyui-mcp",
+      "stars": 1024,
+      "forks": 166,
+      "observed_at": "2026-12-21T03:44:37.926Z"
+    },
+    "blackbelttechnology/pi-agent-dashboard": {
+      "full_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "stars": 369,
+      "forks": 58,
+      "observed_at": "2026-12-21T03:44:38.983Z"
+    },
+    "bostonaholic/team": {
+      "full_name": "bostonaholic/team",
+      "stars": 11,
+      "forks": 2,
+      "observed_at": "2026-12-21T03:44:40.549Z"
+    },
+    "cdeust/cortex": {
+      "full_name": "cdeust/Cortex",
+      "stars": 80,
+      "forks": 18,
+      "observed_at": "2026-12-21T03:44:41.540Z"
+    },
+    "cherryhq/cherry-studio": {
+      "full_name": "CherryHQ/cherry-studio",
+      "stars": 54658,
+      "forks": 5426,
+      "observed_at": "2026-12-21T03:44:42.702Z"
+    },
+    "citrolabs/ego-lite": {
+      "full_name": "citrolabs/ego-lite",
+      "stars": 28940,
+      "forks": 1634,
+      "observed_at": "2026-12-21T03:44:44.014Z"
+    },
+    "clipcat-ai/clipcat-skill": {
+      "full_name": "Clipcat-ai/clipcat-skill",
+      "stars": 682,
+      "forks": 83,
+      "observed_at": "2026-12-21T03:44:44.959Z"
+    },
+    "coco-research/coco": {
+      "full_name": "coco-research/coco",
+      "stars": 409,
+      "forks": 29,
+      "observed_at": "2026-12-21T03:44:45.819Z"
+    },
+    "code-yeongyu/omowright": {
+      "full_name": "code-yeongyu/omowright",
+      "stars": 24,
+      "forks": 8,
+      "observed_at": "2026-12-21T03:44:47.086Z"
+    },
+    "constellation-works/orbit": {
+      "full_name": "constellation-works/orbit",
+      "stars": 25,
+      "forks": 1,
+      "observed_at": "2026-12-21T03:44:48.149Z"
+    },
+    "corpusiq/corpusiq-docs": {
+      "full_name": "CorpusIQ/corpusiq-docs",
+      "stars": 30,
+      "forks": 13,
+      "observed_at": "2026-12-21T03:44:49.395Z"
+    },
+    "cotal-ai/cotal": {
+      "full_name": "Cotal-AI/Cotal",
+      "stars": 434,
+      "forks": 57,
+      "observed_at": "2026-12-21T03:44:50.563Z"
+    },
+    "daha1216/dsh-adult-tension": {
+      "full_name": "daha1216/dsh-adult-tension",
+      "stars": 763,
+      "forks": 76,
+      "observed_at": "2026-12-21T03:44:51.771Z"
+    },
+    "deancourse/claude-code-docker-container": {
+      "full_name": "deancourse/claude-code-docker-container",
+      "stars": 27,
+      "forks": 23,
+      "observed_at": "2026-12-21T03:44:52.854Z"
+    },
+    "devin-axis/ipollowork": {
+      "full_name": "Devin-AXIS/iPolloWork",
+      "stars": 7489,
+      "forks": 1074,
+      "observed_at": "2026-12-21T03:44:53.832Z"
+    },
+    "eugenelim/agent-ready-repo": {
+      "full_name": "eugenelim/agent-ready-repo",
+      "stars": 36,
+      "forks": 10,
+      "observed_at": "2026-12-21T03:44:54.899Z"
+    },
+    "evermind-ai/raven": {
+      "full_name": "EverMind-AI/Raven",
+      "stars": 6470,
+      "forks": 307,
+      "observed_at": "2026-12-21T03:44:56.070Z"
+    },
+    "fabricioctelles/jump-skills": {
+      "full_name": "fabricioctelles/jump-skills",
+      "stars": 35,
+      "forks": 5,
+      "observed_at": "2026-12-21T03:44:57.071Z"
+    },
+    "first-fluke/oh-my-agent": {
+      "full_name": "first-fluke/oh-my-agent",
+      "stars": 1528,
+      "forks": 163,
+      "observed_at": "2026-12-21T03:44:58.098Z"
+    },
+    "girish6055/nanobanana-ppt-skills": {
+      "full_name": "girish6055/NanoBanana-PPT-Skills",
+      "stars": 14,
+      "forks": 4,
+      "observed_at": "2026-12-21T03:44:59.221Z"
+    },
+    "gitroomhq/postiz-agent": {
+      "full_name": "gitroomhq/postiz-agent",
+      "stars": 628,
+      "forks": 140,
+      "observed_at": "2026-12-21T03:45:00.273Z"
+    },
+    "glincker/thesvg": {
+      "full_name": "glincker/thesvg",
+      "stars": 3496,
+      "forks": 293,
+      "observed_at": "2026-12-21T03:45:01.252Z"
+    },
+    "gosuda/portal-tunnel": {
+      "full_name": "gosuda/portal-tunnel",
+      "stars": 397,
+      "forks": 32,
+      "observed_at": "2026-12-21T03:45:02.528Z"
+    },
+    "guaardvark/guaardvark": {
+      "full_name": "guaardvark/guaardvark",
+      "stars": 427,
+      "forks": 78,
+      "observed_at": "2026-12-21T03:45:03.728Z"
+    },
+    "hanyuyuan6/remote-gpu-trainer": {
+      "full_name": "Hanyuyuan6/remote-gpu-trainer",
+      "stars": 43,
+      "forks": 6,
+      "observed_at": "2026-12-21T03:45:04.961Z"
+    },
+    "hieuphung97/dely": {
+      "full_name": "hieuphung97/dely",
+      "stars": 104,
+      "forks": 27,
+      "observed_at": "2026-12-21T03:45:06.046Z"
+    },
+    "hyperb1iss/sibyl": {
+      "full_name": "hyperb1iss/sibyl",
+      "stars": 71,
+      "forks": 10,
+      "observed_at": "2026-12-21T03:45:07.032Z"
+    },
+    "inkeep/openknowledge": {
+      "full_name": "inkeep/openknowledge",
+      "stars": 5042,
+      "forks": 346,
+      "observed_at": "2026-12-21T03:45:08.321Z"
+    },
+    "jabrena/plinth": {
+      "full_name": "jabrena/plinth",
+      "stars": 470,
+      "forks": 96,
+      "observed_at": "2026-12-21T03:45:09.893Z"
+    },
+    "jackyst0/awesome-agent-skills": {
+      "full_name": "JackyST0/awesome-agent-skills",
+      "stars": 678,
+      "forks": 200,
+      "observed_at": "2026-12-21T03:45:10.964Z"
+    },
+    "jellybrick/korean-prose-skill": {
+      "full_name": "JellyBrick/korean-prose-skill",
+      "stars": 78,
+      "forks": 3,
+      "observed_at": "2026-12-21T03:45:11.956Z"
+    },
+    "jeremylongshore/tons-of-skills-marketplace": {
+      "full_name": "jeremylongshore/tons-of-skills-marketplace",
+      "stars": 3003,
+      "forks": 452,
+      "observed_at": "2026-12-21T03:45:12.999Z"
+    },
+    "kangarooking/director-skills": {
+      "full_name": "kangarooking/director-skills",
+      "stars": 396,
+      "forks": 59,
+      "observed_at": "2026-12-21T03:45:14.540Z"
+    },
+    "kazukinagata/shinkoku": {
+      "full_name": "kazukinagata/shinkoku",
+      "stars": 375,
+      "forks": 35,
+      "observed_at": "2026-12-21T03:45:15.442Z"
+    },
+    "kcnyu/clawock": {
+      "full_name": "KCNyu/clawock",
+      "stars": 28,
+      "forks": 1,
+      "observed_at": "2026-12-21T03:45:16.346Z"
+    },
+    "kesslernity/awesome-copilot-cowork-skills": {
+      "full_name": "kesslernity/awesome-copilot-cowork-skills",
+      "stars": 58,
+      "forks": 11,
+      "observed_at": "2026-12-21T03:45:17.320Z"
+    },
+    "kgraph57/mckinsey-style-visualization-skill": {
+      "full_name": "kgraph57/mckinsey-style-visualization-skill",
+      "stars": 207,
+      "forks": 29,
+      "observed_at": "2026-12-21T03:45:18.387Z"
+    },
+    "langfuse/langfuse-docs": {
+      "full_name": "langfuse/langfuse-docs",
+      "stars": 268,
+      "forks": 394,
+      "observed_at": "2026-12-21T03:45:19.446Z"
+    },
+    "lc044/trailsnap": {
+      "full_name": "LC044/TrailSnap",
+      "stars": 982,
+      "forks": 126,
+      "observed_at": "2026-12-21T03:45:20.972Z"
+    },
+    "ljx-chase/research-field-onboarding": {
+      "full_name": "ljx-chase/research-field-onboarding",
+      "stars": 85,
+      "forks": 3,
+      "observed_at": "2026-12-21T03:45:22.029Z"
+    },
+    "lovstudio/skills": {
+      "full_name": "lovstudio/skills",
+      "stars": 74,
+      "forks": 18,
+      "observed_at": "2026-12-21T03:45:23.122Z"
+    },
+    "lsaint/aikito": {
+      "full_name": "lsaint/aikito",
+      "stars": 126,
+      "forks": 0,
+      "observed_at": "2026-12-21T03:45:24.187Z"
+    },
+    "maoyadongsh/siq-agent-security": {
+      "full_name": "maoyadongsh/siq-agent-security",
+      "stars": 51,
+      "forks": 11,
+      "observed_at": "2026-12-21T03:45:25.265Z"
+    },
+    "mini-yifan/open-source-video-gen-skill": {
+      "full_name": "mini-yifan/open-source-video-gen-skill",
+      "stars": 49,
+      "forks": 11,
+      "observed_at": "2026-12-21T03:45:26.788Z"
+    },
+    "momentic-ai/skills": {
+      "full_name": "momentic-ai/skills",
+      "stars": 19,
+      "forks": 0,
+      "observed_at": "2026-12-21T03:45:27.722Z"
+    },
+    "moonrunnerkc/tracemantle": {
+      "full_name": "moonrunnerkc/tracemantle",
+      "stars": 25,
+      "forks": 2,
+      "observed_at": "2026-12-21T03:45:28.859Z"
+    },
+    "mxyhi/ok-skills": {
+      "full_name": "mxyhi/ok-skills",
+      "stars": 520,
+      "forks": 61,
+      "observed_at": "2026-12-21T03:45:29.877Z"
+    },
+    "nagarjuna2997/ios-agent-skill": {
+      "full_name": "Nagarjuna2997/ios-agent-skill",
+      "stars": 44,
+      "forks": 2,
+      "observed_at": "2026-12-21T03:45:30.801Z"
+    },
+    "nexu-io/open-design": {
+      "full_name": "nexu-io/open-design",
+      "stars": 112925,
+      "forks": 12651,
+      "observed_at": "2026-12-21T03:45:31.957Z"
+    },
+    "openclaw/crabbox": {
+      "full_name": "openclaw/crabbox",
+      "stars": 1577,
+      "forks": 224,
+      "observed_at": "2026-12-21T03:45:33.073Z"
+    },
+    "orziz/odai": {
+      "full_name": "orziz/odai",
+      "stars": 131,
+      "forks": 21,
+      "observed_at": "2026-12-21T03:45:34.163Z"
+    },
+    "preset-io/agent-skills": {
+      "full_name": "preset-io/agent-skills",
+      "stars": 15,
+      "forks": 1,
+      "observed_at": "2026-12-21T03:45:35.364Z"
+    },
+    "pvrlabs/aibadger": {
+      "full_name": "PVRLabs/aibadger",
+      "stars": 101,
+      "forks": 12,
+      "observed_at": "2026-12-21T03:45:36.385Z"
+    },
+    "pymodel/niblet-skill-mcp": {
+      "full_name": "PyModel/niblet-skill-mcp",
+      "stars": 94,
+      "forks": 6,
+      "observed_at": "2026-12-21T03:45:37.378Z"
+    },
+    "renky1025/agent-skills": {
+      "full_name": "renky1025/agent-skills",
+      "stars": 15,
+      "forks": 0,
+      "observed_at": "2026-12-21T03:45:38.333Z"
+    },
+    "rindag-devs/hull": {
+      "full_name": "rindag-devs/hull",
+      "stars": 32,
+      "forks": 0,
+      "observed_at": "2026-12-21T03:45:39.205Z"
+    },
+    "runxhq/runx": {
+      "full_name": "runxhq/runx",
+      "stars": 105,
+      "forks": 105,
+      "observed_at": "2026-12-21T03:45:40.266Z"
+    },
+    "silverstein/minutes": {
+      "full_name": "silverstein/minutes",
+      "stars": 1660,
+      "forks": 197,
+      "observed_at": "2026-12-21T03:45:41.474Z"
+    },
+    "smith-horn/skillsmith": {
+      "full_name": "smith-horn/skillsmith",
+      "stars": 79,
+      "forks": 17,
+      "observed_at": "2026-12-21T03:45:42.547Z"
+    },
+    "soushi888/holochain-agent-skills": {
+      "full_name": "Soushi888/holochain-agent-skills",
+      "stars": 24,
+      "forks": 4,
+      "observed_at": "2026-12-21T03:45:43.784Z"
+    },
+    "syh1906/openai-compatible-imagegen": {
+      "full_name": "Syh1906/openai-compatible-imagegen",
+      "stars": 62,
+      "forks": 6,
+      "observed_at": "2026-12-21T03:45:44.893Z"
+    },
+    "thinkinaixyz/deepchat": {
+      "full_name": "ThinkInAIXYZ/deepchat",
+      "stars": 6456,
+      "forks": 852,
+      "observed_at": "2026-12-21T03:45:45.919Z"
+    },
+    "timwukp/agent-skills-best-practice": {
+      "full_name": "timwukp/agent-skills-best-practice",
+      "stars": 14,
+      "forks": 5,
+      "observed_at": "2026-12-21T03:45:46.902Z"
+    },
+    "todoist/todoist-cli": {
+      "full_name": "todoist/todoist-cli",
+      "stars": 350,
+      "forks": 21,
+      "observed_at": "2026-12-21T03:45:47.913Z"
+    },
+    "tscarpe/claude-sdlc-skills": {
+      "full_name": "TsCarpe/claude-sdlc-skills",
+      "stars": 68,
+      "forks": 1,
+      "observed_at": "2026-12-21T03:45:48.948Z"
+    },
+    "tserentserenov/fmt-exocortex-template": {
+      "full_name": "TserenTserenov/FMT-exocortex-template",
+      "stars": 65,
+      "forks": 175,
+      "observed_at": "2026-12-21T03:45:49.859Z"
+    },
+    "tt-a1i/archify": {
+      "full_name": "tt-a1i/archify",
+      "stars": 112775,
+      "forks": 7759,
+      "observed_at": "2026-12-21T03:45:50.798Z"
+    },
+    "vinta/hal-9000": {
+      "full_name": "vinta/hal-9000",
+      "stars": 145,
+      "forks": 29,
+      "observed_at": "2026-12-21T03:45:51.802Z"
+    },
+    "vishalsachdev/canvas-mcp": {
+      "full_name": "vishalsachdev/canvas-mcp",
+      "stars": 352,
+      "forks": 117,
+      "observed_at": "2026-12-21T03:45:52.750Z"
+    },
+    "vmware-skills/vmware-monitor": {
+      "full_name": "vmware-skills/VMware-Monitor",
+      "stars": 23,
+      "forks": 7,
+      "observed_at": "2026-12-21T03:45:53.731Z"
+    },
+    "webkubor/kyvault": {
+      "full_name": "webkubor/kyvault",
+      "stars": 4,
+      "forks": 1,
+      "observed_at": "2026-12-21T03:45:54.681Z"
+    },
+    "wei18/apple-dev-skills": {
+      "full_name": "wei18/apple-dev-skills",
+      "stars": 19,
+      "forks": 0,
+      "observed_at": "2026-12-21T03:45:55.581Z"
+    },
+    "weilun88313/b2b-playbook": {
+      "full_name": "weilun88313/B2B-Playbook",
+      "stars": 165,
+      "forks": 1,
+      "observed_at": "2026-12-21T03:45:56.521Z"
+    },
+    "xiaomoboy/pi-bluebook": {
+      "full_name": "xiaomoBoy/pi-bluebook",
+      "stars": 358,
+      "forks": 24,
+      "observed_at": "2026-12-21T03:45:57.475Z"
+    },
+    "xr843/master-skill": {
+      "full_name": "xr843/Master-skill",
+      "stars": 633,
+      "forks": 112,
+      "observed_at": "2026-12-21T03:45:58.482Z"
+    },
+    "xuzhougeng/wisp-science": {
+      "full_name": "xuzhougeng/wisp-science",
+      "stars": 1062,
+      "forks": 106,
+      "observed_at": "2026-12-21T03:45:59.348Z"
+    },
+    "yarrasys/yarramate": {
+      "full_name": "yarrasys/yarramate",
+      "stars": 12,
+      "forks": 0,
+      "observed_at": "2026-12-21T03:46:00.275Z"
+    },
+    "yishu5/claude-skills": {
+      "full_name": "YiShu5/claude-skills",
+      "stars": 112,
+      "forks": 0,
+      "observed_at": "2026-12-21T03:46:01.471Z"
+    },
+    "zxc663/shisan-xinuo-workflow": {
+      "full_name": "zxc663/shisan-xinuo-workflow",
+      "stars": 45,
+      "forks": 3,
+      "observed_at": "2026-12-21T03:46:02.361Z"
+    }
+  }
+}

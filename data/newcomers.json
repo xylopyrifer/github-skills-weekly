@@ -759,9 +759,1348 @@
     "jkorsvik/tun": "2026-12-15T18:03:19.539Z",
     "pihu26112005/claude-editing-skills": "2026-12-15T18:03:19.539Z",
     "inspicado/skills": "2026-12-15T18:03:19.539Z",
-    "email-marketing-skills-hub/email-marketing-skills": "2026-12-15T18:03:19.539Z"
+    "email-marketing-skills-hub/email-marketing-skills": "2026-12-15T18:03:19.539Z",
+    "liuyejinghong/quant-field-notes": "2026-12-21T03:46:03.037Z",
+    "ricfulop/mit-cba-gigalean": "2026-12-21T03:46:03.037Z",
+    "earlyaidopters/gumroad-resources": "2026-12-21T03:46:03.037Z",
+    "pinepaper/mcp-server": "2026-12-21T03:46:03.037Z",
+    "erp-mafia/accounted": "2026-12-21T03:46:03.037Z",
+    "likenttt/garmin-connect-plugin-for-dsh": "2026-12-21T03:46:03.037Z",
+    "joy/cc-po": "2026-12-21T03:46:03.037Z",
+    "shemasoft/system-engineering": "2026-12-21T03:46:03.037Z",
+    "lusor-ai/lusor": "2026-12-21T03:46:03.037Z",
+    "adcontextprotocol/adcp-client": "2026-12-21T03:46:03.037Z",
+    "byte271/blinkdive": "2026-12-21T03:46:03.037Z",
+    "pinvou/pinvou-agent": "2026-12-21T03:46:03.037Z",
+    "frankxai/awesome-motion-design-agent-skills": "2026-12-21T03:46:03.037Z",
+    "liuhaodongliu990-cmyk/ratchetloop": "2026-12-21T03:46:03.037Z",
+    "lennix1337/genexus18mcp": "2026-12-21T03:46:03.037Z",
+    "crispens/fanqiecli": "2026-12-21T03:46:03.037Z",
+    "llm011/ethan-agent": "2026-12-21T03:46:03.037Z",
+    "leonxlnx/taste-skill": "2026-12-21T03:46:03.037Z",
+    "ginlix-ai/langalpha": "2026-12-21T03:46:03.037Z",
+    "xingkaixin/agent-dump": "2026-12-21T03:46:03.037Z",
+    "joshmedeski/sesh": "2026-12-21T03:46:03.037Z",
+    "drtikov/microbrainsforagents": "2026-12-21T03:46:03.037Z",
+    "hastekit/agent-sdk-go": "2026-12-21T03:46:03.037Z",
+    "jsonbored/metagraphed": "2026-12-21T03:46:03.037Z"
   },
   "weeks": [
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-28",
+      "updated_at": "2026-12-21T03:46:03.037Z",
+      "repositories": [
+        {
+          "full_name": "Leonxlnx/taste-skill",
+          "name": "taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "language": "JavaScript",
+          "stars": 131745,
+          "forks": 8960,
+          "created_at": "2026-02-19T21:44:05Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:15.147Z",
+          "pushed_at": "2026-12-21T03:37:16Z",
+          "relevance": {
+            "score": 100,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/taste-copywriting/SKILL.md",
+              "skills/taste-skill/SKILL.md",
+              "skills/taste-skill/subskills/brand-mark/SKILL.md",
+              "skills/taste-skill/subskills/character/SKILL.md",
+              "skills/taste-skill/subskills/data-picture/SKILL.md",
+              "skills/taste-skill/subskills/illustrate/SKILL.md",
+              "skills/taste-skill/subskills/image-direction/SKILL.md",
+              "skills/taste-skill/subskills/index/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "topics",
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "content",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "joshmedeski/sesh",
+          "name": "sesh",
+          "description": "Smart multiplexer session manager",
+          "language": "Go",
+          "stars": 2965,
+          "forks": 145,
+          "created_at": "2023-12-27T22:47:28Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:16.687Z",
+          "pushed_at": "2026-12-21T03:36:23Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".claude/skills/config-schema-sync/SKILL.md",
+              ".claude/skills/release/SKILL.md",
+              "skills/sesh/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "Pinvou/pinvou-agent",
+          "name": "pinvou-agent",
+          "description": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
+          "language": "Rust",
+          "stars": 2942,
+          "forks": 420,
+          "created_at": "2026-07-24T07:28:41Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:11.920Z",
+          "pushed_at": "2026-12-21T03:45:57Z",
+          "relevance": {
+            "score": 95,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "pinvou3-app/src-tauri/resources/common/bundle/builtin-skills/visual-design/SKILL.md",
+              "pinvou3-app/src-tauri/resources/common/bundle/dingtalk-skills/dws/SKILL.md",
+              "pinvou3-app/src-tauri/resources/common/bundle/lark-skills/lark-base/SKILL.md",
+              "pinvou3-app/src-tauri/resources/common/bundle/lark-skills/lark-calendar/SKILL.md",
+              "pinvou3-app/src-tauri/resources/common/bundle/lark-skills/lark-doc/SKILL.md",
+              "pinvou3-app/src-tauri/resources/common/bundle/lark-skills/lark-drive/SKILL.md",
+              "pinvou3-app/src-tauri/resources/common/bundle/lark-skills/lark-im/SKILL.md",
+              "pinvou3-app/src-tauri/resources/common/bundle/lark-skills/lark-shared/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "design",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "topics"
+              ]
+            },
+            {
+              "id": "knowledge",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "ginlix-ai/LangAlpha",
+          "name": "LangAlpha",
+          "description": "Claude Code for Financial Market",
+          "language": "Python",
+          "stars": 2427,
+          "forks": 410,
+          "created_at": "2026-01-18T02:31:54Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:15.786Z",
+          "pushed_at": "2026-12-21T03:40:49Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "examples/packs/example/plugins/example_reading/skills/reading-list/SKILL.md",
+              "plugins/alternative_data/skills/alt-data/SKILL.md",
+              "plugins/alternative_data/skills/browser/SKILL.md",
+              "plugins/alternative_data/skills/web-scraping/SKILL.md",
+              "plugins/firecrawl/skills/data-catalog/SKILL.md",
+              "plugins/langalpha_deliverables/skills/chart-annotation/SKILL.md",
+              "plugins/langalpha_deliverables/skills/chart-layout/SKILL.md",
+              "plugins/langalpha_deliverables/skills/dashboard-page/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "spreadsheets",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "research",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "finance",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "crispens/fanqiecli",
+          "name": "fanqiecli",
+          "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+          "language": "Shell",
+          "stars": 594,
+          "forks": 61,
+          "created_at": "2026-12-13T13:25:49Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:14.153Z",
+          "pushed_at": "2026-12-21T03:37:32Z",
+          "relevance": {
+            "score": 90,
+            "evidence": [
+              "skill-file",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/fanqie-cli/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "erp-mafia/accounted",
+          "name": "accounted",
+          "description": "The Open Source ERP Built for Agents",
+          "language": "TypeScript",
+          "stars": 535,
+          "forks": 154,
+          "created_at": "2026-02-13T14:34:18Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:08.200Z",
+          "pushed_at": "2026-12-21T03:43:54Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".claude/skills/industry/bygg-hantverk/SKILL.md",
+              ".claude/skills/industry/e-handel/SKILL.md",
+              ".claude/skills/industry/konsult-it/SKILL.md",
+              ".claude/skills/industry/reklambyra-marknadsforing/SKILL.md",
+              ".claude/skills/industry/restaurang-cafe/SKILL.md",
+              ".claude/skills/industry/software-saas-ai/SKILL.md",
+              ".claude/skills/industry/vard-halsa/SKILL.md",
+              ".claude/skills/modifier/holding-ab/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "accounting",
+              "evidence": [
+                "topics",
+                "skill-paths",
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "lusor-ai/lusor",
+          "name": "lusor",
+          "description": "Turn mobile apps into agent-ready data. Scrape, crawl and interact with mobile app data on iOS and Android devices.",
+          "language": "TypeScript",
+          "stars": 418,
+          "forks": 61,
+          "created_at": "2026-10-01T14:47:05Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:10.001Z",
+          "pushed_at": "2026-12-21T03:40:37Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "benchmarks/androidworld/skills/broccoli/SKILL.md",
+              "benchmarks/androidworld/skills/camera/SKILL.md",
+              "benchmarks/androidworld/skills/markor/SKILL.md",
+              "benchmarks/androidworld/skills/osmand/SKILL.md",
+              "benchmarks/androidworld/skills/simple-calendar/SKILL.md",
+              "benchmarks/androidworld/skills/tasks/SKILL.md",
+              "integrations/rex/skills/rexphone/SKILL.md",
+              "kits/airbnb-stay-finder/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "topics",
+                "readme"
+              ]
+            },
+            {
+              "id": "security",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "frankxai/awesome-motion-design-agent-skills",
+          "name": "awesome-motion-design-agent-skills",
+          "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
+          "language": "Python",
+          "stars": 364,
+          "forks": 73,
+          "created_at": "2026-06-18T01:00:39Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:12.381Z",
+          "pushed_at": "2026-12-21T03:38:16Z",
+          "relevance": {
+            "score": 100,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/generative-media-director/SKILL.md",
+              "skills/motion-director/SKILL.md",
+              "skills/remotion-video-agent/SKILL.md",
+              "skills/site-motion-excellence-director/SKILL.md",
+              "skills/web-motion-auditor/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "spreadsheets",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "design",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "Likenttt/garmin-connect-plugin-for-dsh",
+          "name": "garmin-connect-plugin-for-dsh",
+          "description": "A TypeScript-based Garmin Connect plugin and MCP server with secure browser-based MFA, built for DeepSeek Harness and designed to work with other AI agents.",
+          "language": "TypeScript",
+          "stars": 60,
+          "forks": 8,
+          "created_at": "2026-08-18T15:33:19Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:08.635Z",
+          "pushed_at": "2026-12-21T03:41:45Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/garmin-connect/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "drtikov/microbrainsforagents",
+          "name": "microbrainsforagents",
+          "description": "Deterministic sub-2ms safety gate, tool router & runtime hypervisor (pure stdlib + Rust/WASM) for AI coding agents (Claude Code, Codex, MCP), robotics & NVIDIA Isaac (GPU CBF, nvblox ESDF, ROS 2, Unitree, per-env AoI), and 12 high-consequence domains. Features IFC tainting, transactional VFS & regression replay.",
+          "language": "Python",
+          "stars": 59,
+          "forks": 10,
+          "created_at": "2026-11-17T21:09:58Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:18.088Z",
+          "pushed_at": "2026-12-21T03:46:14Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".agents/skills/microbrains/SKILL.md",
+              ".antigravity-plugin/skills/aetheris-microbrains/SKILL.md",
+              ".claude/skills/microbrains/SKILL.md",
+              ".codex-plugin/skills/microbrains/SKILL.md",
+              ".cursor/skills/microbrains/SKILL.md",
+              ".kimi-plugin/skills/microbrains-gate/SKILL.md",
+              ".zcode-plugin/skills/microbrains/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "earlyaidopters/gumroad-resources",
+          "name": "gumroad-resources",
+          "description": "Auto-synced mirror of every free Early AI-dopters Gumroad resource. Newest first.",
+          "language": "Python",
+          "stars": 52,
+          "forks": 24,
+          "created_at": "2026-08-10T21:48:02Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:06.787Z",
+          "pushed_at": "2026-12-21T03:43:41Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "resources/bench-studio-ownership-kit/unpacked/bench_studio_ownership_kit/generate_skill/SKILL.md",
+              "resources/claude-code-monthly-insights-skill/files/SKILL.md",
+              "resources/claude-code-skills-guide/unpacked/skill_examples/skill_examples/bad_examples/My Project Helper/skill.md",
+              "resources/claude-code-skills-guide/unpacked/skill_examples/skill_examples/bad_examples/data_processor/SKILL.md",
+              "resources/claude-code-skills-guide/unpacked/skill_examples/skill_examples/good_examples/csv-data-pipeline/SKILL.md",
+              "resources/claude-code-skills-guide/unpacked/skill_examples/skill_examples/good_examples/project-sprint-planner/SKILL.md",
+              "resources/claudeclaw-mission-control-kit/unpacked/memory/SKILL.md",
+              "resources/local-ai-care-package/unpacked/local-ai-care-package/editorial-web-skill/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "spreadsheets",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "research",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "ml",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "knowledge",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "lennix1337/Genexus18MCP",
+          "name": "Genexus18MCP",
+          "description": "GeneXus MCP server with native SDK support for GeneXus 16–18 plus basic legacy compatibility for GeneXus 8, 9, 10.1–10.3, and 15 via reflection/COM drivers.",
+          "language": "C#",
+          "stars": 50,
+          "forks": 28,
+          "created_at": "2026-02-18T03:11:34Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:13.277Z",
+          "pushed_at": "2026-12-21T03:37:46Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".agents/skills/gxe-artifact-parity/SKILL.md",
+              ".gemini/skills/frontend/chameleon-controls-library/SKILL.md",
+              ".gemini/skills/frontend/design-system-builder/SKILL.md",
+              ".gemini/skills/frontend/mercury-design-system/SKILL.md",
+              ".gemini/skills/frontend/ui-creator/SKILL.md",
+              ".gemini/skills/genexus-mastery/SKILL.md",
+              ".gemini/skills/genexus18-guidelines/SKILL.md",
+              ".gemini/skills/nexa/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "security",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "knowledge",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "adcontextprotocol/adcp-client",
+          "name": "adcp-client",
+          "description": "A Typescript SDK for the AdCP protocol (client and server)",
+          "language": "TypeScript",
+          "stars": 20,
+          "forks": 25,
+          "created_at": "2025-08-20T23:47:52Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:10.953Z",
+          "pushed_at": "2026-12-21T03:40:12Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".claude/skills/build-creative-agent/SKILL.md",
+              ".claude/skills/build-generative-seller-agent/SKILL.md",
+              ".claude/skills/build-retail-media-agent/SKILL.md",
+              ".claude/skills/build-seller-agent/SKILL.md",
+              ".claude/skills/build-signals-agent/SKILL.md",
+              "skills/adcp-brand/SKILL.md",
+              "skills/adcp-creative/SKILL.md",
+              "skills/adcp-governance/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "byte271/BlinkDive",
+          "name": "BlinkDive",
+          "description": "A native macOS menu bar agent for typed and spoken commands. Preview clicks, run sequences and verify results in the front window.",
+          "language": "Swift",
+          "stars": 17,
+          "forks": 6,
+          "created_at": "2026-12-15T00:47:26Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:11.405Z",
+          "pushed_at": "2026-12-21T03:45:43Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/blinkdive-grounding/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "topics",
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "xingkaixin/agent-dump",
+          "name": "agent-dump",
+          "description": "Local read-only CLI to search, browse, export, and hand off AI coding sessions from Codex, Claude Code, Cursor, and 16 more tools.",
+          "language": "Rust",
+          "stars": 15,
+          "forks": 0,
+          "created_at": "2026-02-21T06:25:27Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:16.235Z",
+          "pushed_at": "2026-12-21T03:41:11Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/agent-dump/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": []
+        },
+        {
+          "full_name": "hastekit/agent-sdk-go",
+          "name": "agent-sdk-go",
+          "description": "Agent SDK for Go - with Temporal & Restate support for durable execution, multi-agent support, and OTeL tracing support",
+          "language": "Go",
+          "stars": 12,
+          "forks": 2,
+          "created_at": "2026-02-02T05:22:52Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:18.991Z",
+          "pushed_at": "2026-12-21T03:45:01Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "examples/agents/15_dynamic_skills/skills/release-review/SKILL.md",
+              "examples/agents/15_dynamic_skills/skills/writing/SKILL.md",
+              "pkg/agents/skills/testdata/embedded/greet/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "research",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "accounting",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "JSONbored/metagraphed",
+          "name": "metagraphed",
+          "description": "Bittensor didn't ship with a map. We drew one — chain-direct block explorer, developer registry, and an agent toolkit built right in.",
+          "language": "TypeScript",
+          "stars": 11,
+          "forks": 91,
+          "created_at": "2026-06-06T00:29:04Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:20.077Z",
+          "pushed_at": "2026-12-21T03:46:13Z",
+          "relevance": {
+            "score": 95,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".claude/skills/metagraphed/SKILL.md",
+              "public/skills/bittensor/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "llm011/ethan-agent",
+          "name": "ethan-agent",
+          "description": "A lightweight, high-performance personal AI agent. Fast async core, pluggable tools, and open integration with external agent ecosystems (Claude Code, Codex, MCP). Simple to configure, easy to extend.",
+          "language": "Python",
+          "stars": 9,
+          "forks": 0,
+          "created_at": "2026-06-11T11:29:52Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:14.668Z",
+          "pushed_at": "2026-12-21T03:45:54Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "ethan/defaults/skills/agenda/SKILL.md",
+              "ethan/defaults/skills/agent-browser/SKILL.md",
+              "ethan/defaults/skills/amap-lbs/SKILL.md",
+              "ethan/defaults/skills/archify/SKILL.md",
+              "ethan/defaults/skills/article-to-video/SKILL.md",
+              "ethan/defaults/skills/arxiv/SKILL.md",
+              "ethan/defaults/skills/blogwatcher/SKILL.md",
+              "ethan/defaults/skills/book-audio-digest/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "review",
+              "evidence": [
+                "skill-paths"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "skill-paths"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "skill-building",
+              "evidence": [
+                "skill-paths"
+              ]
+            },
+            {
+              "id": "browser",
+              "evidence": [
+                "skill-paths"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "liuyejinghong/quant-field-notes",
+          "name": "quant-field-notes",
+          "description": "AI 时代的一人量化公共基础设施：450 篇一手溯源量化实战经验卡 + 4 个零依赖 Agent Skills（查经验 / 扫库 / 亏损诊断 / 6 层防过拟合验真），永久开源。",
+          "language": "Python",
+          "stars": 7,
+          "forks": 0,
+          "created_at": "2026-12-09T16:37:42Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:04.700Z",
+          "pushed_at": "2026-12-21T03:45:34Z",
+          "relevance": {
+            "score": 100,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/ask-ethan/SKILL.md",
+              "skills/ethan-audit/SKILL.md",
+              "skills/ethan-diagnose/SKILL.md",
+              "skills/ethan-scan/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "spreadsheets",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "pinepaper/mcp-server",
+          "name": "mcp-server",
+          "description": "Open-source CLI & MCP Server for PinePaper Studio — create, animate, preview, and render vector motion graphics and MP4/WebM/SVG videos with AI agents.",
+          "language": "TypeScript",
+          "stars": 7,
+          "forks": 0,
+          "created_at": "2025-12-08T03:05:02Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:07.363Z",
+          "pushed_at": "2026-12-21T03:43:28Z",
+          "relevance": {
+            "score": 95,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/pinepaper-3d-world/SKILL.md",
+              "skills/pinepaper-brand-and-ui-design/SKILL.md",
+              "skills/pinepaper-character-choreography/SKILL.md",
+              "skills/pinepaper-cinema-export/SKILL.md",
+              "skills/pinepaper-cli-warm-render/SKILL.md",
+              "skills/pinepaper-design-review-and-accessibility/SKILL.md",
+              "skills/pinepaper-diagrams-and-charts/SKILL.md",
+              "skills/pinepaper-edm-stage/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "security",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "liuhaodongliu990-cmyk/RatchetLoop",
+          "name": "RatchetLoop",
+          "description": "Constitutional Ratchet RSI (CR-RSI) — A universal deterministic control-plane framework for safe, metered, anti-Goodhart autonomous software evolution.",
+          "language": "Python",
+          "stars": 4,
+          "forks": 1,
+          "created_at": "2026-12-20T05:47:11Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:12.807Z",
+          "pushed_at": "2026-12-21T03:38:05Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "ratchetloop/skills/ratchetloop/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "JOY/CC-PO",
+          "name": "CC-PO",
+          "description": "CC-PO: a Product Owner workflow plugin for Claude Code. One PO session per product line triages a GitHub Project, starts sub-sessions and accepts their work.",
+          "language": "JavaScript",
+          "stars": 4,
+          "forks": 0,
+          "created_at": "2026-10-28T12:46:35Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:09.040Z",
+          "pushed_at": "2026-12-21T03:41:44Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "plugins/cc-po-codex/skills/product-owner/SKILL.md",
+              "plugins/cc-po/skills/product-owner/SKILL.md",
+              "plugins/cc-po/skills/setup/SKILL.md",
+              "plugins/cc-po/skills/task-claim/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "planning",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "security",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "ricfulop/mit-cba-gigalean",
+          "name": "mit-cba-gigalean",
+          "description": "MIT CBA GigaLean Repository — Continually auto-updated, auto-classified, RLM index of millions of Lean 4 and formal proofs",
+          "language": "Python",
+          "stars": 4,
+          "forks": 0,
+          "created_at": "2026-12-06T20:40:18Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:05.292Z",
+          "pushed_at": "2026-12-21T03:45:20Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "docs/skills/gigalean/SKILL.md",
+              "skills/gigalean/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "research",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "SHEMASOFT/SYSTEM-ENGINEERING",
+          "name": "SYSTEM-ENGINEERING",
+          "description": "A governed runtime for AI coding agents: lifecycle, gates, roles and memory — evidence instead of claims.",
+          "language": "Python",
+          "stars": 3,
+          "forks": 0,
+          "created_at": "2026-10-12T06:50:37Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-21T03:46:09.483Z",
+          "pushed_at": "2026-12-21T03:41:38Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".opencode/skills/architecture-decision-gate/SKILL.md",
+              ".opencode/skills/checkpoint-release/SKILL.md",
+              ".opencode/skills/dbg-systematic/SKILL.md",
+              ".opencode/skills/documentation-maintenance/SKILL.md",
+              ".opencode/skills/impl-tdd/SKILL.md",
+              ".opencode/skills/project-versioning/SKILL.md",
+              ".opencode/skills/rev-adversarial/SKILL.md",
+              ".opencode/skills/session-closure/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "security",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "start": "2026-12-14",
       "end": "2026-12-21",
@@ -1295,1913 +2634,6 @@
             },
             {
               "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "automateyournetwork/netclaw",
-          "name": "netclaw",
-          "description": "An AI agent that claws through your network",
-          "language": "Python",
-          "stars": 754,
-          "forks": 201,
-          "created_at": "2026-02-19T17:32:47Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:37.553Z",
-          "pushed_at": "2026-12-19T23:04:41Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/speckit-analyze/SKILL.md",
-              ".agents/skills/speckit-checklist/SKILL.md",
-              ".agents/skills/speckit-clarify/SKILL.md",
-              ".agents/skills/speckit-constitution/SKILL.md",
-              ".agents/skills/speckit-git-commit/SKILL.md",
-              ".agents/skills/speckit-git-feature/SKILL.md",
-              ".agents/skills/speckit-git-initialize/SKILL.md",
-              ".agents/skills/speckit-git-remote/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "spreadsheets",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "ml",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "security",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "knowledge",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "modelstudioai/cli",
-          "name": "cli",
-          "description": "Official Model Studio CLI（阿里云百炼 CLI）built for AI Agent frameworks, exposing models, search, multimodal, and workflow capabilities as structured tool calls.",
-          "language": "TypeScript",
-          "stars": 391,
-          "forks": 39,
-          "created_at": "2026-05-28T01:46:10Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:38.318Z",
-          "pushed_at": "2026-12-18T10:42:57Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              "docs/memory/skill.md",
-              "packages/bailian-kb-dsh/skills/bailian-kb/SKILL.md",
-              "skills/bailian-cli/SKILL.md",
-              "skills/bailian-cli/references/commands/skill.md",
-              "skills/bailian-finetune/SKILL.md",
-              "skills/bailian-gen/SKILL.md",
-              "skills/bailian-knowledge/SKILL.md",
-              "skills/bailian-managed-agent/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "spreadsheets",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "ml",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "knowledge",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "mengxiangsama/middleware-component-lab",
-          "name": "middleware-component-lab",
-          "description": "第三方中间件组件手册：消息、搜索缓存、调度、SQL 同步、分布式日志、灰度发布、探针与容器构建。附 RocketMQ 事务消息实验。",
-          "language": "Python",
-          "stars": 335,
-          "forks": 0,
-          "created_at": "2026-11-11T03:17:05Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:39.164Z",
-          "pushed_at": "2026-12-20T03:04:44Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              "skills/middleware-solutions/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "spreadsheets",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "design",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "what1f/kitter",
-          "name": "kitter",
-          "description": "A simple, lightweight Skill manager built in Rust. One library, just the Skills each project needs.",
-          "language": "Go",
-          "stars": 314,
-          "forks": 22,
-          "created_at": "2026-09-02T15:44:45Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:40.171Z",
-          "pushed_at": "2026-12-16T06:32:37Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "resources/skills/kitter/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "JSONbored/awesome-claude",
-          "name": "awesome-claude",
-          "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
-          "language": "TypeScript",
-          "stars": 309,
-          "forks": 332,
-          "created_at": "2025-09-15T04:40:32Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:40.952Z",
-          "pushed_at": "2026-12-20T01:41:13Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".claude/skills/contributing-to-awesome-claude/SKILL.md",
-              ".claude/skills/contributor-pipeline-gardening/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "spreadsheets",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "design",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "review",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "planning",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "security",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "tasks",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "knowledge",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "pcb",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "bitrouter/bitrouter",
-          "name": "bitrouter",
-          "description": "An open-source inference gateway & router. ",
-          "language": "Rust",
-          "stars": 244,
-          "forks": 26,
-          "created_at": "2026-03-06T20:04:01Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:41.707Z",
-          "pushed_at": "2026-12-20T01:05:41Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/bitrouter/SKILL.md",
-              "skills/evaluating-bitrouter-routes/SKILL.md",
-              "skills/run-bitrouter-benchmark/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "runzhliu/deepseek-harness-docker",
-          "name": "deepseek-harness-docker",
-          "description": "Community Docker and Kubernetes packaging for DeepSeek Harness (@deepseek-ai/dsh), with a hardened image, Compose stack, Helm chart, Web UI, and headless CLI.",
-          "language": "JavaScript",
-          "stars": 222,
-          "forks": 36,
-          "created_at": "2026-08-13T15:41:41Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:42.435Z",
-          "pushed_at": "2026-12-20T03:14:26Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "description",
-                "topics",
-                "readme"
-              ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "UiPath/skills",
-          "name": "skills",
-          "description": "This is a repository of skills for interfacing UiPath capabilities to external developers.",
-          "language": "Python",
-          "stars": 195,
-          "forks": 66,
-          "created_at": "2026-01-21T21:13:53Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:43.528Z",
-          "pushed_at": "2026-12-20T02:53:10Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".claude/skills/manage-skill-flavors/SKILL.md",
-              "classic/skills/uipath-maestro-bpmn/SKILL.md",
-              "classic/skills/uipath-maestro-case/SKILL.md",
-              "preview/skills/uipath-maestro-bpmn/SKILL.md",
-              "preview/skills/uipath-maestro-case/SKILL.md",
-              "preview/skills/uipath-maestro-flow/SKILL.md",
-              "preview/skills/uipath-solution/SKILL.md",
-              "skill-flavors/studioweb/uipath-activity-migrator/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "automation",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "javiarmesto/ALDC-AL-Development-Collection",
-          "name": "ALDC-AL-Development-Collection",
-          "description": "AL development toolkit for Business Central with specialist agents, skills and review workflows for Copilot, Claude Code and Codex.",
-          "language": null,
-          "stars": 118,
-          "forks": 35,
-          "created_at": "2025-10-15T09:17:55Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:44.298Z",
-          "pushed_at": "2026-12-18T11:47:50Z",
-          "relevance": {
-            "score": 80,
-            "evidence": [
-              "skill-file",
-              "description",
-              "readme"
-            ],
-            "skill_files": [
-              ".claude/skills/al-build/SKILL.md",
-              ".claude/skills/al-context-create/SKILL.md",
-              ".claude/skills/al-initialize/SKILL.md",
-              ".claude/skills/al-memory-create/SKILL.md",
-              ".claude/skills/al-pr-prepare/SKILL.md",
-              ".claude/skills/architect/SKILL.md",
-              ".claude/skills/audit/SKILL.md",
-              ".claude/skills/conduct/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "review",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "knowledge",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "hookdeck/webhook-skills",
-          "name": "webhook-skills",
-          "description": "Webhook integration skills for AI coding agents (Claude Code, Cursor, Copilot). Step-by-step guidance for setting up webhook receivers, signature verification, and event handling for Stripe, Shopify, GitHub, and more. Built on the Agent Skills specification.",
-          "language": "JavaScript",
-          "stars": 104,
-          "forks": 19,
-          "created_at": "2026-01-30T17:58:03Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:45.481Z",
-          "pushed_at": "2026-12-18T16:13:21Z",
-          "relevance": {
-            "score": 100,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "description",
-              "readme"
-            ],
-            "skill_files": [
-              "skills/100ms-webhooks/SKILL.md",
-              "skills/360dialog-webhooks/SKILL.md",
-              "skills/360learning-webhooks/SKILL.md",
-              "skills/8x8-webhooks/SKILL.md",
-              "skills/ably-webhooks/SKILL.md",
-              "skills/absorb-lms-webhooks/SKILL.md",
-              "skills/act-on-webhooks/SKILL.md",
-              "skills/acuity-scheduling-webhooks/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "tasks",
-              "evidence": [
-                "skill-paths"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "inspicado/skills",
-          "name": "skills",
-          "description": "Agent skills for product design research with the Inspicado MCP",
-          "language": "JavaScript",
-          "stars": 61,
-          "forks": 1,
-          "created_at": "2026-12-07T12:46:28Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:46.256Z",
-          "pushed_at": "2026-12-15T18:00:28Z",
-          "relevance": {
-            "score": 90,
-            "evidence": [
-              "skill-file",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/inspicado/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "pihu26112005/claude-editing-skills",
-          "name": "claude-editing-skills",
-          "description": "Free, open-source Claude plugin with 170+ motion-graphics skills: animated captions, titles, frames, zooms and explainer animations for Reels, TikTok and Shorts. Your footage stays untouched.",
-          "language": "Python",
-          "stars": 41,
-          "forks": 4,
-          "created_at": "2026-10-31T11:52:18Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:47.942Z",
-          "pushed_at": "2026-12-18T09:08:48Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/103-graphics-thread-word-relay/SKILL.md",
-              "skills/107-graphics-tilted-page-ink-chain/SKILL.md",
-              "skills/108-graphics-highlight-snippet-flicker/SKILL.md",
-              "skills/109-graphics-shattered-front-page-pullback/SKILL.md",
-              "skills/110-graphics-cursor-morph-widget/SKILL.md",
-              "skills/115-caption-orchid-halo/SKILL.md",
-              "skills/116-caption-mixed-face-stack/SKILL.md",
-              "skills/117-caption-tall-serif-stack/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "email-marketing-skills-hub/email-marketing-skills",
-          "name": "email-marketing-skills",
-          "description": "21 open-source AI agent skills by Poptin for email marketing and audience growth. Draft newsletters and promotions, plan welcome and cart recovery flows, segment subscribers, design signup popups and forms, and audit email deliverability. Includes industry playbooks for ecommerce, SaaS, and more.",
-          "language": "Python",
-          "stars": 41,
-          "forks": 0,
-          "created_at": "2026-11-04T11:03:26Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:47.151Z",
-          "pushed_at": "2026-12-16T13:34:45Z",
-          "relevance": {
-            "score": 100,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/automotive-email-marketing-specialist/SKILL.md",
-              "skills/ecommerce-email-marketing-specialist/SKILL.md",
-              "skills/education-email-marketing-specialist/SKILL.md",
-              "skills/email-automation-specialist/SKILL.md",
-              "skills/email-campaign-specialist/SKILL.md",
-              "skills/email-deliverability-specialist/SKILL.md",
-              "skills/email-segmentation-specialist/SKILL.md",
-              "skills/events-email-marketing-specialist/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "automation",
-              "evidence": [
-                "topics",
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "content",
-              "evidence": [
-                "topics"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "leduardo99/diorama",
-          "name": "diorama",
-          "description": "2.5D game assets as code: props, scenery, rigged characters, effects, item icons and HUD in TypeScript, exported as sprite sheets for games. Built for coding agents.",
-          "language": "TypeScript",
-          "stars": 35,
-          "forks": 6,
-          "created_at": "2026-10-22T23:47:41Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:48.893Z",
-          "pushed_at": "2026-12-15T18:00:45Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/diorama-game/SKILL.md",
-              ".agents/skills/diorama-kits/SKILL.md",
-              ".agents/skills/diorama-review/SKILL.md",
-              ".agents/skills/diorama-rig/SKILL.md",
-              ".agents/skills/diorama-setup/SKILL.md",
-              ".agents/skills/diorama-style/SKILL.md",
-              ".agents/skills/diorama-volume/SKILL.md",
-              ".agents/skills/diorama/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "ckmah/milume",
-          "name": "milume",
-          "description": "Milume: explore spatial biology in your notebook. Layer images, cells, and transcripts in 3D, in one reactive widget.",
-          "language": "TypeScript",
-          "stars": 35,
-          "forks": 0,
-          "created_at": "2026-08-18T22:37:30Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:50.040Z",
-          "pushed_at": "2026-12-19T13:35:09Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".cursor/skills/architect/SKILL.md",
-              ".cursor/skills/arena/SKILL.md",
-              ".cursor/skills/automate-me/SKILL.md",
-              ".cursor/skills/base-ui/SKILL.md",
-              ".cursor/skills/benchmark-checklist/SKILL.md",
-              ".cursor/skills/blast-radius/SKILL.md",
-              ".cursor/skills/bro/SKILL.md",
-              ".cursor/skills/correct/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "description",
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "Ship-Systems/Jarvis",
-          "name": "Jarvis",
-          "description": "Self-hosted personal AI assistant (Rust + Node). Talk to it from Discord, Slack, WhatsApp, the web or your terminal: it answers from your own messages and notes, triages your inboxes, drafts replies in your voice for your approval, browses, runs code and works on a schedule.",
-          "language": "Rust",
-          "stars": 30,
-          "forks": 2,
-          "created_at": "2026-05-19T17:35:47Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:50.938Z",
-          "pushed_at": "2026-12-18T02:36:45Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/augmentagent-setup/SKILL.md",
-              "skills/discord-triage/SKILL.md",
-              "skills/email-triage/SKILL.md",
-              "skills/imessage-triage/SKILL.md",
-              "skills/instagram-triage/SKILL.md",
-              "skills/linkedin-triage/SKILL.md",
-              "skills/slack-triage/SKILL.md",
-              "skills/socialapi-triage/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "MetaMask/skills",
-          "name": "skills",
-          "description": "A collection of skills for OpenClaw agents, with implementations and integrations across the MetaMask ecosystem.",
-          "language": "JavaScript",
-          "stars": 26,
-          "forks": 12,
-          "created_at": "2026-02-03T04:02:32Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:51.796Z",
-          "pushed_at": "2026-12-18T22:22:23Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "domains/agentic/skills/agent-run-cost/skill.md",
-              "domains/agentic/skills/recipe-cook/skill.md",
-              "domains/agentic/skills/recipe-dev/skill.md",
-              "domains/agentic/skills/recipe-fix-bug/skill.md",
-              "domains/agentic/skills/recipe-harness/skill.md",
-              "domains/agentic/skills/recipe-library-audit/skill.md",
-              "domains/agentic/skills/recipe-performance/skill.md",
-              "domains/agentic/skills/recipe-plan-and-dispatch/skill.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "jjuraszek/pi-gauntlet",
-          "name": "pi-gauntlet",
-          "description": "workflow-of-change for the pi coding agent. Inspired by obra/superpowers. Include skills, agent personas, and extensions",
-          "language": "JavaScript",
-          "stars": 25,
-          "forks": 3,
-          "created_at": "2026-05-28T17:39:10Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:52.806Z",
-          "pushed_at": "2026-12-18T13:53:43Z",
-          "relevance": {
-            "score": 90,
-            "evidence": [
-              "skill-file",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/release/SKILL.md",
-              "eval/forge-skill/samples/bundled-script-split/fixture/skills/triage-queue/SKILL.md",
-              "eval/forge-skill/samples/minimal-diff-one-line/fixture/SKILL.md",
-              "eval/forge-skill/samples/oversized-skill-extraction/fixture/SKILL.md",
-              "eval/forge-skill/samples/prohibition-to-recipe/fixture/SKILL.md",
-              "eval/forge-skill/samples/reference-file-edit/fixture/SKILL.md",
-              "skills/chase-bug/SKILL.md",
-              "skills/check-delivery/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "review",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "planning",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "Nitjsefnie/claudit",
-          "name": "claudit",
-          "description": "Self-hosted Claude Code usage dashboard — TTL-correct cost accounting and per-project attribution for session transcripts",
-          "language": "Python",
-          "stars": 18,
-          "forks": 9,
-          "created_at": "2026-05-07T14:08:53Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:53.581Z",
-          "pushed_at": "2026-12-20T03:02:49Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".claude/skills/claudit-conventions/SKILL.md",
-              ".claude/skills/claudit-doctrine-ci/SKILL.md",
-              ".claude/skills/claudit-doctrine-config/SKILL.md",
-              ".claude/skills/claudit-doctrine-cost/SKILL.md",
-              ".claude/skills/claudit-doctrine-ingest/SKILL.md",
-              ".claude/skills/claudit-doctrine-parser/SKILL.md",
-              ".claude/skills/claudit-doctrine-pricing/SKILL.md",
-              ".claude/skills/claudit-doctrine-security/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "design",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "mpesavento/swarmbus",
-          "name": "swarmbus",
-          "description": "Reactive MQTT pub/sub for AI agents. Archive both directions, wake on any message, diagnose with swarmbus doctor. Peer-symmetric, no orchestrator.",
-          "language": "Python",
-          "stars": 14,
-          "forks": 3,
-          "created_at": "2026-04-14T04:58:20Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:54.562Z",
-          "pushed_at": "2026-12-18T10:53:45Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "plugins/swarmbus/skills/using-swarmbus/SKILL.md",
-              "src/swarmbus/skills/using-swarmbus/SKILL.md",
-              "tests/fixtures/claude-config/skills/using-swarmbus/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "description",
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "knowledge",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "poma-ai/megavibe",
-          "name": "megavibe",
-          "description": "Give Claude Code a memory that never dies. Persistent context, automatic recovery, remote access.",
-          "language": "Shell",
-          "stars": 14,
-          "forks": 2,
-          "created_at": "2026-03-10T23:51:22Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:55.427Z",
-          "pushed_at": "2026-12-17T12:46:55Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "template/.claude/skills/catchup/SKILL.md",
-              "template/.claude/skills/clip/SKILL.md",
-              "template/.claude/skills/compaction-lifecycle/SKILL.md",
-              "template/.claude/skills/delegation/SKILL.md",
-              "template/.claude/skills/disk-and-trash/SKILL.md",
-              "template/.claude/skills/doc-review/SKILL.md",
-              "template/.claude/skills/finish-feature/SKILL.md",
-              "template/.claude/skills/init-feature/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "finsberg/fenicsx-pulse",
-          "name": "fenicsx-pulse",
-          "description": "Cardiac mechanics solver based on FEniCSx",
-          "language": "Python",
-          "stars": 13,
-          "forks": 4,
-          "created_at": "2022-12-19T07:19:35Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:56.318Z",
-          "pushed_at": "2026-12-15T00:35:07Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".claude/skills/fenicsx-pulse/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "agent-stacks/agent-pkgs",
-          "name": "agent-pkgs",
-          "description": "A Nix package collection of AI tools / plugins / skills / mcp / ...",
-          "language": "Nix",
-          "stars": 11,
-          "forks": 1,
-          "created_at": "2026-08-26T10:11:57Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:26:57.160Z",
-          "pushed_at": "2026-12-20T02:47:22Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".claude/skills/contributing/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "shortcuts/radin",
-          "name": "radin",
-          "description": "🐀 agentic software factory for those who have to save tokens",
-          "language": "Rust",
-          "stars": 9,
-          "forks": 1,
-          "created_at": "2026-07-20T08:24:58Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:58.269Z",
-          "pushed_at": "2026-12-19T13:01:03Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              "skills/radin-batch/SKILL.md",
-              "skills/radin-do/SKILL.md",
-              "skills/radin-plan/SKILL.md",
-              "skills/radin-prompt-audit/SKILL.md",
-              "skills/radin-record/SKILL.md",
-              "skills/radin-review/SKILL.md",
-              "skills/radin-stats/SKILL.md",
-              "skills/radin-teardown/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "kaanarici/computah",
-          "name": "computah",
-          "description": "The native computer use driver. Fast. Cross-platform. Built in Rust.",
-          "language": "Rust",
-          "stars": 8,
-          "forks": 2,
-          "created_at": "2026-12-09T20:57:19Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:58.996Z",
-          "pushed_at": "2026-12-20T00:54:09Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "kushtrimhyseni/shiplog",
-          "name": "shiplog",
-          "description": "Claude Code plugin that writes your end-of-day ticket log from your sessions, git history and notes, posts the entries you approve to a private Work Log page with charts, and writes your standup update.",
-          "language": "JavaScript",
-          "stars": 7,
-          "forks": 1,
-          "created_at": "2026-12-03T21:24:03Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:26:59.967Z",
-          "pushed_at": "2026-12-18T20:57:26Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/note/SKILL.md",
-              "skills/standup/SKILL.md",
-              "skills/today/SKILL.md",
-              "skills/watch/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "graftdeck/graftdeck",
-          "name": "graftdeck",
-          "description": "iOS and Android devices for teams and AI agents. No Mac required. A self-hosted device farm with an MCP server and an Appium / WebDriver gateway.",
-          "language": "Go",
-          "stars": 6,
-          "forks": 1,
-          "created_at": "2026-12-12T16:11:32Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:27:00.812Z",
-          "pushed_at": "2026-12-19T17:22:48Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              "skills/graftdeck/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "topics",
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "nanobpm/nano-workforce",
-          "name": "nano-workforce",
-          "description": "An opinionated agentic SDLC orchestration application written using the Urban framework, for Nano BPM",
-          "language": "TypeScript",
-          "stars": 5,
-          "forks": 4,
-          "created_at": "2026-07-27T19:27:52Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:27:01.522Z",
-          "pushed_at": "2026-12-20T03:26:22Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              "skills/nano-workforce-driver/SKILL.md",
-              "skills/nano-workforce/SKILL.md",
-              "skills/triaging-issues/SKILL.md",
-              "skills/writing-quality/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "null3d-engine/null3d",
-          "name": "null3d",
-          "description": "High-performance 3D engine for browsers. Rust and WebAssembly on worker threads. Faster than Three.js!",
-          "language": "TypeScript",
-          "stars": 5,
-          "forks": 2,
-          "created_at": "2026-09-26T08:55:45Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:27:07.597Z",
-          "pushed_at": "2026-12-20T01:25:12Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/null3d-develop/SKILL.md",
-              "skills/null3d-port-threejs/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "222222222l/Agentic-Project-Development",
-          "name": "Agentic-Project-Development",
-          "description": "Agentic Project Development",
-          "language": "Python",
-          "stars": 5,
-          "forks": 0,
-          "created_at": "2026-07-03T08:36:39Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:27:02.401Z",
-          "pushed_at": "2026-12-16T08:09:27Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              "agentic-project-development/SKILL.md",
-              "game-playtest-loop/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "nestr-dev/nestr-cli",
-          "name": "nestr-cli",
-          "description": "Nestr CLI",
-          "language": "Rust",
-          "stars": 5,
-          "forks": 0,
-          "created_at": "2026-06-15T17:39:32Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:27:03.302Z",
-          "pushed_at": "2026-12-15T18:13:04Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/nestr-agents/SKILL.md",
-              "skills/nestr-basics/SKILL.md",
-              "skills/nestr-governance/SKILL.md",
-              "skills/nestr-insights/SKILL.md",
-              "skills/nestr-org/SKILL.md",
-              "skills/nestr-webhooks/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "dcjaychou-design/Ridge-Run",
-          "name": "Ridge-Run",
-          "description": "山脊冲刺 · 纯前端爬坡竞速游戏（Vite + TypeScript + Canvas 2D + Web Audio），零第三方 JS 运行时依赖。六图实景选赛区，手动氮气、穿环跳台与限高矿洞；每日试炼、800 米冲刺、最多 4 名好友幽灵同屏竞速，支持战报扫码与离线游玩。",
-          "language": "TypeScript",
-          "stars": 4,
-          "forks": 3,
-          "created_at": "2026-11-03T13:49:31Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:27:04.337Z",
-          "pushed_at": "2026-12-19T18:12:05Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/release-and-docs-sync/SKILL.md",
-              ".agents/skills/subsystem-invariants/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "description",
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "jtprogru/bear-skills",
-          "name": "bear-skills",
-          "description": "Мульти-доменная коллекция правил, скиллов и агентов для Claude Code: Obsidian PKB, Git workflow, SRE/Kubernetes, контент, гигиена работы с агентом и работа с кодом",
-          "language": "JavaScript",
-          "stars": 4,
-          "forks": 0,
-          "created_at": "2026-04-15T19:09:59Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:27:08.501Z",
-          "pushed_at": "2026-12-16T07:08:22Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "domains/agentops/skills/agentops-brevity/SKILL.md",
-              "domains/agentops/skills/agentops-canary/SKILL.md",
-              "domains/agentops/skills/agentops-compress/SKILL.md",
-              "domains/agentops/skills/agentops-delegate/SKILL.md",
-              "domains/agentops/skills/agentops-prompts-review/SKILL.md",
-              "domains/agentops/skills/agentops-writing/SKILL.md",
-              "domains/analysis/skills/analysis-kit/SKILL.md",
-              "domains/bear/skills/bear-doctor/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "review",
-              "evidence": [
-                "topics",
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "description",
-                "topics",
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "trmquang93/master-agent",
-          "name": "master-agent",
-          "description": "Superseded by https://github.com/trmquang93/master-agent-app (Master Agent, terminal app). Earlier Claude Code skill version, no longer maintained.",
-          "language": "Python",
-          "stars": 3,
-          "forks": 1,
-          "created_at": "2026-12-02T04:25:42Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:27:09.415Z",
-          "pushed_at": "2026-12-17T02:08:13Z",
-          "relevance": {
-            "score": 100,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "afif1400/faderui",
-          "name": "faderui",
-          "description": "Animated, agent-operable React & Next.js UI built on Vercel Labs' UI SDK, Motion, and Web Audio — 66 components, 20 micro-interactions, 28 synthesized sounds, /skill.md & MCP.",
-          "language": "TypeScript",
-          "stars": 3,
-          "forks": 0,
-          "created_at": "2026-12-10T04:44:00Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:27:10.249Z",
-          "pushed_at": "2026-12-17T06:49:20Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "apps/web/skills/faderui-pro/SKILL.md",
-              "apps/web/skills/faderui/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "description",
-                "topics",
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "security",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "broomva/bstack",
-          "name": "bstack",
-          "description": "Portable harness metalayer for AI-native development: 20 irreducible primitives, hooks, CLI, and companion agent skills that turn any agent-driven workspace into a self-operating system.",
-          "language": "Python",
-          "stars": 3,
-          "forks": 0,
-          "created_at": "2026-03-18T17:43:11Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:27:11.268Z",
-          "pushed_at": "2026-12-16T04:03:06Z",
-          "relevance": {
-            "score": 100,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md",
-              "bstack-upgrade/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "accounting",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "jkorsvik/tun",
-          "name": "tun",
-          "description": "Tún: portable single-file dashboards for SharePoint and OneDrive. A gallery example tun is available at https://jkorsvik.github.io/tun/",
-          "language": "Python",
-          "stars": 3,
-          "forks": 0,
-          "created_at": "2026-10-06T17:23:47Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:27:12.231Z",
-          "pushed_at": "2026-12-18T09:35:16Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/dev/adding-an-artefact-kind/SKILL.md",
-              "skills/dev/hotshot/SKILL.md",
-              "skills/dev/magnus-review/SKILL.md",
-              "skills/dev/refresh-artefacts/SKILL.md",
-              "skills/dev/template-on-the-seam/SKILL.md",
-              "skills/dev/writing-for-agents/SKILL.md",
-              "skills/tun-data/SKILL.md",
-              "skills/tun-feedback/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "neckarshore-skills/obsidian-vault-autopilot",
-          "name": "obsidian-vault-autopilot",
-          "description": "Keeps an Obsidian vault tidy on its own — sorts, renames, tags, and enriches your notes automatically.",
-          "language": "JavaScript",
-          "stars": 3,
-          "forks": 0,
-          "created_at": "2026-04-03T11:16:11Z",
-          "discovered_at": "2026-12-15T18:03:19.539Z",
-          "last_updated": "2026-12-20T03:27:13.217Z",
-          "pushed_at": "2026-12-17T04:06:36Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/ai-paste-cleanup/SKILL.md",
-              "skills/inbox-sort/SKILL.md",
-              "skills/note-quality-check/SKILL.md",
-              "skills/note-rename/SKILL.md",
-              "skills/obsidian-bases-generator/SKILL.md",
-              "skills/property-classify/SKILL.md",
-              "skills/property-describe/SKILL.md",
-              "skills/property-enrich/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "automation",
-              "evidence": [
-                "topics",
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "ruh-inon/gandalf",
-          "name": "gandalf",
-          "description": "",
-          "language": "JavaScript",
-          "stars": 3,
-          "forks": 0,
-          "created_at": "2026-11-27T01:29:54Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:27:14.234Z",
-          "pushed_at": "2026-12-15T17:20:19Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/adr/SKILL.md",
-              "skills/code-review/SKILL.md",
-              "skills/delegate/SKILL.md",
-              "skills/deploy-check/SKILL.md",
-              "skills/design/SKILL.md",
-              "skills/gap-check/SKILL.md",
-              "skills/grill/SKILL.md",
-              "skills/java-spring-hexagonal-review/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "review",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "auraoneai/aura3d",
-          "name": "aura3d",
-          "description": "AI-native TypeScript WebGPU & WebGL2 3D engine beyond Three.js: 95.5% Three.js r187 parity (0 missing), 3.7x smaller minimal startup (34.84 KB gz), opt-out GTAO+SSR+PCSS+TAA defaults, typed GLB assets, Rapier physics, and game kits.",
-          "language": "TypeScript",
-          "stars": 2,
-          "forks": 1,
-          "created_at": "2025-11-26T00:42:26Z",
-          "discovered_at": "2026-12-14T12:10:01.889Z",
-          "last_updated": "2026-12-20T03:27:21.715Z",
-          "pushed_at": "2026-12-18T13:04:29Z",
-          "relevance": {
-            "score": 65,
-            "evidence": [
-              "skill-file",
-              "readme"
-            ],
-            "skill_files": [
-              ".agents/skills/aura3d-animation-studio/SKILL.md",
-              ".agents/skills/aura3d-art-direction/SKILL.md",
-              ".agents/skills/aura3d-assets/SKILL.md",
-              ".agents/skills/aura3d-browser-game/SKILL.md",
-              ".agents/skills/aura3d-character-animation/SKILL.md",
-              ".agents/skills/aura3d-core/SKILL.md",
-              ".agents/skills/aura3d-evidence-review/SKILL.md",
-              ".agents/skills/aura3d-game-art/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
               "evidence": [
                 "readme"
               ]
@@ -4952,538 +4384,12 @@
           ]
         }
       ]
-    },
-    {
-      "start": "2026-11-16",
-      "end": "2026-11-23",
-      "updated_at": "2026-11-22T04:48:33.194Z",
-      "repositories": [
-        {
-          "full_name": "alchaincyf/nuwa-skill",
-          "name": "nuwa-skill",
-          "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-          "language": "Python",
-          "stars": 38765,
-          "forks": 4945,
-          "created_at": "2026-04-05T04:33:04Z",
-          "discovered_at": "2026-11-17T06:16:24.495Z",
-          "last_updated": "2026-11-22T04:48:33.967Z",
-          "pushed_at": "2026-11-21T09:57:56Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md",
-              "examples/andrej-karpathy-perspective/SKILL.md",
-              "examples/elon-musk-perspective/SKILL.md",
-              "examples/feynman-perspective/SKILL.md",
-              "examples/ilya-sutskever-perspective/SKILL.md",
-              "examples/mrbeast-perspective/SKILL.md",
-              "examples/munger-perspective/SKILL.md",
-              "examples/naval-perspective/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "langfuse/langfuse",
-          "name": "langfuse",
-          "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-          "language": "TypeScript",
-          "stars": 37709,
-          "forks": 4288,
-          "created_at": "2023-05-18T17:47:09Z",
-          "discovered_at": "2026-11-17T06:16:24.495Z",
-          "last_updated": "2026-11-22T04:48:34.916Z",
-          "pushed_at": "2026-11-21T10:26:23Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/add-model-price/SKILL.md",
-              ".agents/skills/add-to-dependabot-csv/SKILL.md",
-              ".agents/skills/agent-setup-maintenance/SKILL.md",
-              ".agents/skills/analyze-cloud-costs/SKILL.md",
-              ".agents/skills/backend-dev-guidelines/SKILL.md",
-              ".agents/skills/changelog-writing/SKILL.md",
-              ".agents/skills/clickhouse-best-practices/SKILL.md",
-              ".agents/skills/code-review/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "review",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "ml",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "skill-building",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "browser-use/browser-harness",
-          "name": "browser-harness",
-          "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
-          "language": "Python",
-          "stars": 19186,
-          "forks": 1901,
-          "created_at": "2026-04-17T01:56:15Z",
-          "discovered_at": "2026-11-16T04:30:50.777Z",
-          "last_updated": "2026-11-22T04:48:35.531Z",
-          "pushed_at": "2026-11-22T02:04:31Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md",
-              "skills/browser-harness/SKILL.md",
-              "src/browser_harness/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "topics"
-              ]
-            },
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "topics",
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "nexu-io/openmotion",
-          "name": "openmotion",
-          "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-          "language": "TypeScript",
-          "stars": 14806,
-          "forks": 1450,
-          "created_at": "2026-05-11T09:40:38Z",
-          "discovered_at": "2026-11-16T04:30:50.777Z",
-          "last_updated": "2026-11-22T04:48:36.426Z",
-          "pushed_at": "2026-11-22T04:41:31Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/add-byok-provider/SKILL.md",
-              ".agents/skills/odui-apply/SKILL.md",
-              ".agents/skills/odui-build/SKILL.md",
-              ".agents/skills/odui-check/SKILL.md",
-              ".agents/skills/odui-dev/SKILL.md",
-              ".codex-plugin/onboarding/SKILL.md",
-              "library/design/skills/8-bit-orbit-video-template/SKILL.md",
-              "library/design/skills/ad-creative/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "frontend",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "design",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "planning",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "content",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "skill-paths"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "erkamyaman/rust-anything",
-          "name": "rust-anything",
-          "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
-          "language": "Rust",
-          "stars": 7510,
-          "forks": 601,
-          "created_at": "2026-11-16T12:10:36Z",
-          "discovered_at": "2026-11-18T05:43:16.290Z",
-          "last_updated": "2026-11-22T04:48:37.088Z",
-          "pushed_at": "2026-11-21T21:59:29Z",
-          "relevance": {
-            "score": 85,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme"
-            ],
-            "skill_files": [
-              "directory/skills/rust-anything/SKILL.md",
-              "plugin/skills/rust-anything/SKILL.md",
-              "skills/rust-anything/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "Yeachan-Heo/gajae-code",
-          "name": "gajae-code",
-          "description": "Gajae Code MVP",
-          "language": "TypeScript",
-          "stars": 3118,
-          "forks": 442,
-          "created_at": "2026-05-26T13:33:33Z",
-          "discovered_at": "2026-11-16T04:30:50.777Z",
-          "last_updated": "2026-11-22T04:48:37.875Z",
-          "pushed_at": "2026-11-22T04:05:13Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "packages/coding-agent/src/defaults/gjc/skills/autoresearch/SKILL.md",
-              "packages/coding-agent/src/defaults/gjc/skills/deep-interview/SKILL.md",
-              "packages/coding-agent/src/defaults/gjc/skills/ralplan/SKILL.md",
-              "packages/coding-agent/src/defaults/gjc/skills/ultragoal/SKILL.md",
-              "packages/coding-agent/src/prompts/tools/skill.md",
-              "packages/coding-agent/test/fixtures/gjc-plugins/combined-pack/subskills/executor-design/SKILL.md",
-              "packages/coding-agent/test/fixtures/gjc-plugins/combined-pack/subskills/ralplan-design/SKILL.md",
-              "packages/coding-agent/test/fixtures/gjc-plugins/duplicate-arg/subskills/one/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "planning",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "irihitech/Semi.Avalonia",
-          "name": "Semi.Avalonia",
-          "description": "Avalonia theme inspired by Semi Design",
-          "language": "C#",
-          "stars": 1985,
-          "forks": 168,
-          "created_at": "2022-11-04T13:49:03Z",
-          "discovered_at": "2026-11-16T04:30:50.777Z",
-          "last_updated": "2026-11-22T04:48:38.521Z",
-          "pushed_at": "2026-11-20T08:27:53Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".claude/skills/semi-avalonia/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": []
-        },
-        {
-          "full_name": "feimacode/open-design-agent-kit",
-          "name": "open-design-agent-kit",
-          "description": "Make posters, social posts, slides and landing pages in the coding agent or chat you already use (Copilot, Claude, Codex, Cursor), with 198 design systems, checks and PDF/PNG/PowerPoint export.",
-          "language": "HTML",
-          "stars": 1170,
-          "forks": 112,
-          "created_at": "2026-09-19T23:36:29Z",
-          "discovered_at": "2026-11-18T05:43:16.290Z",
-          "last_updated": "2026-11-22T04:48:39.287Z",
-          "pushed_at": "2026-11-22T00:30:31Z",
-          "relevance": {
-            "score": 85,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme"
-            ],
-            "skill_files": [
-              ".agents/skills/article-magazine/SKILL.md",
-              ".agents/skills/card-twitter/SKILL.md",
-              ".agents/skills/card-xiaohongshu/SKILL.md",
-              ".agents/skills/data-report/SKILL.md",
-              ".agents/skills/deck-guizang-editorial/SKILL.md",
-              ".agents/skills/deck-open-slide-canvas/SKILL.md",
-              ".agents/skills/deck-swiss-international/SKILL.md",
-              ".agents/skills/doc-kami-parchment/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "description",
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "frontend",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "design",
-              "evidence": [
-                "topics",
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "testing",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "planning",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "content",
-              "evidence": [
-                "skill-paths"
-              ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "skill-paths"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "aimpact-inc/repo-harness",
-          "name": "repo-harness",
-          "description": "File-backed workflow harness for reliable Claude Code and Codex sessions.",
-          "language": "TypeScript",
-          "stars": 436,
-          "forks": 35,
-          "created_at": "2026-03-19T15:35:43Z",
-          "discovered_at": "2026-11-16T04:30:50.777Z",
-          "last_updated": "2026-11-22T04:48:40.041Z",
-          "pushed_at": "2026-11-21T19:06:21Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".claude/skills/verify-boss-command/SKILL.md",
-              "SKILL.md",
-              "assets/skill-commands/repo-harness-architecture/SKILL.md",
-              "assets/skill-commands/repo-harness-check/SKILL.md",
-              "assets/skill-commands/repo-harness-ship/SKILL.md",
-              "assets/skills/obsidian-memory/SKILL.md",
-              "assets/skills/repo-harness-advisor/SKILL.md",
-              "assets/skills/repo-harness-archimap/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "Sunghwan0112/spritecast",
-          "name": "spritecast",
-          "description": "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
-          "language": "Python",
-          "stars": 408,
-          "forks": 44,
-          "created_at": "2026-11-03T21:16:10Z",
-          "discovered_at": "2026-11-17T06:16:24.495Z",
-          "last_updated": "2026-11-22T04:48:41.446Z",
-          "pushed_at": "2026-11-22T03:15:17Z",
-          "relevance": {
-            "score": 85,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme"
-            ],
-            "skill_files": [
-              "skills/spritecast/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
   "report": {
-    "updated_at": "2026-12-20T03:26:27.676Z",
-    "accepted": 0,
-    "attempted": 0,
+    "updated_at": "2026-12-21T03:46:03.037Z",
+    "accepted": 24,
+    "attempted": 30,
     "skipped": [],
     "warnings": []
   }
