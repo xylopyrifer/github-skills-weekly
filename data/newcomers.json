@@ -809,25 +809,26 @@
     "venciallee/awesome-antigravity": "2026-12-22T05:20:29.592Z",
     "siddhant-k-code/agent-trace": "2026-12-22T05:20:29.592Z",
     "nexu-io/opentv": "2026-12-22T05:20:29.592Z",
-    "allxsmith/bestax-skills": "2026-12-23T04:37:04.295Z"
+    "allxsmith/bestax-skills": "2026-12-23T04:37:04.295Z",
+    "thumbsup-hq/kanban": "2026-12-25T04:24:32.116Z"
   },
   "weeks": [
     {
       "start": "2026-12-21",
       "end": "2026-12-28",
-      "updated_at": "2026-12-24T04:42:36.801Z",
+      "updated_at": "2026-12-25T04:24:32.116Z",
       "repositories": [
         {
           "full_name": "firecrawl/firecrawl",
           "name": "firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "language": "TypeScript",
-          "stars": 223514,
-          "forks": 11654,
+          "stars": 223784,
+          "forks": 11672,
           "created_at": "2024-04-15T21:02:29Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:37.577Z",
-          "pushed_at": "2026-12-24T04:41:09Z",
+          "last_updated": "2026-12-25T04:24:32.956Z",
+          "pushed_at": "2026-12-25T01:17:01Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -864,12 +865,12 @@
           "name": "taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
           "language": "JavaScript",
-          "stars": 132983,
-          "forks": 9048,
+          "stars": 133318,
+          "forks": 9069,
           "created_at": "2026-02-19T21:44:05Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:38.236Z",
-          "pushed_at": "2026-12-24T04:27:55Z",
+          "last_updated": "2026-12-25T04:24:33.695Z",
+          "pushed_at": "2026-12-25T04:21:16Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -931,12 +932,12 @@
           "name": "sculta",
           "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "language": "Rust",
-          "stars": 36979,
-          "forks": 2836,
+          "stars": 37682,
+          "forks": 2903,
           "created_at": "2026-12-02T18:09:07Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:38.894Z",
-          "pushed_at": "2026-12-24T04:35:02Z",
+          "last_updated": "2026-12-25T04:24:34.313Z",
+          "pushed_at": "2026-12-24T04:58:10Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -950,6 +951,12 @@
             "structural": true
           },
           "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
             {
               "id": "deployment",
               "evidence": [
@@ -967,7 +974,7 @@
           "forks": 146,
           "created_at": "2023-12-27T22:47:28Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:39.707Z",
+          "last_updated": "2026-12-25T04:24:34.923Z",
           "pushed_at": "2026-12-23T02:48:39Z",
           "relevance": {
             "score": 75,
@@ -997,12 +1004,12 @@
           "name": "pinvou-agent",
           "description": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
           "language": "Rust",
-          "stars": 2946,
-          "forks": 420,
+          "stars": 2945,
+          "forks": 421,
           "created_at": "2026-07-24T07:28:41Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:40.525Z",
-          "pushed_at": "2026-12-24T03:24:51Z",
+          "last_updated": "2026-12-25T04:24:35.593Z",
+          "pushed_at": "2026-12-25T04:13:07Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1058,16 +1065,68 @@
           ]
         },
         {
+          "full_name": "nexu-io/opentv",
+          "name": "opentv",
+          "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+          "language": "TypeScript",
+          "stars": 2479,
+          "forks": 490,
+          "created_at": "2026-12-14T16:35:31Z",
+          "discovered_at": "2026-12-22T05:20:29.592Z",
+          "last_updated": "2026-12-25T04:24:37.124Z",
+          "pushed_at": "2026-12-24T20:00:36Z",
+          "relevance": {
+            "score": 85,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "readme"
+            ],
+            "skill_files": [
+              ".agents/skills/od-feature-intake/SKILL.md",
+              ".agents/skills/od-pre-pr-review/SKILL.md",
+              ".claude/skills/od-feature-intake/SKILL.md",
+              ".claude/skills/od-pre-pr-review/SKILL.md",
+              "skills/action-choreography-director/SKILL.md",
+              "skills/anime-keyframe-motion-director/SKILL.md",
+              "skills/canvas-asset-wiring-auditor/SKILL.md",
+              "skills/character-casting-turnaround/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "skill-paths",
+                "readme"
+              ]
+            },
+            {
+              "id": "design",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "ginlix-ai/LangAlpha",
           "name": "LangAlpha",
           "description": "Claude Code for Financial Market",
           "language": "Python",
-          "stars": 2436,
+          "stars": 2443,
           "forks": 413,
           "created_at": "2026-01-18T02:31:54Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:41.333Z",
-          "pushed_at": "2026-12-24T03:47:18Z",
+          "last_updated": "2026-12-25T04:24:36.376Z",
+          "pushed_at": "2026-12-25T03:24:06Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1141,68 +1200,16 @@
           ]
         },
         {
-          "full_name": "nexu-io/opentv",
-          "name": "opentv",
-          "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-          "language": "TypeScript",
-          "stars": 2373,
-          "forks": 470,
-          "created_at": "2026-12-14T16:35:31Z",
-          "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:41.985Z",
-          "pushed_at": "2026-12-24T04:38:22Z",
-          "relevance": {
-            "score": 85,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme"
-            ],
-            "skill_files": [
-              ".agents/skills/od-feature-intake/SKILL.md",
-              ".agents/skills/od-pre-pr-review/SKILL.md",
-              ".claude/skills/od-feature-intake/SKILL.md",
-              ".claude/skills/od-pre-pr-review/SKILL.md",
-              "skills/action-choreography-director/SKILL.md",
-              "skills/anime-keyframe-motion-director/SKILL.md",
-              "skills/canvas-asset-wiring-auditor/SKILL.md",
-              "skills/character-casting-turnaround/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "skill-paths",
-                "readme"
-              ]
-            },
-            {
-              "id": "design",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "openartifactsai/open-artifacts",
           "name": "open-artifacts",
           "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
           "language": "TypeScript",
-          "stars": 2069,
-          "forks": 175,
+          "stars": 2092,
+          "forks": 178,
           "created_at": "2026-11-17T02:25:25Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:42.822Z",
-          "pushed_at": "2026-12-23T16:36:03Z",
+          "last_updated": "2026-12-25T04:24:38.119Z",
+          "pushed_at": "2026-12-25T02:28:14Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1261,11 +1268,11 @@
           "name": "fanqiecli",
           "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
           "language": "PowerShell",
-          "stars": 815,
-          "forks": 89,
+          "stars": 925,
+          "forks": 105,
           "created_at": "2026-12-13T13:25:49Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:44.152Z",
+          "last_updated": "2026-12-25T04:24:38.750Z",
           "pushed_at": "2026-12-21T03:37:32Z",
           "relevance": {
             "score": 90,
@@ -1296,63 +1303,16 @@
           ]
         },
         {
-          "full_name": "Horace-Maxwell/horosa-skill",
-          "name": "horosa-skill",
-          "description": "地表最强全能玄学术数Skill | THE BEST astrology & divination & metaphysics skill",
-          "language": "Python",
-          "stars": 732,
-          "forks": 120,
-          "created_at": "2026-04-04T20:39:55Z",
-          "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:43.534Z",
-          "pushed_at": "2026-12-24T00:21:08Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/horosa-agent/SKILL.md",
-              "horosa-skill/src/horosa_skill/agent_skill/horosa-agent/SKILL.md",
-              "skills/horosa-agent/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "lusor-ai/lusor",
           "name": "lusor",
-          "description": "Mobile infrastructure for AI agents. Deploy real iPhones and Androids in the cloud. Scrape, crawl, map and interact with every screen.",
+          "description": "Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud.",
           "language": "TypeScript",
-          "stars": 659,
-          "forks": 134,
+          "stars": 903,
+          "forks": 155,
           "created_at": "2026-10-01T14:47:05Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:45.976Z",
-          "pushed_at": "2026-12-23T21:07:23Z",
+          "last_updated": "2026-12-25T04:24:40.283Z",
+          "pushed_at": "2026-12-25T04:22:59Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1393,13 +1353,60 @@
               ]
             },
             {
-              "id": "deployment",
+              "id": "security",
               "evidence": [
-                "description"
+                "readme"
               ]
             },
             {
-              "id": "security",
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "Horace-Maxwell/horosa-skill",
+          "name": "horosa-skill",
+          "description": "地表最强全能玄学术数Skill | THE BEST astrology & divination & metaphysics skill",
+          "language": "Python",
+          "stars": 736,
+          "forks": 120,
+          "created_at": "2026-04-04T20:39:55Z",
+          "discovered_at": "2026-12-22T05:20:29.592Z",
+          "last_updated": "2026-12-25T04:24:39.489Z",
+          "pushed_at": "2026-12-24T00:21:08Z",
+          "relevance": {
+            "score": 95,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".agents/skills/horosa-agent/SKILL.md",
+              "horosa-skill/src/horosa_skill/agent_skill/horosa-agent/SKILL.md",
+              "skills/horosa-agent/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "research",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
               "evidence": [
                 "readme"
               ]
@@ -1411,12 +1418,12 @@
           "name": "accounted",
           "description": "The Open Source ERP Built for Agents",
           "language": "TypeScript",
-          "stars": 537,
-          "forks": 159,
+          "stars": 538,
+          "forks": 160,
           "created_at": "2026-02-13T14:34:18Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:45.294Z",
-          "pushed_at": "2026-12-24T04:40:37Z",
+          "last_updated": "2026-12-25T04:24:41.296Z",
+          "pushed_at": "2026-12-25T03:05:15Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1470,12 +1477,12 @@
           "name": "awesome-motion-design-agent-skills",
           "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
           "language": "Python",
-          "stars": 368,
-          "forks": 83,
+          "stars": 369,
+          "forks": 86,
           "created_at": "2026-06-18T01:00:39Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:46.627Z",
-          "pushed_at": "2026-12-24T02:45:16Z",
+          "last_updated": "2026-12-25T04:24:41.896Z",
+          "pushed_at": "2026-12-25T02:14:15Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -1544,12 +1551,12 @@
           "name": "agent-trace",
           "description": "Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM. Reads Claude Code, Codex, Copilot, Cursor/Grok Build, Gemini CLI and OpenCode sessions, plus Entire checkpoints, git-ai notes and Agent Trace records.",
           "language": "Python",
-          "stars": 308,
-          "forks": 43,
+          "stars": 310,
+          "forks": 51,
           "created_at": "2026-03-15T08:09:45Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:47.348Z",
-          "pushed_at": "2026-12-24T03:04:13Z",
+          "last_updated": "2026-12-25T04:24:42.584Z",
+          "pushed_at": "2026-12-24T21:08:59Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1590,7 +1597,7 @@
           "forks": 5,
           "created_at": "2026-03-21T00:02:31Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:48.037Z",
+          "last_updated": "2026-12-25T04:24:43.292Z",
           "pushed_at": "2026-12-22T05:19:44Z",
           "relevance": {
             "score": 75,
@@ -1642,7 +1649,7 @@
           "forks": 10,
           "created_at": "2026-06-09T15:06:10Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:48.875Z",
+          "last_updated": "2026-12-25T04:24:44.090Z",
           "pushed_at": "2026-12-23T03:53:38Z",
           "relevance": {
             "score": 75,
@@ -1725,7 +1732,7 @@
           "forks": 1,
           "created_at": "2026-03-25T15:20:23Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:49.602Z",
+          "last_updated": "2026-12-25T04:24:44.789Z",
           "pushed_at": "2026-12-22T05:10:03Z",
           "relevance": {
             "score": 95,
@@ -1772,7 +1779,7 @@
           "forks": 8,
           "created_at": "2026-08-18T15:33:19Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:50.200Z",
+          "last_updated": "2026-12-25T04:24:45.484Z",
           "pushed_at": "2026-12-21T03:41:45Z",
           "relevance": {
             "score": 75,
@@ -1810,8 +1817,8 @@
           "forks": 9,
           "created_at": "2026-11-17T21:09:58Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:50.994Z",
-          "pushed_at": "2026-12-23T23:43:24Z",
+          "last_updated": "2026-12-25T04:24:46.261Z",
+          "pushed_at": "2026-12-25T02:49:53Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1851,12 +1858,12 @@
           "name": "gumroad-resources",
           "description": "Auto-synced mirror of every free Early AI-dopters Gumroad resource. Newest first.",
           "language": "Python",
-          "stars": 52,
+          "stars": 53,
           "forks": 25,
           "created_at": "2026-08-10T21:48:02Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:52.011Z",
-          "pushed_at": "2026-12-24T04:14:13Z",
+          "last_updated": "2026-12-25T04:24:47.221Z",
+          "pushed_at": "2026-12-25T03:38:35Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1936,8 +1943,8 @@
           "forks": 29,
           "created_at": "2026-02-18T03:11:34Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:52.859Z",
-          "pushed_at": "2026-12-24T03:25:37Z",
+          "last_updated": "2026-12-25T04:24:48.077Z",
+          "pushed_at": "2026-12-24T21:23:21Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2006,8 +2013,8 @@
           "forks": 18,
           "created_at": "2026-05-03T23:20:35Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:53.573Z",
-          "pushed_at": "2026-12-23T16:52:49Z",
+          "last_updated": "2026-12-25T04:24:48.831Z",
+          "pushed_at": "2026-12-24T16:40:42Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2059,8 +2066,8 @@
           "forks": 1,
           "created_at": "2026-12-02T21:16:18Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:54.265Z",
-          "pushed_at": "2026-12-24T04:34:02Z",
+          "last_updated": "2026-12-25T04:24:49.529Z",
+          "pushed_at": "2026-12-25T04:12:08Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2137,7 +2144,7 @@
           "forks": 7,
           "created_at": "2026-12-15T00:47:26Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:54.951Z",
+          "last_updated": "2026-12-25T04:24:50.293Z",
           "pushed_at": "2026-12-24T02:21:49Z",
           "relevance": {
             "score": 75,
@@ -2182,8 +2189,8 @@
           "forks": 25,
           "created_at": "2025-08-20T23:47:52Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:55.813Z",
-          "pushed_at": "2026-12-24T01:40:00Z",
+          "last_updated": "2026-12-25T04:24:51.090Z",
+          "pushed_at": "2026-12-25T00:04:34Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2221,8 +2228,8 @@
           "forks": 0,
           "created_at": "2026-02-21T06:25:27Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:56.626Z",
-          "pushed_at": "2026-12-23T08:10:37Z",
+          "last_updated": "2026-12-25T04:24:51.900Z",
+          "pushed_at": "2026-12-25T03:49:19Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2246,7 +2253,7 @@
           "forks": 2,
           "created_at": "2026-02-02T05:22:52Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:57.646Z",
+          "last_updated": "2026-12-25T04:24:52.763Z",
           "pushed_at": "2026-12-22T18:36:20Z",
           "relevance": {
             "score": 75,
@@ -2304,7 +2311,7 @@
           "forks": 0,
           "created_at": "2026-04-20T02:28:36Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:42:58.731Z",
+          "last_updated": "2026-12-25T04:24:53.972Z",
           "pushed_at": "2026-12-23T16:57:47Z",
           "relevance": {
             "score": 75,
@@ -2342,8 +2349,8 @@
           "forks": 91,
           "created_at": "2026-06-06T00:29:04Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:42:59.692Z",
-          "pushed_at": "2026-12-23T20:33:04Z",
+          "last_updated": "2026-12-25T04:24:54.749Z",
+          "pushed_at": "2026-12-25T04:04:34Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2394,8 +2401,8 @@
           "forks": 0,
           "created_at": "2026-07-10T22:09:57Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:00.523Z",
-          "pushed_at": "2026-12-22T05:12:13Z",
+          "last_updated": "2026-12-25T04:24:55.546Z",
+          "pushed_at": "2026-12-24T22:36:15Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2439,8 +2446,8 @@
           "forks": 0,
           "created_at": "2026-06-11T11:29:52Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:43:01.228Z",
-          "pushed_at": "2026-12-24T03:17:07Z",
+          "last_updated": "2026-12-25T04:24:56.318Z",
+          "pushed_at": "2026-12-25T04:00:20Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2521,8 +2528,8 @@
           "forks": 0,
           "created_at": "2025-12-08T03:05:02Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:43:03.583Z",
-          "pushed_at": "2026-12-24T03:34:35Z",
+          "last_updated": "2026-12-25T04:24:56.956Z",
+          "pushed_at": "2026-12-25T04:03:25Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -2570,54 +2577,16 @@
           ]
         },
         {
-          "full_name": "hirsel-lang/hirsel",
-          "name": "hirsel",
-          "description": "Good fences make fast systems.",
-          "language": "C",
-          "stars": 7,
-          "forks": 1,
-          "created_at": "2026-10-16T21:06:05Z",
-          "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:02.157Z",
-          "pushed_at": "2026-12-24T04:41:46Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/hirsel/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "liuyejinghong/quant-field-notes",
           "name": "quant-field-notes",
-          "description": "An institutional quant brain for AI agents: 485 primary-source quant modules + 4 zero-dep Python stdlib skills (research, repo scan, 6-layer overfitting audit, trade forensics). Free forever. MITNC-1.0 default (46 adapted upstream portions retain CC BY 4.0).",
+          "description": "An institutional quant brain for AI agents: 486 primary-source quant modules + 4 zero-dep Python stdlib skills (research, repo scan, 6-layer overfitting audit, trade forensics). Free forever. MITNC-1.0 default (46 adapted upstream portions retain CC BY 4.0).",
           "language": "Python",
-          "stars": 7,
+          "stars": 8,
           "forks": 0,
           "created_at": "2026-12-09T16:37:42Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:43:02.819Z",
-          "pushed_at": "2026-12-23T15:04:38Z",
+          "last_updated": "2026-12-25T04:24:58.586Z",
+          "pushed_at": "2026-12-24T20:56:47Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2656,16 +2625,101 @@
           ]
         },
         {
+          "full_name": "hirsel-lang/hirsel",
+          "name": "hirsel",
+          "description": "Good fences make fast systems.",
+          "language": "C",
+          "stars": 7,
+          "forks": 1,
+          "created_at": "2026-10-16T21:06:05Z",
+          "discovered_at": "2026-12-22T05:20:29.592Z",
+          "last_updated": "2026-12-25T04:24:57.903Z",
+          "pushed_at": "2026-12-25T04:15:19Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/hirsel/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "treyhuffine/ri",
+          "name": "ri",
+          "description": "",
+          "language": "TypeScript",
+          "stars": 7,
+          "forks": 0,
+          "created_at": "2026-05-27T22:10:47Z",
+          "discovered_at": "2026-12-22T05:20:29.592Z",
+          "last_updated": "2026-12-25T04:25:00.228Z",
+          "pushed_at": "2026-12-24T20:29:01Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".agents/skills/tiptap/SKILL.md",
+              "skills/browser/SKILL.md",
+              "skills/result-review/SKILL.md",
+              "skills/tasks-notes/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "obywans/human-touch",
           "name": "human-touch",
-          "description": "HumanTouch (/human) v3.6.7: writing-quality skill for Claude Code, Codex, Gemini CLI, ChatGPT and local models. Natural rewrite, code-safe edits, plain mode, source review, Unicode cleaning, metadata, watermark audit. Updated December 2026 by Obywans, S.O.F.I.A and Leonardo.",
+          "description": "HumanTouch (/human) v3.6.8: writing-quality skill for Claude Code, Codex, Gemini CLI, ChatGPT and local models. Natural rewrite, code-safe edits, plain mode, source review, Unicode cleaning, metadata, watermark audit. Updated December 2026 by Obywans, S.O.F.I.A and Leonardo.",
           "language": "Python",
           "stars": 6,
           "forks": 0,
           "created_at": "2026-10-03T10:19:44Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:04.531Z",
-          "pushed_at": "2026-12-22T06:09:35Z",
+          "last_updated": "2026-12-25T04:24:59.167Z",
+          "pushed_at": "2026-12-24T09:54:33Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2708,32 +2762,36 @@
           ]
         },
         {
-          "full_name": "treyhuffine/ri",
-          "name": "ri",
-          "description": "",
-          "language": "TypeScript",
+          "full_name": "ThumbsUp-HQ/kanban",
+          "name": "kanban",
+          "description": "An AI Second, Security First Kanban; Break your requirements into discrete units of work and then /swarm.",
+          "language": "Python",
           "stars": 6,
           "forks": 0,
-          "created_at": "2026-05-27T22:10:47Z",
-          "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:05.513Z",
-          "pushed_at": "2026-12-24T02:27:49Z",
+          "created_at": "2026-11-16T00:44:36Z",
+          "discovered_at": "2026-12-25T04:24:32.116Z",
+          "last_updated": "2026-12-25T04:25:13.998Z",
+          "pushed_at": "2026-12-25T04:24:19Z",
           "relevance": {
-            "score": 75,
+            "score": 65,
             "evidence": [
               "skill-file",
-              "readme",
-              "install-guide"
+              "readme"
             ],
             "skill_files": [
-              ".agents/skills/tiptap/SKILL.md",
-              "skills/browser/SKILL.md",
-              "skills/result-review/SKILL.md",
-              "skills/tasks-notes/SKILL.md"
+              ".agents/skills/kanban-admin/SKILL.md",
+              ".agents/skills/kanban-agent-manager/SKILL.md",
+              ".agents/skills/kanban-ticket/SKILL.md"
             ],
             "structural": true
           },
           "system_tags": [
+            {
+              "id": "spreadsheets",
+              "evidence": [
+                "readme"
+              ]
+            },
             {
               "id": "frontend",
               "evidence": [
@@ -2751,6 +2809,24 @@
               "evidence": [
                 "readme"
               ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "security",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
             }
           ]
         },
@@ -2763,7 +2839,7 @@
           "forks": 1,
           "created_at": "2026-09-21T06:27:31Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:06.382Z",
+          "last_updated": "2026-12-25T04:25:01.247Z",
           "pushed_at": "2026-12-23T05:41:08Z",
           "relevance": {
             "score": 95,
@@ -2821,8 +2897,8 @@
           "forks": 1,
           "created_at": "2026-11-20T17:10:56Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:07.015Z",
-          "pushed_at": "2026-12-24T03:52:21Z",
+          "last_updated": "2026-12-25T04:25:01.986Z",
+          "pushed_at": "2026-12-24T05:31:17Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2872,14 +2948,14 @@
         {
           "full_name": "generosomm/universal-web-dev",
           "name": "universal-web-dev",
-          "description": "Free AI coding skill that plans, builds, tests and scores any website for launch. Routes each task to the right expert from 34 pinned community skills.",
+          "description": "Free AI coding skill that helps you plan, build and test a website until it's safe to launch. Routes each task to the right expert from 39 pinned community skills.",
           "language": "Python",
           "stars": 5,
           "forks": 0,
           "created_at": "2026-10-20T10:33:49Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:07.774Z",
-          "pushed_at": "2026-12-23T10:53:44Z",
+          "last_updated": "2026-12-25T04:25:02.646Z",
+          "pushed_at": "2026-12-25T03:55:15Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2919,6 +2995,12 @@
               ]
             },
             {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
               "id": "deployment",
               "evidence": [
                 "readme"
@@ -2947,8 +3029,8 @@
           "forks": 0,
           "created_at": "2026-12-09T04:53:53Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:08.499Z",
-          "pushed_at": "2026-12-24T03:09:30Z",
+          "last_updated": "2026-12-25T04:25:03.283Z",
+          "pushed_at": "2026-12-25T03:44:50Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2978,8 +3060,8 @@
           "forks": 0,
           "created_at": "2026-05-05T20:29:10Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:09.238Z",
-          "pushed_at": "2026-12-24T01:30:32Z",
+          "last_updated": "2026-12-25T04:25:04.012Z",
+          "pushed_at": "2026-12-25T03:12:46Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -3002,8 +3084,8 @@
           "forks": 0,
           "created_at": "2026-10-28T12:46:35Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:43:10.108Z",
-          "pushed_at": "2026-12-23T07:36:48Z",
+          "last_updated": "2026-12-25T04:25:04.825Z",
+          "pushed_at": "2026-12-24T15:09:01Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -3067,7 +3149,7 @@
           "forks": 0,
           "created_at": "2026-12-20T05:47:11Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:43:10.799Z",
+          "last_updated": "2026-12-25T04:25:05.663Z",
           "pushed_at": "2026-12-21T03:38:05Z",
           "relevance": {
             "score": 75,
@@ -3091,51 +3173,6 @@
           ]
         },
         {
-          "full_name": "ricfulop/mit-cba-gigalean",
-          "name": "mit-cba-gigalean",
-          "description": "MIT CBA GigaLean Repository — Continually auto-updated, auto-classified, RLM index of millions of Lean 4 and formal proofs",
-          "language": "Python",
-          "stars": 4,
-          "forks": 0,
-          "created_at": "2026-12-06T20:40:18Z",
-          "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:43:11.648Z",
-          "pushed_at": "2026-12-24T04:14:28Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "docs/skills/gigalean/SKILL.md",
-              "skills/gigalean/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "research",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "zzalancelot/dsh-pstack",
           "name": "dsh-pstack",
           "description": "基于 Lauren Tan（@poteto）原创的 pstack 工作流，专为 DeepSeek Harness 移植与增强。支持多模型协作、异步派单、多会话并行开发与独立集成验收。｜ An enhanced port of Lauren Tan’s (@poteto) original pstack workflow for DeepSeek Harness, featuring multi-model orchestration, asynchronous delegation, parallel sessions and independent integration testing.",
@@ -3144,8 +3181,8 @@
           "forks": 3,
           "created_at": "2026-12-10T06:19:53Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:12.341Z",
-          "pushed_at": "2026-12-23T16:39:20Z",
+          "last_updated": "2026-12-25T04:25:07.314Z",
+          "pushed_at": "2026-12-24T09:32:37Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -3201,8 +3238,8 @@
           "forks": 1,
           "created_at": "2026-10-05T23:12:06Z",
           "discovered_at": "2026-12-23T04:37:04.295Z",
-          "last_updated": "2026-12-24T04:43:12.964Z",
-          "pushed_at": "2026-12-24T04:15:44Z",
+          "last_updated": "2026-12-25T04:25:07.872Z",
+          "pushed_at": "2026-12-24T10:45:49Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -3240,7 +3277,7 @@
           "forks": 1,
           "created_at": "2026-12-17T05:03:08Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:13.696Z",
+          "last_updated": "2026-12-25T04:25:08.603Z",
           "pushed_at": "2026-12-22T17:23:32Z",
           "relevance": {
             "score": 95,
@@ -3281,8 +3318,8 @@
           "forks": 1,
           "created_at": "2026-12-06T01:05:50Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:14.353Z",
-          "pushed_at": "2026-12-24T03:09:11Z",
+          "last_updated": "2026-12-25T04:25:09.242Z",
+          "pushed_at": "2026-12-25T03:16:03Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -3328,7 +3365,7 @@
           "forks": 0,
           "created_at": "2026-05-30T06:23:59Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-24T04:43:15.179Z",
+          "last_updated": "2026-12-25T04:25:10.176Z",
           "pushed_at": "2026-12-22T05:11:31Z",
           "relevance": {
             "score": 75,
@@ -3422,7 +3459,7 @@
           "forks": 0,
           "created_at": "2026-10-12T06:50:37Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-24T04:43:15.989Z",
+          "last_updated": "2026-12-25T04:25:10.980Z",
           "pushed_at": "2026-12-21T12:34:06Z",
           "relevance": {
             "score": 75,
@@ -5747,9 +5784,9 @@
     }
   ],
   "report": {
-    "updated_at": "2026-12-24T04:42:36.801Z",
-    "accepted": 0,
-    "attempted": 0,
+    "updated_at": "2026-12-25T04:24:32.116Z",
+    "accepted": 1,
+    "attempted": 1,
     "skipped": [],
     "warnings": []
   }
