@@ -816,19 +816,19 @@
     {
       "start": "2026-12-21",
       "end": "2026-12-28",
-      "updated_at": "2026-12-25T04:24:32.116Z",
+      "updated_at": "2026-12-26T04:23:03.496Z",
       "repositories": [
         {
           "full_name": "firecrawl/firecrawl",
           "name": "firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "language": "TypeScript",
-          "stars": 223784,
-          "forks": 11672,
+          "stars": 224049,
+          "forks": 11681,
           "created_at": "2024-04-15T21:02:29Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:32.956Z",
-          "pushed_at": "2026-12-25T01:17:01Z",
+          "last_updated": "2026-12-26T04:23:04.421Z",
+          "pushed_at": "2026-12-26T04:02:45Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -865,12 +865,12 @@
           "name": "taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
           "language": "JavaScript",
-          "stars": 133318,
-          "forks": 9069,
+          "stars": 133634,
+          "forks": 9086,
           "created_at": "2026-02-19T21:44:05Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:33.695Z",
-          "pushed_at": "2026-12-25T04:21:16Z",
+          "last_updated": "2026-12-26T04:23:05.255Z",
+          "pushed_at": "2026-12-26T04:12:40Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -932,12 +932,12 @@
           "name": "sculta",
           "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "language": "Rust",
-          "stars": 37682,
-          "forks": 2903,
+          "stars": 38621,
+          "forks": 2980,
           "created_at": "2026-12-02T18:09:07Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:34.313Z",
-          "pushed_at": "2026-12-24T04:58:10Z",
+          "last_updated": "2026-12-26T04:23:05.994Z",
+          "pushed_at": "2026-12-25T08:10:52Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -974,7 +974,7 @@
           "forks": 146,
           "created_at": "2023-12-27T22:47:28Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:34.923Z",
+          "last_updated": "2026-12-26T04:23:06.813Z",
           "pushed_at": "2026-12-23T02:48:39Z",
           "relevance": {
             "score": 75,
@@ -1008,8 +1008,8 @@
           "forks": 421,
           "created_at": "2026-07-24T07:28:41Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:35.593Z",
-          "pushed_at": "2026-12-25T04:13:07Z",
+          "last_updated": "2026-12-26T04:23:07.620Z",
+          "pushed_at": "2026-12-25T18:48:07Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1069,12 +1069,12 @@
           "name": "opentv",
           "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
           "language": "TypeScript",
-          "stars": 2479,
-          "forks": 490,
+          "stars": 2561,
+          "forks": 504,
           "created_at": "2026-12-14T16:35:31Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:37.124Z",
-          "pushed_at": "2026-12-24T20:00:36Z",
+          "last_updated": "2026-12-26T04:23:08.413Z",
+          "pushed_at": "2026-12-26T04:19:16Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1121,12 +1121,12 @@
           "name": "LangAlpha",
           "description": "Claude Code for Financial Market",
           "language": "Python",
-          "stars": 2443,
-          "forks": 413,
+          "stars": 2446,
+          "forks": 414,
           "created_at": "2026-01-18T02:31:54Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:36.376Z",
-          "pushed_at": "2026-12-25T03:24:06Z",
+          "last_updated": "2026-12-26T04:23:09.654Z",
+          "pushed_at": "2026-12-26T04:15:16Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1204,12 +1204,12 @@
           "name": "open-artifacts",
           "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
           "language": "TypeScript",
-          "stars": 2092,
-          "forks": 178,
+          "stars": 2117,
+          "forks": 179,
           "created_at": "2026-11-17T02:25:25Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:38.119Z",
-          "pushed_at": "2026-12-25T02:28:14Z",
+          "last_updated": "2026-12-26T04:23:10.573Z",
+          "pushed_at": "2026-12-26T03:15:04Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1264,55 +1264,16 @@
           ]
         },
         {
-          "full_name": "crispens/fanqiecli",
-          "name": "fanqiecli",
-          "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
-          "language": "PowerShell",
-          "stars": 925,
-          "forks": 105,
-          "created_at": "2026-12-13T13:25:49Z",
-          "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:38.750Z",
-          "pushed_at": "2026-12-21T03:37:32Z",
-          "relevance": {
-            "score": 90,
-            "evidence": [
-              "skill-file",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/fanqie-cli/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "automation",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "lusor-ai/lusor",
           "name": "lusor",
-          "description": "Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud.",
+          "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "language": "TypeScript",
-          "stars": 903,
-          "forks": 155,
+          "stars": 1098,
+          "forks": 184,
           "created_at": "2026-10-01T14:47:05Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:40.283Z",
-          "pushed_at": "2026-12-25T04:22:59Z",
+          "last_updated": "2026-12-26T04:23:12.258Z",
+          "pushed_at": "2026-12-26T03:18:30Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1353,9 +1314,21 @@
               ]
             },
             {
+              "id": "deployment",
+              "evidence": [
+                "description"
+              ]
+            },
+            {
               "id": "security",
               "evidence": [
                 "readme"
+              ]
+            },
+            {
+              "id": "tasks",
+              "evidence": [
+                "skill-paths"
               ]
             },
             {
@@ -1367,15 +1340,54 @@
           ]
         },
         {
+          "full_name": "crispens/fanqiecli",
+          "name": "fanqiecli",
+          "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+          "language": "PowerShell",
+          "stars": 966,
+          "forks": 108,
+          "created_at": "2026-12-13T13:25:49Z",
+          "discovered_at": "2026-12-21T03:46:03.037Z",
+          "last_updated": "2026-12-26T04:23:11.333Z",
+          "pushed_at": "2026-12-21T03:37:32Z",
+          "relevance": {
+            "score": 90,
+            "evidence": [
+              "skill-file",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/fanqie-cli/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "automation",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "Horace-Maxwell/horosa-skill",
           "name": "horosa-skill",
           "description": "地表最强全能玄学术数Skill | THE BEST astrology & divination & metaphysics skill",
           "language": "Python",
-          "stars": 736,
-          "forks": 120,
+          "stars": 738,
+          "forks": 121,
           "created_at": "2026-04-04T20:39:55Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:39.489Z",
+          "last_updated": "2026-12-26T04:23:13.591Z",
           "pushed_at": "2026-12-24T00:21:08Z",
           "relevance": {
             "score": 95,
@@ -1419,11 +1431,11 @@
           "description": "The Open Source ERP Built for Agents",
           "language": "TypeScript",
           "stars": 538,
-          "forks": 160,
+          "forks": 161,
           "created_at": "2026-02-13T14:34:18Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:41.296Z",
-          "pushed_at": "2026-12-25T03:05:15Z",
+          "last_updated": "2026-12-26T04:23:14.946Z",
+          "pushed_at": "2026-12-26T02:27:40Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1477,11 +1489,11 @@
           "name": "awesome-motion-design-agent-skills",
           "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
           "language": "Python",
-          "stars": 369,
-          "forks": 86,
+          "stars": 371,
+          "forks": 87,
           "created_at": "2026-06-18T01:00:39Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:41.896Z",
+          "last_updated": "2026-12-26T04:23:15.636Z",
           "pushed_at": "2026-12-25T02:14:15Z",
           "relevance": {
             "score": 100,
@@ -1551,12 +1563,12 @@
           "name": "agent-trace",
           "description": "Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM. Reads Claude Code, Codex, Copilot, Cursor/Grok Build, Gemini CLI and OpenCode sessions, plus Entire checkpoints, git-ai notes and Agent Trace records.",
           "language": "Python",
-          "stars": 310,
-          "forks": 51,
+          "stars": 311,
+          "forks": 54,
           "created_at": "2026-03-15T08:09:45Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:42.584Z",
-          "pushed_at": "2026-12-24T21:08:59Z",
+          "last_updated": "2026-12-26T04:23:16.426Z",
+          "pushed_at": "2026-12-26T04:03:30Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1597,7 +1609,7 @@
           "forks": 5,
           "created_at": "2026-03-21T00:02:31Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:43.292Z",
+          "last_updated": "2026-12-26T04:23:17.324Z",
           "pushed_at": "2026-12-22T05:19:44Z",
           "relevance": {
             "score": 75,
@@ -1649,7 +1661,7 @@
           "forks": 10,
           "created_at": "2026-06-09T15:06:10Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:44.090Z",
+          "last_updated": "2026-12-26T04:23:18.568Z",
           "pushed_at": "2026-12-23T03:53:38Z",
           "relevance": {
             "score": 75,
@@ -1732,7 +1744,7 @@
           "forks": 1,
           "created_at": "2026-03-25T15:20:23Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:44.789Z",
+          "last_updated": "2026-12-26T04:23:19.426Z",
           "pushed_at": "2026-12-22T05:10:03Z",
           "relevance": {
             "score": 95,
@@ -1779,7 +1791,7 @@
           "forks": 8,
           "created_at": "2026-08-18T15:33:19Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:45.484Z",
+          "last_updated": "2026-12-26T04:23:20.269Z",
           "pushed_at": "2026-12-21T03:41:45Z",
           "relevance": {
             "score": 75,
@@ -1817,8 +1829,8 @@
           "forks": 9,
           "created_at": "2026-11-17T21:09:58Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:46.261Z",
-          "pushed_at": "2026-12-25T02:49:53Z",
+          "last_updated": "2026-12-26T04:23:21.189Z",
+          "pushed_at": "2026-12-26T01:18:49Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1862,8 +1874,8 @@
           "forks": 25,
           "created_at": "2026-08-10T21:48:02Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:47.221Z",
-          "pushed_at": "2026-12-25T03:38:35Z",
+          "last_updated": "2026-12-26T04:23:22.185Z",
+          "pushed_at": "2026-12-26T03:41:55Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1943,8 +1955,8 @@
           "forks": 29,
           "created_at": "2026-02-18T03:11:34Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:48.077Z",
-          "pushed_at": "2026-12-24T21:23:21Z",
+          "last_updated": "2026-12-26T04:23:23.034Z",
+          "pushed_at": "2026-12-26T03:56:44Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2013,7 +2025,7 @@
           "forks": 18,
           "created_at": "2026-05-03T23:20:35Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:48.831Z",
+          "last_updated": "2026-12-26T04:23:23.839Z",
           "pushed_at": "2026-12-24T16:40:42Z",
           "relevance": {
             "score": 75,
@@ -2066,8 +2078,8 @@
           "forks": 1,
           "created_at": "2026-12-02T21:16:18Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:49.529Z",
-          "pushed_at": "2026-12-25T04:12:08Z",
+          "last_updated": "2026-12-26T04:23:24.609Z",
+          "pushed_at": "2026-12-26T04:06:57Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2144,7 +2156,7 @@
           "forks": 7,
           "created_at": "2026-12-15T00:47:26Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:50.293Z",
+          "last_updated": "2026-12-26T04:23:25.611Z",
           "pushed_at": "2026-12-24T02:21:49Z",
           "relevance": {
             "score": 75,
@@ -2189,8 +2201,8 @@
           "forks": 25,
           "created_at": "2025-08-20T23:47:52Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:51.090Z",
-          "pushed_at": "2026-12-25T00:04:34Z",
+          "last_updated": "2026-12-26T04:23:26.630Z",
+          "pushed_at": "2026-12-26T04:05:56Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2228,8 +2240,8 @@
           "forks": 0,
           "created_at": "2026-02-21T06:25:27Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:51.900Z",
-          "pushed_at": "2026-12-25T03:49:19Z",
+          "last_updated": "2026-12-26T04:23:27.467Z",
+          "pushed_at": "2026-12-25T08:42:05Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2253,7 +2265,7 @@
           "forks": 2,
           "created_at": "2026-02-02T05:22:52Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:52.763Z",
+          "last_updated": "2026-12-26T04:23:28.352Z",
           "pushed_at": "2026-12-22T18:36:20Z",
           "relevance": {
             "score": 75,
@@ -2311,8 +2323,8 @@
           "forks": 0,
           "created_at": "2026-04-20T02:28:36Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:53.972Z",
-          "pushed_at": "2026-12-23T16:57:47Z",
+          "last_updated": "2026-12-26T04:23:29.436Z",
+          "pushed_at": "2026-12-25T11:07:32Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2349,8 +2361,8 @@
           "forks": 91,
           "created_at": "2026-06-06T00:29:04Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:54.749Z",
-          "pushed_at": "2026-12-25T04:04:34Z",
+          "last_updated": "2026-12-26T04:23:30.351Z",
+          "pushed_at": "2026-12-26T02:41:17Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2401,8 +2413,8 @@
           "forks": 0,
           "created_at": "2026-07-10T22:09:57Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:55.546Z",
-          "pushed_at": "2026-12-24T22:36:15Z",
+          "last_updated": "2026-12-26T04:23:31.130Z",
+          "pushed_at": "2026-12-25T19:36:34Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2446,8 +2458,8 @@
           "forks": 0,
           "created_at": "2026-06-11T11:29:52Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:56.318Z",
-          "pushed_at": "2026-12-25T04:00:20Z",
+          "last_updated": "2026-12-26T04:23:31.957Z",
+          "pushed_at": "2026-12-26T02:56:30Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2528,8 +2540,8 @@
           "forks": 0,
           "created_at": "2025-12-08T03:05:02Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:56.956Z",
-          "pushed_at": "2026-12-25T04:03:25Z",
+          "last_updated": "2026-12-26T04:23:32.725Z",
+          "pushed_at": "2026-12-26T01:52:56Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -2585,8 +2597,8 @@
           "forks": 0,
           "created_at": "2026-12-09T16:37:42Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:24:58.586Z",
-          "pushed_at": "2026-12-24T20:56:47Z",
+          "last_updated": "2026-12-26T04:23:33.519Z",
+          "pushed_at": "2026-12-26T03:18:24Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2633,8 +2645,8 @@
           "forks": 1,
           "created_at": "2026-10-16T21:06:05Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:57.903Z",
-          "pushed_at": "2026-12-25T04:15:19Z",
+          "last_updated": "2026-12-26T04:23:34.484Z",
+          "pushed_at": "2026-12-26T04:22:16Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2671,8 +2683,8 @@
           "forks": 0,
           "created_at": "2026-05-27T22:10:47Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:00.228Z",
-          "pushed_at": "2026-12-24T20:29:01Z",
+          "last_updated": "2026-12-26T04:23:35.336Z",
+          "pushed_at": "2026-12-25T22:19:13Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2718,7 +2730,7 @@
           "forks": 0,
           "created_at": "2026-10-03T10:19:44Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:24:59.167Z",
+          "last_updated": "2026-12-26T04:23:36.281Z",
           "pushed_at": "2026-12-24T09:54:33Z",
           "relevance": {
             "score": 100,
@@ -2770,8 +2782,8 @@
           "forks": 0,
           "created_at": "2026-11-16T00:44:36Z",
           "discovered_at": "2026-12-25T04:24:32.116Z",
-          "last_updated": "2026-12-25T04:25:13.998Z",
-          "pushed_at": "2026-12-25T04:24:19Z",
+          "last_updated": "2026-12-26T04:23:39.713Z",
+          "pushed_at": "2026-12-26T03:17:22Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2839,7 +2851,7 @@
           "forks": 1,
           "created_at": "2026-09-21T06:27:31Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:01.247Z",
+          "last_updated": "2026-12-26T04:23:40.821Z",
           "pushed_at": "2026-12-23T05:41:08Z",
           "relevance": {
             "score": 95,
@@ -2897,7 +2909,7 @@
           "forks": 1,
           "created_at": "2026-11-20T17:10:56Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:01.986Z",
+          "last_updated": "2026-12-26T04:23:41.728Z",
           "pushed_at": "2026-12-24T05:31:17Z",
           "relevance": {
             "score": 75,
@@ -2954,8 +2966,8 @@
           "forks": 0,
           "created_at": "2026-10-20T10:33:49Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:02.646Z",
-          "pushed_at": "2026-12-25T03:55:15Z",
+          "last_updated": "2026-12-26T04:23:42.612Z",
+          "pushed_at": "2026-12-25T11:09:14Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -3029,8 +3041,8 @@
           "forks": 0,
           "created_at": "2026-12-09T04:53:53Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:03.283Z",
-          "pushed_at": "2026-12-25T03:44:50Z",
+          "last_updated": "2026-12-26T04:23:43.479Z",
+          "pushed_at": "2026-12-26T03:57:43Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -3060,8 +3072,8 @@
           "forks": 0,
           "created_at": "2026-05-05T20:29:10Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:04.012Z",
-          "pushed_at": "2026-12-25T03:12:46Z",
+          "last_updated": "2026-12-26T04:23:44.452Z",
+          "pushed_at": "2026-12-26T00:39:39Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -3084,8 +3096,8 @@
           "forks": 0,
           "created_at": "2026-10-28T12:46:35Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:25:04.825Z",
-          "pushed_at": "2026-12-24T15:09:01Z",
+          "last_updated": "2026-12-26T04:23:45.428Z",
+          "pushed_at": "2026-12-25T13:04:30Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -3149,7 +3161,7 @@
           "forks": 0,
           "created_at": "2026-12-20T05:47:11Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:25:05.663Z",
+          "last_updated": "2026-12-26T04:23:46.287Z",
           "pushed_at": "2026-12-21T03:38:05Z",
           "relevance": {
             "score": 75,
@@ -3181,7 +3193,7 @@
           "forks": 3,
           "created_at": "2026-12-10T06:19:53Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:07.314Z",
+          "last_updated": "2026-12-26T04:23:47.129Z",
           "pushed_at": "2026-12-24T09:32:37Z",
           "relevance": {
             "score": 75,
@@ -3238,8 +3250,8 @@
           "forks": 1,
           "created_at": "2026-10-05T23:12:06Z",
           "discovered_at": "2026-12-23T04:37:04.295Z",
-          "last_updated": "2026-12-25T04:25:07.872Z",
-          "pushed_at": "2026-12-24T10:45:49Z",
+          "last_updated": "2026-12-26T04:23:47.924Z",
+          "pushed_at": "2026-12-26T03:03:52Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -3277,7 +3289,7 @@
           "forks": 1,
           "created_at": "2026-12-17T05:03:08Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:08.603Z",
+          "last_updated": "2026-12-26T04:23:48.713Z",
           "pushed_at": "2026-12-22T17:23:32Z",
           "relevance": {
             "score": 95,
@@ -3318,8 +3330,8 @@
           "forks": 1,
           "created_at": "2026-12-06T01:05:50Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:09.242Z",
-          "pushed_at": "2026-12-25T03:16:03Z",
+          "last_updated": "2026-12-26T04:23:49.610Z",
+          "pushed_at": "2026-12-26T03:52:42Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -3365,7 +3377,7 @@
           "forks": 0,
           "created_at": "2026-05-30T06:23:59Z",
           "discovered_at": "2026-12-22T05:20:29.592Z",
-          "last_updated": "2026-12-25T04:25:10.176Z",
+          "last_updated": "2026-12-26T04:23:50.446Z",
           "pushed_at": "2026-12-22T05:11:31Z",
           "relevance": {
             "score": 75,
@@ -3459,7 +3471,7 @@
           "forks": 0,
           "created_at": "2026-10-12T06:50:37Z",
           "discovered_at": "2026-12-21T03:46:03.037Z",
-          "last_updated": "2026-12-25T04:25:10.980Z",
+          "last_updated": "2026-12-26T04:23:51.334Z",
           "pushed_at": "2026-12-21T12:34:06Z",
           "relevance": {
             "score": 75,
@@ -5784,9 +5796,9 @@
     }
   ],
   "report": {
-    "updated_at": "2026-12-25T04:24:32.116Z",
-    "accepted": 1,
-    "attempted": 1,
+    "updated_at": "2026-12-26T04:23:03.496Z",
+    "accepted": 0,
+    "attempted": 0,
     "skipped": [],
     "warnings": []
   }
