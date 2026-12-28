@@ -1,0 +1,870 @@
+{
+  "schema_version": 1,
+  "boundary": "2026-12-28",
+  "repositories": {
+    "anthropics/skills": {
+      "full_name": "anthropics/skills",
+      "stars": 212869,
+      "forks": 24832,
+      "observed_at": "2026-12-28T04:29:18.629Z",
+      "activity": 20.222631694500997,
+      "commits_sampled": 1,
+      "activity_capped": false
+    },
+    "openai/skills": {
+      "full_name": "openai/skills",
+      "stars": 30849,
+      "forks": 2228,
+      "observed_at": "2026-12-28T04:29:19.964Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "obra/superpowers": {
+      "full_name": "obra/superpowers",
+      "stars": 344627,
+      "forks": 30547,
+      "observed_at": "2026-12-28T04:29:21.223Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "vercel-labs/agent-skills": {
+      "full_name": "vercel-labs/agent-skills",
+      "stars": 36440,
+      "forks": 3216,
+      "observed_at": "2026-12-28T04:29:22.492Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "composiohq/awesome-claude-skills": {
+      "full_name": "ComposioHQ/awesome-claude-skills",
+      "stars": 82357,
+      "forks": 10602,
+      "observed_at": "2026-12-28T04:29:24.258Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "huggingface/skills": {
+      "full_name": "huggingface/skills",
+      "stars": 11576,
+      "forks": 844,
+      "observed_at": "2026-12-28T04:29:25.679Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "aaaaqwq/agi-super-team": {
+      "full_name": "aAAaqwq/AGI-Super-Team",
+      "stars": 130,
+      "forks": 35,
+      "observed_at": "2026-12-28T04:29:26.887Z",
+      "activity": 76.27029851169168,
+      "commits_sampled": 18,
+      "activity_capped": false
+    },
+    "aaron-he-zhu/aaron-marketing-skills": {
+      "full_name": "aaron-he-zhu/aaron-marketing-skills",
+      "stars": 3326,
+      "forks": 428,
+      "observed_at": "2026-12-28T04:29:28.522Z",
+      "activity": 100,
+      "commits_sampled": 21,
+      "activity_capped": false
+    },
+    "agentlas-ai/agentlas-os": {
+      "full_name": "agentlas-ai/Agentlas-OS",
+      "stars": 1420,
+      "forks": 110,
+      "observed_at": "2026-12-28T04:29:29.842Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "aks129/healthclawguardrails": {
+      "full_name": "aks129/HealthClawGuardrails",
+      "stars": 37,
+      "forks": 14,
+      "observed_at": "2026-12-28T04:29:31.048Z",
+      "activity": 91.42857142857143,
+      "commits_sampled": 43,
+      "activity_capped": false
+    },
+    "alibaba/open-code-review": {
+      "full_name": "alibaba/open-code-review",
+      "stars": 62162,
+      "forks": 4817,
+      "observed_at": "2026-12-28T04:29:32.530Z",
+      "activity": 95.71428571428571,
+      "commits_sampled": 38,
+      "activity_capped": false
+    },
+    "alibaba/skill-up": {
+      "full_name": "alibaba/skill-up",
+      "stars": 1603,
+      "forks": 140,
+      "observed_at": "2026-12-28T04:29:33.854Z",
+      "activity": 91.42857142857143,
+      "commits_sampled": 24,
+      "activity_capped": false
+    },
+    "aliyun/alibabacloud-aiops-skills": {
+      "full_name": "aliyun/alibabacloud-aiops-skills",
+      "stars": 319,
+      "forks": 47,
+      "observed_at": "2026-12-28T04:29:35.342Z",
+      "activity": 64.95360936921728,
+      "commits_sampled": 7,
+      "activity_capped": false
+    },
+    "allagentsdev/allagents": {
+      "full_name": "allagentsdev/allagents",
+      "stars": 14,
+      "forks": 6,
+      "observed_at": "2026-12-28T04:29:36.782Z",
+      "activity": 36.15954910328771,
+      "commits_sampled": 3,
+      "activity_capped": false
+    },
+    "antfu/skills": {
+      "full_name": "antfu/skills",
+      "stars": 6179,
+      "forks": 344,
+      "observed_at": "2026-12-28T04:29:38.578Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "apache/magpie": {
+      "full_name": "apache/magpie",
+      "stars": 184,
+      "forks": 160,
+      "observed_at": "2026-12-28T04:29:39.833Z",
+      "activity": 95.71428571428571,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "ar9av/obsidian-wiki": {
+      "full_name": "Ar9av/obsidian-wiki",
+      "stars": 4151,
+      "forks": 411,
+      "observed_at": "2026-12-28T04:29:41.669Z",
+      "activity": 87.88432177739236,
+      "commits_sampled": 17,
+      "activity_capped": false
+    },
+    "artokun/comfyui-mcp": {
+      "full_name": "artokun/comfyui-mcp",
+      "stars": 1048,
+      "forks": 175,
+      "observed_at": "2026-12-28T04:29:42.878Z",
+      "activity": 100,
+      "commits_sampled": 94,
+      "activity_capped": false
+    },
+    "blackbelttechnology/pi-agent-dashboard": {
+      "full_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "stars": 372,
+      "forks": 59,
+      "observed_at": "2026-12-28T04:29:44.812Z",
+      "activity": 87.14285714285714,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "bostonaholic/team": {
+      "full_name": "bostonaholic/team",
+      "stars": 11,
+      "forks": 2,
+      "observed_at": "2026-12-28T04:29:48.214Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "cdeust/cortex": {
+      "full_name": "cdeust/Cortex",
+      "stars": 83,
+      "forks": 18,
+      "observed_at": "2026-12-28T04:29:49.523Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "cherryhq/cherry-studio": {
+      "full_name": "CherryHQ/cherry-studio",
+      "stars": 54873,
+      "forks": 5472,
+      "observed_at": "2026-12-28T04:29:50.887Z",
+      "activity": 74.28571428571429,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "citrolabs/ego-lite": {
+      "full_name": "citrolabs/ego-lite",
+      "stars": 30067,
+      "forks": 1707,
+      "observed_at": "2026-12-28T04:29:53.044Z",
+      "activity": 36.15954910328771,
+      "commits_sampled": 3,
+      "activity_capped": false
+    },
+    "clipcat-ai/clipcat-skill": {
+      "full_name": "Clipcat-ai/clipcat-skill",
+      "stars": 739,
+      "forks": 85,
+      "observed_at": "2026-12-28T04:29:54.355Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "coco-research/coco": {
+      "full_name": "coco-research/coco",
+      "stars": 414,
+      "forks": 30,
+      "observed_at": "2026-12-28T04:29:55.597Z",
+      "activity": 79.40664989023561,
+      "commits_sampled": 14,
+      "activity_capped": false
+    },
+    "code-yeongyu/omowright": {
+      "full_name": "code-yeongyu/omowright",
+      "stars": 24,
+      "forks": 8,
+      "observed_at": "2026-12-28T04:29:57.051Z",
+      "activity": 78.57142857142857,
+      "commits_sampled": 25,
+      "activity_capped": false
+    },
+    "constellation-works/orbit": {
+      "full_name": "constellation-works/orbit",
+      "stars": 25,
+      "forks": 1,
+      "observed_at": "2026-12-28T04:29:58.657Z",
+      "activity": 74.28571428571429,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "corpusiq/corpusiq-docs": {
+      "full_name": "CorpusIQ/corpusiq-docs",
+      "stars": 30,
+      "forks": 15,
+      "observed_at": "2026-12-28T04:30:00.308Z",
+      "activity": 100,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "cotal-ai/cotal": {
+      "full_name": "Cotal-AI/Cotal",
+      "stars": 437,
+      "forks": 57,
+      "observed_at": "2026-12-28T04:30:02.339Z",
+      "activity": 74.28571428571429,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "daha1216/dsh-adult-tension": {
+      "full_name": "daha1216/dsh-adult-tension",
+      "stars": 785,
+      "forks": 76,
+      "observed_at": "2026-12-28T04:30:04.321Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "deancourse/claude-code-docker-container": {
+      "full_name": "deancourse/claude-code-docker-container",
+      "stars": 27,
+      "forks": 24,
+      "observed_at": "2026-12-28T04:30:05.788Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "devin-axis/ipollowork": {
+      "full_name": "Devin-AXIS/iPolloWork",
+      "stars": 7615,
+      "forks": 1073,
+      "observed_at": "2026-12-28T04:30:07.229Z",
+      "activity": 67.98981884471078,
+      "commits_sampled": 10,
+      "activity_capped": false
+    },
+    "eugenelim/agent-ready-repo": {
+      "full_name": "eugenelim/agent-ready-repo",
+      "stars": 37,
+      "forks": 11,
+      "observed_at": "2026-12-28T04:30:08.887Z",
+      "activity": 85.17624106371827,
+      "commits_sampled": 15,
+      "activity_capped": false
+    },
+    "evermind-ai/raven": {
+      "full_name": "EverMind-AI/Raven",
+      "stars": 6496,
+      "forks": 318,
+      "observed_at": "2026-12-28T04:30:10.873Z",
+      "activity": 36.15954910328771,
+      "commits_sampled": 3,
+      "activity_capped": false
+    },
+    "fabricioctelles/jump-skills": {
+      "full_name": "fabricioctelles/jump-skills",
+      "stars": 35,
+      "forks": 5,
+      "observed_at": "2026-12-28T04:30:12.268Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "first-fluke/oh-my-agent": {
+      "full_name": "first-fluke/oh-my-agent",
+      "stars": 1550,
+      "forks": 165,
+      "observed_at": "2026-12-28T04:30:13.600Z",
+      "activity": 74.28571428571429,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "girish6055/nanobanana-ppt-skills": {
+      "full_name": "girish6055/NanoBanana-PPT-Skills",
+      "stars": 14,
+      "forks": 4,
+      "observed_at": "2026-12-28T04:30:15.269Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "gitroomhq/postiz-agent": {
+      "full_name": "gitroomhq/postiz-agent",
+      "stars": 632,
+      "forks": 142,
+      "observed_at": "2026-12-28T04:30:16.657Z",
+      "activity": 53.312012101411455,
+      "commits_sampled": 6,
+      "activity_capped": false
+    },
+    "glincker/thesvg": {
+      "full_name": "glincker/thesvg",
+      "stars": 3615,
+      "forks": 302,
+      "observed_at": "2026-12-28T04:30:18.017Z",
+      "activity": 91.42857142857143,
+      "commits_sampled": 21,
+      "activity_capped": false
+    },
+    "gosuda/portal-tunnel": {
+      "full_name": "gosuda/portal-tunnel",
+      "stars": 397,
+      "forks": 33,
+      "observed_at": "2026-12-28T04:30:19.944Z",
+      "activity": 80.55601279740597,
+      "commits_sampled": 18,
+      "activity_capped": false
+    },
+    "guaardvark/guaardvark": {
+      "full_name": "guaardvark/guaardvark",
+      "stars": 439,
+      "forks": 80,
+      "observed_at": "2026-12-28T04:30:21.602Z",
+      "activity": 78.57142857142857,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "hanyuyuan6/remote-gpu-trainer": {
+      "full_name": "Hanyuyuan6/remote-gpu-trainer",
+      "stars": 43,
+      "forks": 6,
+      "observed_at": "2026-12-28T04:30:23.451Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "hieuphung97/dely": {
+      "full_name": "hieuphung97/dely",
+      "stars": 104,
+      "forks": 27,
+      "observed_at": "2026-12-28T04:30:24.663Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "hyperb1iss/sibyl": {
+      "full_name": "hyperb1iss/sibyl",
+      "stars": 71,
+      "forks": 10,
+      "observed_at": "2026-12-28T04:30:26.288Z",
+      "activity": 95.71428571428571,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "inkeep/openknowledge": {
+      "full_name": "inkeep/openknowledge",
+      "stars": 5065,
+      "forks": 350,
+      "observed_at": "2026-12-28T04:30:27.966Z",
+      "activity": 74.28571428571429,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "jabrena/plinth": {
+      "full_name": "jabrena/plinth",
+      "stars": 472,
+      "forks": 96,
+      "observed_at": "2026-12-28T04:30:30.070Z",
+      "activity": 20.222631694500997,
+      "commits_sampled": 1,
+      "activity_capped": false
+    },
+    "jackyst0/awesome-agent-skills": {
+      "full_name": "JackyST0/awesome-agent-skills",
+      "stars": 686,
+      "forks": 211,
+      "observed_at": "2026-12-28T04:30:31.595Z",
+      "activity": 95.71428571428571,
+      "commits_sampled": 20,
+      "activity_capped": false
+    },
+    "jellybrick/korean-prose-skill": {
+      "full_name": "JellyBrick/korean-prose-skill",
+      "stars": 82,
+      "forks": 3,
+      "observed_at": "2026-12-28T04:30:33.159Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "jeremylongshore/tons-of-skills-marketplace": {
+      "full_name": "jeremylongshore/tons-of-skills-marketplace",
+      "stars": 3011,
+      "forks": 452,
+      "observed_at": "2026-12-28T04:30:34.517Z",
+      "activity": 100,
+      "commits_sampled": 37,
+      "activity_capped": false
+    },
+    "kangarooking/director-skills": {
+      "full_name": "kangarooking/director-skills",
+      "stars": 419,
+      "forks": 63,
+      "observed_at": "2026-12-28T04:30:36.452Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "kazukinagata/shinkoku": {
+      "full_name": "kazukinagata/shinkoku",
+      "stars": 377,
+      "forks": 36,
+      "observed_at": "2026-12-28T04:30:37.672Z",
+      "activity": 29.545130755731392,
+      "commits_sampled": 2,
+      "activity_capped": false
+    },
+    "kcnyu/clawock": {
+      "full_name": "KCNyu/clawock",
+      "stars": 28,
+      "forks": 1,
+      "observed_at": "2026-12-28T04:30:38.989Z",
+      "activity": 91.42857142857143,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "kesslernity/awesome-copilot-cowork-skills": {
+      "full_name": "kesslernity/awesome-copilot-cowork-skills",
+      "stars": 59,
+      "forks": 10,
+      "observed_at": "2026-12-28T04:30:40.724Z",
+      "activity": 36.15954910328771,
+      "commits_sampled": 3,
+      "activity_capped": false
+    },
+    "kgraph57/mckinsey-style-visualization-skill": {
+      "full_name": "kgraph57/mckinsey-style-visualization-skill",
+      "stars": 212,
+      "forks": 29,
+      "observed_at": "2026-12-28T04:30:42.205Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "langfuse/langfuse-docs": {
+      "full_name": "langfuse/langfuse-docs",
+      "stars": 272,
+      "forks": 405,
+      "observed_at": "2026-12-28T04:30:43.335Z",
+      "activity": 100,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "lc044/trailsnap": {
+      "full_name": "LC044/TrailSnap",
+      "stars": 987,
+      "forks": 128,
+      "observed_at": "2026-12-28T04:30:45.799Z",
+      "activity": 80.51883294003423,
+      "commits_sampled": 8,
+      "activity_capped": false
+    },
+    "ljx-chase/research-field-onboarding": {
+      "full_name": "ljx-chase/research-field-onboarding",
+      "stars": 87,
+      "forks": 3,
+      "observed_at": "2026-12-28T04:30:47.641Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "lovstudio/skills": {
+      "full_name": "lovstudio/skills",
+      "stars": 74,
+      "forks": 18,
+      "observed_at": "2026-12-28T04:30:48.893Z",
+      "activity": 59.0902615114628,
+      "commits_sampled": 8,
+      "activity_capped": false
+    },
+    "lsaint/aikito": {
+      "full_name": "lsaint/aikito",
+      "stars": 126,
+      "forks": 0,
+      "observed_at": "2026-12-28T04:30:50.655Z",
+      "activity": 49.76776245023239,
+      "commits_sampled": 5,
+      "activity_capped": false
+    },
+    "maoyadongsh/siq-agent-security": {
+      "full_name": "maoyadongsh/siq-agent-security",
+      "stars": 51,
+      "forks": 11,
+      "observed_at": "2026-12-28T04:30:52.089Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "mini-yifan/open-source-video-gen-skill": {
+      "full_name": "mini-yifan/open-source-video-gen-skill",
+      "stars": 50,
+      "forks": 11,
+      "observed_at": "2026-12-28T04:30:54.154Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "momentic-ai/skills": {
+      "full_name": "momentic-ai/skills",
+      "stars": 19,
+      "forks": 0,
+      "observed_at": "2026-12-28T04:30:55.545Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "moonrunnerkc/tracemantle": {
+      "full_name": "moonrunnerkc/tracemantle",
+      "stars": 25,
+      "forks": 2,
+      "observed_at": "2026-12-28T04:30:56.778Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "mxyhi/ok-skills": {
+      "full_name": "mxyhi/ok-skills",
+      "stars": 522,
+      "forks": 61,
+      "observed_at": "2026-12-28T04:30:57.989Z",
+      "activity": 29.545130755731392,
+      "commits_sampled": 2,
+      "activity_capped": false
+    },
+    "nagarjuna2997/ios-agent-skill": {
+      "full_name": "Nagarjuna2997/ios-agent-skill",
+      "stars": 45,
+      "forks": 3,
+      "observed_at": "2026-12-28T04:30:59.268Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "nexu-io/open-design": {
+      "full_name": "nexu-io/open-design",
+      "stars": 113758,
+      "forks": 12706,
+      "observed_at": "2026-12-28T04:31:00.753Z",
+      "activity": 54.053476735946674,
+      "commits_sampled": 5,
+      "activity_capped": false
+    },
+    "openclaw/crabbox": {
+      "full_name": "openclaw/crabbox",
+      "stars": 1597,
+      "forks": 230,
+      "observed_at": "2026-12-28T04:31:02.312Z",
+      "activity": 100,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "orziz/odai": {
+      "full_name": "orziz/odai",
+      "stars": 131,
+      "forks": 21,
+      "observed_at": "2026-12-28T04:31:04.002Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "preset-io/agent-skills": {
+      "full_name": "preset-io/agent-skills",
+      "stars": 15,
+      "forks": 1,
+      "observed_at": "2026-12-28T04:31:05.603Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "pvrlabs/aibadger": {
+      "full_name": "PVRLabs/aibadger",
+      "stars": 101,
+      "forks": 12,
+      "observed_at": "2026-12-28T04:31:07.028Z",
+      "activity": 36.15954910328771,
+      "commits_sampled": 3,
+      "activity_capped": false
+    },
+    "pymodel/niblet-skill-mcp": {
+      "full_name": "PyModel/niblet-skill-mcp",
+      "stars": 94,
+      "forks": 6,
+      "observed_at": "2026-12-28T04:31:08.422Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "renky1025/agent-skills": {
+      "full_name": "renky1025/agent-skills",
+      "stars": 16,
+      "forks": 0,
+      "observed_at": "2026-12-28T04:31:09.684Z",
+      "activity": 29.545130755731392,
+      "commits_sampled": 2,
+      "activity_capped": false
+    },
+    "rindag-devs/hull": {
+      "full_name": "rindag-devs/hull",
+      "stars": 32,
+      "forks": 0,
+      "observed_at": "2026-12-28T04:31:11.014Z",
+      "activity": 29.545130755731392,
+      "commits_sampled": 2,
+      "activity_capped": false
+    },
+    "runxhq/runx": {
+      "full_name": "runxhq/runx",
+      "stars": 105,
+      "forks": 104,
+      "observed_at": "2026-12-28T04:31:12.518Z",
+      "activity": 87.14285714285714,
+      "commits_sampled": 35,
+      "activity_capped": false
+    },
+    "silverstein/minutes": {
+      "full_name": "silverstein/minutes",
+      "stars": 1661,
+      "forks": 197,
+      "observed_at": "2026-12-28T04:31:15.673Z",
+      "activity": 95.71428571428571,
+      "commits_sampled": 36,
+      "activity_capped": false
+    },
+    "smith-horn/skillsmith": {
+      "full_name": "smith-horn/skillsmith",
+      "stars": 79,
+      "forks": 18,
+      "observed_at": "2026-12-28T04:31:17.129Z",
+      "activity": 45.482048164518105,
+      "commits_sampled": 5,
+      "activity_capped": false
+    },
+    "soushi888/holochain-agent-skills": {
+      "full_name": "Soushi888/holochain-agent-skills",
+      "stars": 24,
+      "forks": 4,
+      "observed_at": "2026-12-28T04:31:18.744Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "syh1906/openai-compatible-imagegen": {
+      "full_name": "Syh1906/openai-compatible-imagegen",
+      "stars": 61,
+      "forks": 6,
+      "observed_at": "2026-12-28T04:31:20.013Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "thinkinaixyz/deepchat": {
+      "full_name": "ThinkInAIXYZ/deepchat",
+      "stars": 6466,
+      "forks": 881,
+      "observed_at": "2026-12-28T04:31:21.222Z",
+      "activity": 82.85714285714286,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "timwukp/agent-skills-best-practice": {
+      "full_name": "timwukp/agent-skills-best-practice",
+      "stars": 14,
+      "forks": 5,
+      "observed_at": "2026-12-28T04:31:22.675Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "todoist/todoist-cli": {
+      "full_name": "todoist/todoist-cli",
+      "stars": 350,
+      "forks": 21,
+      "observed_at": "2026-12-28T04:31:24.037Z",
+      "activity": 76.1164593070657,
+      "commits_sampled": 12,
+      "activity_capped": false
+    },
+    "tscarpe/claude-sdlc-skills": {
+      "full_name": "TsCarpe/claude-sdlc-skills",
+      "stars": 69,
+      "forks": 1,
+      "observed_at": "2026-12-28T04:31:25.371Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "tserentserenov/fmt-exocortex-template": {
+      "full_name": "TserenTserenov/FMT-exocortex-template",
+      "stars": 66,
+      "forks": 176,
+      "observed_at": "2026-12-28T04:31:26.704Z",
+      "activity": 82.85714285714286,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "tt-a1i/archify": {
+      "full_name": "tt-a1i/archify",
+      "stars": 114732,
+      "forks": 7900,
+      "observed_at": "2026-12-28T04:31:28.276Z",
+      "activity": 100,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "vinta/hal-9000": {
+      "full_name": "vinta/hal-9000",
+      "stars": 145,
+      "forks": 30,
+      "observed_at": "2026-12-28T04:31:30.115Z",
+      "activity": 91.42857142857143,
+      "commits_sampled": 100,
+      "activity_capped": true
+    },
+    "vishalsachdev/canvas-mcp": {
+      "full_name": "vishalsachdev/canvas-mcp",
+      "stars": 357,
+      "forks": 118,
+      "observed_at": "2026-12-28T04:31:31.506Z",
+      "activity": 20.222631694500997,
+      "commits_sampled": 1,
+      "activity_capped": false
+    },
+    "vmware-skills/vmware-monitor": {
+      "full_name": "vmware-skills/VMware-Monitor",
+      "stars": 23,
+      "forks": 7,
+      "observed_at": "2026-12-28T04:31:32.833Z",
+      "activity": 56.3821807977887,
+      "commits_sampled": 7,
+      "activity_capped": false
+    },
+    "webkubor/kyvault": {
+      "full_name": "webkubor/kyvault",
+      "stars": 4,
+      "forks": 1,
+      "observed_at": "2026-12-28T04:31:34.269Z",
+      "activity": 49.86151913450421,
+      "commits_sampled": 4,
+      "activity_capped": false
+    },
+    "wei18/apple-dev-skills": {
+      "full_name": "wei18/apple-dev-skills",
+      "stars": 19,
+      "forks": 0,
+      "observed_at": "2026-12-28T04:31:35.612Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "weilun88313/b2b-playbook": {
+      "full_name": "weilun88313/B2B-Playbook",
+      "stars": 165,
+      "forks": 1,
+      "observed_at": "2026-12-28T04:31:36.760Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "xiaomoboy/pi-bluebook": {
+      "full_name": "xiaomoBoy/pi-bluebook",
+      "stars": 359,
+      "forks": 24,
+      "observed_at": "2026-12-28T04:31:38.069Z",
+      "activity": 45.482048164518105,
+      "commits_sampled": 5,
+      "activity_capped": false
+    },
+    "xr843/master-skill": {
+      "full_name": "xr843/Master-skill",
+      "stars": 633,
+      "forks": 113,
+      "observed_at": "2026-12-28T04:31:39.496Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "xuzhougeng/wisp-science": {
+      "full_name": "xuzhougeng/wisp-science",
+      "stars": 1069,
+      "forks": 106,
+      "observed_at": "2026-12-28T04:31:40.779Z",
+      "activity": 67.98981884471078,
+      "commits_sampled": 10,
+      "activity_capped": false
+    },
+    "yarrasys/yarramate": {
+      "full_name": "yarrasys/yarramate",
+      "stars": 12,
+      "forks": 0,
+      "observed_at": "2026-12-28T04:31:42.364Z",
+      "activity": 78.56182271616196,
+      "commits_sampled": 11,
+      "activity_capped": false
+    },
+    "yishu5/claude-skills": {
+      "full_name": "YiShu5/claude-skills",
+      "stars": 112,
+      "forks": 0,
+      "observed_at": "2026-12-28T04:31:44.197Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    },
+    "zxc663/shisan-xinuo-workflow": {
+      "full_name": "zxc663/shisan-xinuo-workflow",
+      "stars": 44,
+      "forks": 3,
+      "observed_at": "2026-12-28T04:31:45.513Z",
+      "activity": 0,
+      "commits_sampled": 0,
+      "activity_capped": false
+    }
+  }
+}
