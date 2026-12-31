@@ -860,25 +860,26 @@
     "iamjeeth/launch-seo-skill": "2026-12-30T04:45:19.290Z",
     "junghoonghae/openkakao-cli": "2026-12-30T04:45:19.290Z",
     "mustafaomereser/zframework": "2026-12-30T04:45:19.290Z",
-    "ffroliva/gflow-cli": "2026-12-30T04:45:19.290Z"
+    "ffroliva/gflow-cli": "2026-12-30T04:45:19.290Z",
+    "tubeagentkit/youtube-transcript-skills": "2026-12-31T04:51:12.460Z"
   },
   "weeks": [
     {
       "start": "2026-12-28",
       "end": "2027-01-04",
-      "updated_at": "2026-12-30T04:45:19.290Z",
+      "updated_at": "2026-12-31T04:51:12.948Z",
       "repositories": [
         {
           "full_name": "infiniflow/ragflow",
           "name": "ragflow",
           "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
           "language": "Go",
-          "stars": 96797,
-          "forks": 11869,
+          "stars": 97308,
+          "forks": 11924,
           "created_at": "2023-12-12T06:13:13Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:20.333Z",
-          "pushed_at": "2026-12-30T04:12:59Z",
+          "last_updated": "2026-12-31T04:51:13.893Z",
+          "pushed_at": "2026-12-31T04:44:48Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -946,11 +947,11 @@
           "name": "skills",
           "description": "Skills for Designers and Engineers.",
           "language": "Markdown",
-          "stars": 69245,
-          "forks": 4234,
+          "stars": 69499,
+          "forks": 4252,
           "created_at": "2026-03-16T13:52:31Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:21.147Z",
+          "last_updated": "2026-12-31T04:51:14.594Z",
           "pushed_at": "2026-12-28T05:56:09Z",
           "relevance": {
             "score": 85,
@@ -985,12 +986,12 @@
           "name": "UniversalThroat",
           "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
           "language": "Rust",
-          "stars": 36843,
-          "forks": 5123,
+          "stars": 36844,
+          "forks": 5122,
           "created_at": "2021-08-07T03:53:39Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:21.809Z",
-          "pushed_at": "2026-12-30T01:12:18Z",
+          "last_updated": "2026-12-31T04:51:15.258Z",
+          "pushed_at": "2026-12-31T02:45:01Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1016,12 +1017,12 @@
           "name": "Auto-claude-code-research-in-sleep",
           "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
           "language": "Python",
-          "stars": 21482,
-          "forks": 1696,
+          "stars": 21550,
+          "forks": 1702,
           "created_at": "2026-03-10T07:31:45Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:22.524Z",
-          "pushed_at": "2026-12-30T03:20:55Z",
+          "last_updated": "2026-12-31T04:51:15.936Z",
+          "pushed_at": "2026-12-30T08:55:21Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -1063,12 +1064,6 @@
               ]
             },
             {
-              "id": "planning",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
               "id": "automation",
               "evidence": [
                 "description",
@@ -1086,12 +1081,6 @@
               "evidence": [
                 "readme"
               ]
-            },
-            {
-              "id": "knowledge",
-              "evidence": [
-                "readme"
-              ]
             }
           ]
         },
@@ -1100,12 +1089,12 @@
           "name": "anarlog",
           "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "language": "Rust",
-          "stars": 15373,
-          "forks": 1116,
+          "stars": 15465,
+          "forks": 1122,
           "created_at": "2024-12-09T02:51:21Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:23.299Z",
-          "pushed_at": "2026-12-30T04:44:27Z",
+          "last_updated": "2026-12-31T04:51:16.766Z",
+          "pushed_at": "2026-12-31T04:10:48Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1144,12 +1133,12 @@
           "name": "raea",
           "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
           "language": "TypeScript",
-          "stars": 8116,
-          "forks": 614,
+          "stars": 8824,
+          "forks": 647,
           "created_at": "2026-10-18T18:08:48Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:23.929Z",
-          "pushed_at": "2026-12-30T04:09:48Z",
+          "last_updated": "2026-12-31T04:51:17.474Z",
+          "pushed_at": "2026-12-31T00:38:51Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1177,12 +1166,12 @@
           "name": "nanoMuse",
           "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
           "language": "Kotlin",
-          "stars": 5121,
-          "forks": 662,
+          "stars": 5162,
+          "forks": 669,
           "created_at": "2026-09-23T06:13:06Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:24.617Z",
-          "pushed_at": "2026-12-30T04:36:19Z",
+          "last_updated": "2026-12-31T04:51:18.208Z",
+          "pushed_at": "2026-12-31T03:23:44Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1246,12 +1235,12 @@
           "name": "gflow-cli",
           "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
           "language": "Python",
-          "stars": 2700,
+          "stars": 2719,
           "forks": 343,
           "created_at": "2026-05-09T15:05:54Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2026-12-30T04:45:58.421Z",
-          "pushed_at": "2026-12-30T04:44:08Z",
+          "last_updated": "2026-12-31T04:51:18.959Z",
+          "pushed_at": "2026-12-30T12:46:34Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1303,11 +1292,11 @@
           "name": "taishang-laojun",
           "description": "太上老君 · 你的 AI 短视频编导和操盘手。辛苦拍了一整天，别人一秒就划走了？把想拍的事告诉老君，帮你判断赛道、选热点、改开头，找出播放、收藏、关注和变现卡在哪一步。抖音、小红书、视频号创作者可直接下载。提供聊天 TXT 和 Agent Skill，附 WorkBuddy、豆包工作、DeepSeek Harness、Hermes Agent、反重力、Codex 等用法。",
           "language": "Markdown",
-          "stars": 910,
-          "forks": 122,
+          "stars": 911,
+          "forks": 123,
           "created_at": "2026-10-22T07:42:15Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:25.269Z",
+          "last_updated": "2026-12-31T04:51:19.570Z",
           "pushed_at": "2026-12-29T12:07:36Z",
           "relevance": {
             "score": 100,
@@ -1339,50 +1328,16 @@
           ]
         },
         {
-          "full_name": "t21dev/kitab",
-          "name": "kitab",
-          "description": "A desktop reader for PDF, books and Markdown, written in Rust and drawn on the GPU with GPUI. MuPDF renders the pages. There is no browser engine inside.",
-          "language": "Rust",
-          "stars": 365,
-          "forks": 31,
-          "created_at": "2026-11-06T16:48:27Z",
-          "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:26.057Z",
-          "pushed_at": "2026-12-30T04:38:12Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/kitab/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "documents",
-              "evidence": [
-                "description",
-                "topics",
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "KalarisLabs/research-agent-skills",
           "name": "research-agent-skills",
           "description": "Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest problems in agent assisted research",
           "language": "Python",
-          "stars": 353,
-          "forks": 88,
+          "stars": 374,
+          "forks": 91,
           "created_at": "2026-07-07T11:55:58Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:26.800Z",
-          "pushed_at": "2026-12-29T13:27:58Z",
+          "last_updated": "2026-12-31T04:51:21.020Z",
+          "pushed_at": "2026-12-30T17:13:34Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1450,6 +1405,40 @@
           ]
         },
         {
+          "full_name": "t21dev/kitab",
+          "name": "kitab",
+          "description": "A desktop reader for PDF, books and Markdown, written in Rust and drawn on the GPU with GPUI. MuPDF renders the pages. There is no browser engine inside.",
+          "language": "Rust",
+          "stars": 368,
+          "forks": 31,
+          "created_at": "2026-11-06T16:48:27Z",
+          "discovered_at": "2026-12-29T05:45:03.634Z",
+          "last_updated": "2026-12-31T04:51:20.301Z",
+          "pushed_at": "2026-12-30T09:37:36Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/kitab/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "documents",
+              "evidence": [
+                "description",
+                "topics",
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "YSLAB-ai/scenario-lab",
           "name": "scenario-lab",
           "description": "Experimental scenario analysis for real-life events forecasting with Codex or Claude",
@@ -1458,7 +1447,7 @@
           "forks": 29,
           "created_at": "2026-04-20T04:37:35Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:27.553Z",
+          "last_updated": "2026-12-31T04:51:21.827Z",
           "pushed_at": "2026-12-28T04:30:20Z",
           "relevance": {
             "score": 75,
@@ -1508,11 +1497,11 @@
           "name": "Glide",
           "description": "Open-source local visual editor for Vite (React, Vue, Svelte, Astro, HTML) & Next.js. Edit live UI and Tailwind CSS visually, write splice-only AST diffs to source, with an 18-tool MCP server for Claude Code & Cursor.",
           "language": "TypeScript",
-          "stars": 268,
+          "stars": 274,
           "forks": 35,
           "created_at": "2026-06-27T16:16:03Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:29.322Z",
+          "last_updated": "2026-12-31T04:51:22.496Z",
           "pushed_at": "2026-12-28T04:30:34Z",
           "relevance": {
             "score": 65,
@@ -1565,7 +1554,7 @@
           "forks": 21,
           "created_at": "2026-05-20T08:16:58Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:28.575Z",
+          "last_updated": "2026-12-31T04:51:23.552Z",
           "pushed_at": "2026-12-29T08:09:56Z",
           "relevance": {
             "score": 90,
@@ -1611,8 +1600,8 @@
           "forks": 7,
           "created_at": "2026-02-11T06:21:46Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:30.157Z",
-          "pushed_at": "2026-12-29T23:06:47Z",
+          "last_updated": "2026-12-31T04:51:24.402Z",
+          "pushed_at": "2026-12-30T18:08:17Z",
           "relevance": {
             "score": 70,
             "evidence": [
@@ -1650,8 +1639,8 @@
           "forks": 43,
           "created_at": "2026-02-26T11:01:54Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2026-12-30T04:45:57.258Z",
-          "pushed_at": "2026-12-30T04:44:59Z",
+          "last_updated": "2026-12-31T04:51:25.051Z",
+          "pushed_at": "2026-12-31T04:20:03Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1681,8 +1670,7 @@
             {
               "id": "automation",
               "evidence": [
-                "topics",
-                "readme"
+                "topics"
               ]
             },
             {
@@ -1698,11 +1686,11 @@
           "name": "ultra-text",
           "description": "Real HTML and CSS text rendered as live 3D text in Three.js WebGPU: browser layout, runtime SDF or analytic outlines, TSL shaders.",
           "language": "TypeScript",
-          "stars": 133,
+          "stars": 135,
           "forks": 7,
           "created_at": "2026-10-23T08:40:35Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:30.905Z",
+          "last_updated": "2026-12-31T04:51:25.822Z",
           "pushed_at": "2026-12-28T04:10:45Z",
           "relevance": {
             "score": 95,
@@ -1742,8 +1730,8 @@
           "forks": 24,
           "created_at": "2026-07-22T11:30:25Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:31.783Z",
-          "pushed_at": "2026-12-30T04:29:49Z",
+          "last_updated": "2026-12-31T04:51:26.507Z",
+          "pushed_at": "2026-12-31T04:48:17Z",
           "relevance": {
             "score": 70,
             "evidence": [
@@ -1801,8 +1789,8 @@
           "forks": 1,
           "created_at": "2026-07-18T05:37:25Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:32.446Z",
-          "pushed_at": "2026-12-29T15:17:11Z",
+          "last_updated": "2026-12-31T04:51:27.244Z",
+          "pushed_at": "2026-12-31T01:49:36Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1852,7 +1840,7 @@
           "forks": 5,
           "created_at": "2026-11-08T00:43:23Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:33.073Z",
+          "last_updated": "2026-12-31T04:51:28.085Z",
           "pushed_at": "2026-12-30T04:03:03Z",
           "relevance": {
             "score": 95,
@@ -1905,8 +1893,8 @@
           "forks": 6,
           "created_at": "2026-07-10T02:00:04Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:33.870Z",
-          "pushed_at": "2026-12-29T17:39:05Z",
+          "last_updated": "2026-12-31T04:51:28.851Z",
+          "pushed_at": "2026-12-30T17:01:54Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1962,7 +1950,7 @@
           "forks": 6,
           "created_at": "2026-11-04T05:41:06Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2026-12-30T04:45:56.886Z",
+          "last_updated": "2026-12-31T04:51:29.497Z",
           "pushed_at": "2026-12-30T04:45:03Z",
           "relevance": {
             "score": 75,
@@ -1994,7 +1982,7 @@
           "forks": 5,
           "created_at": "2026-11-27T00:21:48Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2026-12-30T04:45:56.136Z",
+          "last_updated": "2026-12-31T04:51:30.557Z",
           "pushed_at": "2026-12-30T04:45:44Z",
           "relevance": {
             "score": 75,
@@ -2027,7 +2015,7 @@
           "forks": 2,
           "created_at": "2026-11-11T05:35:00Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:34.622Z",
+          "last_updated": "2026-12-31T04:51:31.279Z",
           "pushed_at": "2026-12-28T19:46:34Z",
           "relevance": {
             "score": 65,
@@ -2066,8 +2054,8 @@
           "forks": 2,
           "created_at": "2026-10-14T23:29:02Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:35.390Z",
-          "pushed_at": "2026-12-30T00:16:53Z",
+          "last_updated": "2026-12-31T04:51:32.025Z",
+          "pushed_at": "2026-12-30T23:45:21Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -2101,12 +2089,12 @@
           "name": "day-trader-skill-kr",
           "description": "Claude Code skills that check one Korean stock (KOSPI/KOSDAQ) day trade before you buy: stop and target first, 10,000 replays, size from max loss, PASS/BLOCK risk check, paper-only orders. Offline demo. 국내 주식 단타 점검 Claude 스킬 17종. Korean port of Jakeschincariol/day-trader-skill.",
           "language": "Python",
-          "stars": 17,
+          "stars": 18,
           "forks": 10,
           "created_at": "2026-10-29T01:59:09Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:36.085Z",
-          "pushed_at": "2026-12-29T01:46:12Z",
+          "last_updated": "2026-12-31T04:51:32.736Z",
+          "pushed_at": "2026-12-30T23:51:32Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2146,8 +2134,8 @@
           "forks": 4,
           "created_at": "2022-06-08T11:15:22Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2026-12-30T04:45:58.024Z",
-          "pushed_at": "2026-12-30T04:44:57Z",
+          "last_updated": "2026-12-31T04:51:33.701Z",
+          "pushed_at": "2026-12-31T02:11:56Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2182,54 +2170,16 @@
           ]
         },
         {
-          "full_name": "tjm8874/LeanSonic",
-          "name": "LeanSonic",
-          "description": "Lean 4-verified minimalist NVIDIA Blackwell LLM inference engine & zero-human-review autonomous optimization pipeline (Inkling-2 & Qwen3.8/4)",
-          "language": "Rust",
-          "stars": 13,
-          "forks": 1,
-          "created_at": "2026-11-26T05:31:04Z",
-          "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:36.785Z",
-          "pushed_at": "2026-12-29T23:56:56Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/leansonic_contribute/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "testing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "cinderflaer/octopus",
           "name": "octopus",
           "description": "Browser drained in blood",
           "language": "C++",
-          "stars": 12,
-          "forks": 1,
+          "stars": 13,
+          "forks": 2,
           "created_at": "2026-12-26T20:40:20Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:44.683Z",
-          "pushed_at": "2026-12-30T04:16:51Z",
+          "last_updated": "2026-12-31T04:51:35.144Z",
+          "pushed_at": "2026-12-31T02:40:43Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2265,6 +2215,44 @@
           ]
         },
         {
+          "full_name": "tjm8874/LeanSonic",
+          "name": "LeanSonic",
+          "description": "Lean 4-verified minimalist NVIDIA Blackwell LLM inference engine & zero-human-review autonomous optimization pipeline (Inkling-2 & Qwen3.8/4)",
+          "language": "Rust",
+          "stars": 13,
+          "forks": 1,
+          "created_at": "2026-11-26T05:31:04Z",
+          "discovered_at": "2026-12-29T05:45:03.634Z",
+          "last_updated": "2026-12-31T04:51:34.455Z",
+          "pushed_at": "2026-12-31T03:52:50Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".agents/skills/leansonic_contribute/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "testing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "green-dalii/dsh-plugin-dev-skill",
           "name": "dsh-plugin-dev-skill",
           "description": "Agent skill for developing DeepSeek Harness (DSH) plugins — tools (defineTool), LLM adapters, services, events, config, packaging. Install in DSH, Claude Code, or Codex.",
@@ -2273,7 +2261,7 @@
           "forks": 2,
           "created_at": "2026-08-14T01:14:29Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:37.477Z",
+          "last_updated": "2026-12-31T04:51:36.114Z",
           "pushed_at": "2026-12-28T04:31:45Z",
           "relevance": {
             "score": 100,
@@ -2307,14 +2295,14 @@
         {
           "full_name": "DLAte-1201/free-pixel-ui-godot-rpgmaker",
           "name": "free-pixel-ui-godot-rpgmaker",
-          "description": "Free pixel UI for Godot 4 and RPG Maker MV/MZ: 100 icons, seven window skins, four hotbars and a Godot 4.3+ theme. Free to use in commercial games.",
+          "description": "Free pixel UI for Godot 4 and RPG Maker MV/MZ: 100 icons, seven window skins, four hotbars and a Godot 4.3+ theme. Samples CC BY 4.0, free for commercial games.",
           "language": "Python",
           "stars": 11,
           "forks": 1,
           "created_at": "2026-12-13T12:26:42Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:38.281Z",
-          "pushed_at": "2026-12-30T01:02:05Z",
+          "last_updated": "2026-12-31T04:51:37.063Z",
+          "pushed_at": "2026-12-30T07:37:29Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2344,7 +2332,7 @@
           "forks": 0,
           "created_at": "2026-12-06T08:21:55Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:39.088Z",
+          "last_updated": "2026-12-31T04:51:37.799Z",
           "pushed_at": "2026-12-28T04:41:13Z",
           "relevance": {
             "score": 70,
@@ -2378,18 +2366,19 @@
         {
           "full_name": "OKHP3/mermaid-diagram-bpmn",
           "name": "mermaid-diagram-bpmn",
-          "description": "A contributor-facing prototype workspace for BPMN for Mermaid, exploring a text-first bpmn-beta diagram type with live examples, DSL reference, architecture notes, roadmap, and an initial SVG rendering proof of concept for core BPMN shapes.",
+          "description": "Business processes as plain text, drawn at the level each reader needs. A BPMN plugin for Mermaid 13, with a playground and process-capture skills.",
           "language": "TypeScript",
           "stars": 11,
           "forks": 0,
           "created_at": "2026-05-06T00:07:27Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:39.815Z",
-          "pushed_at": "2026-12-30T04:42:34Z",
+          "last_updated": "2026-12-31T04:51:38.548Z",
+          "pushed_at": "2026-12-31T04:46:27Z",
           "relevance": {
-            "score": 75,
+            "score": 95,
             "evidence": [
               "skill-file",
+              "skill-topic",
               "readme",
               "install-guide"
             ],
@@ -2428,6 +2417,40 @@
           ]
         },
         {
+          "full_name": "conorbronsdon/write-like-me",
+          "name": "write-like-me",
+          "description": "Agent skill that builds a voice profile from your own writing, then drafts and checks text against it so your agent sounds like you. Companion to avoid-ai-writing.",
+          "language": "Python",
+          "stars": 10,
+          "forks": 0,
+          "created_at": "2026-11-05T01:22:27Z",
+          "discovered_at": "2026-12-28T04:31:46.495Z",
+          "last_updated": "2026-12-31T04:51:40.086Z",
+          "pushed_at": "2026-12-30T08:22:47Z",
+          "relevance": {
+            "score": 100,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "Neetx/ai-security-research-radar",
           "name": "ai-security-research-radar",
           "description": " AI Security Research Radar — AI for security and security for AI",
@@ -2436,8 +2459,8 @@
           "forks": 3,
           "created_at": "2026-06-23T11:17:05Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:41.017Z",
-          "pushed_at": "2026-12-29T05:42:21Z",
+          "last_updated": "2026-12-31T04:51:39.404Z",
+          "pushed_at": "2026-12-30T05:53:42Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2468,46 +2491,6 @@
               "evidence": [
                 "readme"
               ]
-            },
-            {
-              "id": "browser",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "conorbronsdon/write-like-me",
-          "name": "write-like-me",
-          "description": "Agent skill that builds a voice profile from your own writing, then drafts and checks text against it so your agent sounds like you. Companion to avoid-ai-writing.",
-          "language": "Python",
-          "stars": 8,
-          "forks": 0,
-          "created_at": "2026-11-05T01:22:27Z",
-          "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:41.730Z",
-          "pushed_at": "2026-12-29T02:09:40Z",
-          "relevance": {
-            "score": 100,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
             }
           ]
         },
@@ -2520,8 +2503,8 @@
           "forks": 0,
           "created_at": "2024-06-27T23:42:50Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:42.549Z",
-          "pushed_at": "2026-12-29T08:45:53Z",
+          "last_updated": "2026-12-31T04:51:40.746Z",
+          "pushed_at": "2026-12-30T05:26:42Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2558,7 +2541,7 @@
           "forks": 0,
           "created_at": "2026-11-07T17:22:44Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:43.325Z",
+          "last_updated": "2026-12-31T04:51:41.538Z",
           "pushed_at": "2026-12-29T18:17:09Z",
           "relevance": {
             "score": 65,
@@ -2608,8 +2591,8 @@
           "forks": 3,
           "created_at": "2026-11-01T18:08:04Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:43.995Z",
-          "pushed_at": "2026-12-30T04:30:59Z",
+          "last_updated": "2026-12-31T04:51:42.383Z",
+          "pushed_at": "2026-12-31T04:02:04Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2694,8 +2677,8 @@
           "forks": 1,
           "created_at": "2026-06-19T13:46:24Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:45.592Z",
-          "pushed_at": "2026-12-30T04:39:53Z",
+          "last_updated": "2026-12-31T04:51:43.878Z",
+          "pushed_at": "2026-12-30T20:20:19Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2725,8 +2708,8 @@
           "forks": 0,
           "created_at": "2026-05-01T17:03:22Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:46.555Z",
-          "pushed_at": "2026-12-28T04:19:59Z",
+          "last_updated": "2026-12-31T04:51:44.940Z",
+          "pushed_at": "2026-12-30T23:26:43Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2831,87 +2814,16 @@
           ]
         },
         {
-          "full_name": "markfulton/postsagent-skill",
-          "name": "postsagent-skill",
-          "description": "Agent skill for PostsAgent: your AI agent publishes and schedules posts on X, LinkedIn, Instagram, Facebook, Threads, Bluesky, TikTok, YouTube, Pinterest and Google Business, answers comments and reads the results.",
-          "language": "HTML",
-          "stars": 4,
-          "forks": 2,
-          "created_at": "2026-12-20T10:47:58Z",
-          "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:47.290Z",
-          "pushed_at": "2026-12-28T04:10:49Z",
-          "relevance": {
-            "score": 100,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "description",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "plugins/claude/skills/answer-comments/SKILL.md",
-              "plugins/claude/skills/find-ideas/SKILL.md",
-              "plugins/claude/skills/post/SKILL.md",
-              "plugins/claude/skills/review-results/SKILL.md",
-              "skills/postsagent/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "automation",
-              "evidence": [
-                "topics",
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
-          "full_name": "karaarslaneren/premium-ui",
-          "name": "premium-ui",
-          "description": "",
-          "language": "JavaScript",
-          "stars": 4,
-          "forks": 0,
-          "created_at": "2026-10-30T13:34:03Z",
-          "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:48.022Z",
-          "pushed_at": "2026-12-29T14:52:15Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/premium-ui/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "frontend",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "OKHP3/skillz",
           "name": "skillz",
           "description": "Agent Skills (SKILL.md) by OverKill Hill for Claude, OpenClaw, and Codex. BPMN-aware Mermaid diagramming, a LinkedIn voice-to-post pipeline, and process-capture meta-skills for turning recurring work into reusable agent skills. Gotta have the skillz to pay the bills.",
           "language": "Python",
-          "stars": 4,
+          "stars": 5,
           "forks": 0,
           "created_at": "2026-06-12T04:40:14Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2026-12-30T04:45:48.770Z",
-          "pushed_at": "2026-12-29T06:32:09Z",
+          "last_updated": "2026-12-31T04:51:47.340Z",
+          "pushed_at": "2026-12-31T04:38:24Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2997,6 +2909,123 @@
           ]
         },
         {
+          "full_name": "markfulton/postsagent-skill",
+          "name": "postsagent-skill",
+          "description": "Agent skill for PostsAgent: your AI agent publishes and schedules posts on X, LinkedIn, Instagram, Facebook, Threads, Bluesky, TikTok, YouTube, Pinterest and Google Business, answers comments and reads the results.",
+          "language": "HTML",
+          "stars": 4,
+          "forks": 2,
+          "created_at": "2026-12-20T10:47:58Z",
+          "discovered_at": "2026-12-28T04:31:46.495Z",
+          "last_updated": "2026-12-31T04:51:45.631Z",
+          "pushed_at": "2026-12-28T04:10:49Z",
+          "relevance": {
+            "score": 100,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "description",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "plugins/claude/skills/answer-comments/SKILL.md",
+              "plugins/claude/skills/find-ideas/SKILL.md",
+              "plugins/claude/skills/post/SKILL.md",
+              "plugins/claude/skills/review-results/SKILL.md",
+              "skills/postsagent/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "automation",
+              "evidence": [
+                "topics",
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "abbottis/ArkeBraid",
+          "name": "ArkeBraid",
+          "description": "Self-hosted system of record for humans and AI agents. Plan work, coordinate responsibilities and preserve project state across agents, sessions and tools.",
+          "language": "TypeScript",
+          "stars": 4,
+          "forks": 0,
+          "created_at": "2026-12-10T10:32:03Z",
+          "discovered_at": "2026-12-28T04:31:46.495Z",
+          "last_updated": "2026-12-31T04:51:51.885Z",
+          "pushed_at": "2026-12-30T19:24:14Z",
+          "relevance": {
+            "score": 95,
+            "evidence": [
+              "skill-file",
+              "skill-topic",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/arkebraid-backlog-triage/SKILL.md",
+              "skills/arkebraid-brainstorm/SKILL.md",
+              "skills/arkebraid-code-audit/SKILL.md",
+              "skills/arkebraid-github-actions/SKILL.md",
+              "skills/arkebraid-repo-check/SKILL.md",
+              "skills/arkebraid-roadmap/SKILL.md",
+              "skills/arkebraid-task-breakdown/SKILL.md",
+              "skills/arkebraid-task-order/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "planning",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "deployment",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
+          "full_name": "karaarslaneren/premium-ui",
+          "name": "premium-ui",
+          "description": "",
+          "language": "JavaScript",
+          "stars": 4,
+          "forks": 0,
+          "created_at": "2026-10-30T13:34:03Z",
+          "discovered_at": "2026-12-29T05:45:03.634Z",
+          "last_updated": "2026-12-31T04:51:46.550Z",
+          "pushed_at": "2026-12-30T14:48:25Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              "skills/premium-ui/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "frontend",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "Sekers/dev-home-toolkit",
           "name": "dev-home-toolkit",
           "description": "Skills, rules, and scripts that give Claude Code and Codex a private home base, shared across your PCs.",
@@ -3005,8 +3034,8 @@
           "forks": 0,
           "created_at": "2026-09-27T02:32:06Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:49.526Z",
-          "pushed_at": "2026-12-29T23:03:40Z",
+          "last_updated": "2026-12-31T04:51:48.122Z",
+          "pushed_at": "2026-12-31T00:19:19Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -3064,7 +3093,7 @@
           "forks": 0,
           "created_at": "2026-11-24T20:40:00Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:50.781Z",
+          "last_updated": "2026-12-31T04:51:49.564Z",
           "pushed_at": "2026-12-29T23:44:19Z",
           "relevance": {
             "score": 75,
@@ -3097,8 +3126,8 @@
           "forks": 1,
           "created_at": "2026-12-21T12:32:02Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:51.471Z",
-          "pushed_at": "2026-12-30T04:07:18Z",
+          "last_updated": "2026-12-31T04:51:50.196Z",
+          "pushed_at": "2026-12-30T23:09:34Z",
           "relevance": {
             "score": 70,
             "evidence": [
@@ -3155,8 +3184,8 @@
           "forks": 1,
           "created_at": "2026-09-30T04:28:38Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:52.488Z",
-          "pushed_at": "2026-12-29T22:28:20Z",
+          "last_updated": "2026-12-31T04:51:51.055Z",
+          "pushed_at": "2026-12-31T01:14:28Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -3198,52 +3227,6 @@
           ]
         },
         {
-          "full_name": "abbottis/ArkeBraid",
-          "name": "ArkeBraid",
-          "description": "Self-hosted system of record for humans and AI agents. Plan work, coordinate responsibilities and preserve project state across agents, sessions and tools.",
-          "language": "TypeScript",
-          "stars": 3,
-          "forks": 0,
-          "created_at": "2026-12-10T10:32:03Z",
-          "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:53.300Z",
-          "pushed_at": "2026-12-29T22:27:27Z",
-          "relevance": {
-            "score": 95,
-            "evidence": [
-              "skill-file",
-              "skill-topic",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              "skills/arkebraid-backlog-triage/SKILL.md",
-              "skills/arkebraid-brainstorm/SKILL.md",
-              "skills/arkebraid-code-audit/SKILL.md",
-              "skills/arkebraid-github-actions/SKILL.md",
-              "skills/arkebraid-repo-check/SKILL.md",
-              "skills/arkebraid-roadmap/SKILL.md",
-              "skills/arkebraid-task-breakdown/SKILL.md",
-              "skills/arkebraid-task-order/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "planning",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "deployment",
-              "evidence": [
-                "readme"
-              ]
-            }
-          ]
-        },
-        {
           "full_name": "AntelopeJS/agent-skills",
           "name": "agent-skills",
           "description": "AntelopeJS and DMS skills for coding agents, as one plugin for Claude Code and OpenAI Codex.",
@@ -3252,8 +3235,8 @@
           "forks": 0,
           "created_at": "2026-06-12T13:56:16Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:53.999Z",
-          "pushed_at": "2026-12-30T00:07:56Z",
+          "last_updated": "2026-12-31T04:51:52.736Z",
+          "pushed_at": "2026-12-30T21:33:52Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -3311,7 +3294,7 @@
           "forks": 0,
           "created_at": "2026-10-19T18:51:35Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2026-12-30T04:45:54.862Z",
+          "last_updated": "2026-12-31T04:51:53.436Z",
           "pushed_at": "2026-12-28T04:27:20Z",
           "relevance": {
             "score": 100,
@@ -5685,9 +5668,9 @@
     }
   ],
   "report": {
-    "updated_at": "2026-12-30T04:45:19.290Z",
-    "accepted": 5,
-    "attempted": 7,
+    "updated_at": "2026-12-31T04:51:12.948Z",
+    "accepted": 0,
+    "attempted": 0,
     "skipped": [],
     "warnings": []
   }
