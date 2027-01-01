@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T04:49:21.044Z",
+  "updated_at": "2027-01-01T05:05:53.482Z",
   "repositories": [
     {
       "system_tags": [
@@ -91,7 +91,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:29.597Z",
+      "tags_updated_at": "2027-01-01T05:05:59.068Z",
       "full_name": "aAAaqwq/AGI-Super-Team",
       "owner": "aAAaqwq",
       "name": "AGI-Super-Team",
@@ -115,8 +115,8 @@
       "stars": 130,
       "forks": 36,
       "discovered_at": "2026-09-16T03:03:00.352Z",
-      "last_updated": "2026-12-31T04:49:29.597Z",
-      "pushed_at": "2026-12-31T04:16:39Z",
+      "last_updated": "2027-01-01T05:05:59.068Z",
+      "pushed_at": "2026-12-31T10:42:53Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -169,7 +169,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:30.642Z",
+      "tags_updated_at": "2027-01-01T05:06:00.639Z",
       "full_name": "aaron-he-zhu/aaron-marketing-skills",
       "owner": "aaron-he-zhu",
       "name": "aaron-marketing-skills",
@@ -190,11 +190,11 @@
         "hermes",
         "influencer-marketing"
       ],
-      "stars": 3337,
-      "forks": 433,
+      "stars": 3339,
+      "forks": 432,
       "discovered_at": "2026-09-10T02:48:32.703Z",
-      "last_updated": "2026-12-31T04:49:30.642Z",
-      "pushed_at": "2026-12-31T04:46:24Z",
+      "last_updated": "2027-01-01T05:06:00.639Z",
+      "pushed_at": "2027-01-01T05:01:26Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -215,7 +215,7 @@
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:26:09.952Z",
+      "relevance_checked_at": "2027-01-01T05:06:00.639Z",
       "manual": false
     },
     {
@@ -227,7 +227,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:31.554Z",
+      "tags_updated_at": "2027-01-01T05:06:01.607Z",
       "full_name": "agentlas-ai/Agentlas-OS",
       "owner": "agentlas-ai",
       "name": "Agentlas-OS",
@@ -248,10 +248,10 @@
         "computer-use",
         "cowork"
       ],
-      "stars": 1420,
+      "stars": 1422,
       "forks": 110,
       "discovered_at": "2026-09-13T02:49:55.154Z",
-      "last_updated": "2026-12-31T04:49:31.554Z",
+      "last_updated": "2027-01-01T05:06:01.607Z",
       "pushed_at": "2026-12-07T01:30:18Z",
       "relevance": {
         "score": 65,
@@ -295,7 +295,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:32.503Z",
+      "tags_updated_at": "2027-01-01T05:06:02.555Z",
       "full_name": "aks129/HealthClawGuardrails",
       "owner": "aks129",
       "name": "HealthClawGuardrails",
@@ -319,8 +319,8 @@
       "stars": 37,
       "forks": 14,
       "discovered_at": "2026-09-13T02:49:54.348Z",
-      "last_updated": "2026-12-31T04:49:32.503Z",
-      "pushed_at": "2026-12-30T11:46:47Z",
+      "last_updated": "2027-01-01T05:06:02.555Z",
+      "pushed_at": "2027-01-01T03:28:23Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -362,7 +362,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:33.573Z",
+      "tags_updated_at": "2027-01-01T05:06:03.577Z",
       "full_name": "alibaba/open-code-review",
       "owner": "alibaba",
       "name": "open-code-review",
@@ -377,11 +377,11 @@
         "harness",
         "repository-level-context"
       ],
-      "stars": 62405,
-      "forks": 4857,
+      "stars": 62449,
+      "forks": 4869,
       "discovered_at": "2026-09-14T03:04:47.343Z",
-      "last_updated": "2026-12-31T04:49:33.573Z",
-      "pushed_at": "2026-12-30T13:43:14Z",
+      "last_updated": "2027-01-01T05:06:03.577Z",
+      "pushed_at": "2026-12-31T14:10:29Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -416,7 +416,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:34.484Z",
+      "tags_updated_at": "2027-01-01T05:06:04.532Z",
       "full_name": "alibaba/skill-up",
       "owner": "alibaba",
       "name": "skill-up",
@@ -431,10 +431,10 @@
         "skill-evaluation"
       ],
       "stars": 1605,
-      "forks": 142,
+      "forks": 143,
       "discovered_at": "2026-09-16T03:03:02.850Z",
-      "last_updated": "2026-12-31T04:49:34.484Z",
-      "pushed_at": "2026-12-31T02:59:15Z",
+      "last_updated": "2027-01-01T05:06:04.532Z",
+      "pushed_at": "2026-12-31T10:06:48Z",
       "relevance": {
         "score": 100,
         "evidence": [
@@ -468,7 +468,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:35.446Z",
+      "tags_updated_at": "2027-01-01T05:06:05.572Z",
       "full_name": "aliyun/alibabacloud-aiops-skills",
       "owner": "aliyun",
       "name": "alibabacloud-aiops-skills",
@@ -476,11 +476,11 @@
       "description": "",
       "language": "Python",
       "topics": [],
-      "stars": 322,
+      "stars": 323,
       "forks": 48,
       "discovered_at": "2026-09-17T03:06:51.915Z",
-      "last_updated": "2026-12-31T04:49:35.446Z",
-      "pushed_at": "2026-12-30T06:52:37Z",
+      "last_updated": "2027-01-01T05:06:05.572Z",
+      "pushed_at": "2026-12-31T09:30:27Z",
       "relevance": {
         "score": 65,
         "evidence": [
@@ -517,7 +517,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:36.589Z",
+      "tags_updated_at": "2027-01-01T05:06:06.845Z",
       "full_name": "allagentsdev/allagents",
       "owner": "allagentsdev",
       "name": "allagents",
@@ -531,7 +531,7 @@
       "stars": 14,
       "forks": 6,
       "discovered_at": "2026-09-18T02:54:29.021Z",
-      "last_updated": "2026-12-31T04:49:36.589Z",
+      "last_updated": "2027-01-01T05:06:06.845Z",
       "pushed_at": "2026-12-29T03:41:39Z",
       "relevance": {
         "score": 95,
@@ -547,6 +547,57 @@
         "structural": true
       },
       "relevance_checked_at": "2026-12-14T12:08:29.524Z",
+      "manual": false
+    },
+    {
+      "system_tags": [
+        {
+          "id": "automation",
+          "evidence": [
+            "topics"
+          ]
+        }
+      ],
+      "tags_updated_at": "2027-01-01T05:07:43.474Z",
+      "full_name": "andrew-babo/muse4ai",
+      "owner": "andrew-babo",
+      "name": "muse4ai",
+      "url": "https://github.com/andrew-babo/muse4ai",
+      "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-employees",
+        "ai-workforce",
+        "automation",
+        "cli",
+        "desktop-app",
+        "electron",
+        "linux",
+        "local-first",
+        "mcp",
+        "mcp-server"
+      ],
+      "stars": 2982,
+      "forks": 204,
+      "discovered_at": "2027-01-01T05:07:43.474Z",
+      "last_updated": "2027-01-01T05:07:43.474Z",
+      "pushed_at": "2027-01-01T05:03:42Z",
+      "relevance": {
+        "score": 100,
+        "evidence": [
+          "skill-file",
+          "skill-topic",
+          "description",
+          "readme"
+        ],
+        "skill_files": [
+          "agent-kit/muse4ai/SKILL.md"
+        ],
+        "structural": true
+      },
+      "relevance_checked_at": "2027-01-01T05:07:43.474Z",
       "manual": false
     },
     {
@@ -576,7 +627,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:37.670Z",
+      "tags_updated_at": "2027-01-01T05:06:08.541Z",
       "full_name": "antfu/skills",
       "owner": "antfu",
       "name": "skills",
@@ -587,10 +638,10 @@
         "agent-skills",
         "skills"
       ],
-      "stars": 6185,
-      "forks": 345,
+      "stars": 6188,
+      "forks": 344,
       "discovered_at": "2026-11-05T04:52:48.174Z",
-      "last_updated": "2026-12-31T04:49:37.670Z",
+      "last_updated": "2027-01-01T05:06:08.541Z",
       "pushed_at": "2026-12-29T15:03:07Z",
       "relevance": {
         "score": 100,
@@ -603,17 +654,17 @@
         ],
         "skill_files": [
           "skills/antfu-create-pr/SKILL.md",
+          "skills/antfu-dispatcher/SKILL.md",
           "skills/antfu-issue-triage/SKILL.md",
           "skills/antfu-query/SKILL.md",
+          "skills/antfu-repo-security/SKILL.md",
+          "skills/antfu-review/SKILL.md",
           "skills/antfu-simplify/SKILL.md",
-          "skills/antfu-upgrade-deps/SKILL.md",
-          "skills/antfu/SKILL.md",
-          "skills/nitro/SKILL.md",
-          "skills/nuxt/SKILL.md"
+          "skills/antfu-upgrade-deps/SKILL.md"
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:26:19.860Z",
+      "relevance_checked_at": "2027-01-01T05:06:08.541Z",
       "manual": false
     },
     {
@@ -657,7 +708,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:21.871Z",
+      "tags_updated_at": "2027-01-01T05:05:53.994Z",
       "full_name": "anthropics/skills",
       "owner": "anthropics",
       "name": "skills",
@@ -667,10 +718,10 @@
       "topics": [
         "agent-skills"
       ],
-      "stars": 213831,
-      "forks": 24949,
+      "stars": 214087,
+      "forks": 24989,
       "discovered_at": "2026-09-09T01:59:52.047Z",
-      "last_updated": "2026-12-31T04:49:21.871Z",
+      "last_updated": "2027-01-01T05:05:53.994Z",
       "pushed_at": "2026-12-22T19:50:01Z",
       "relevance": {
         "score": 100,
@@ -720,7 +771,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:39.156Z",
+      "tags_updated_at": "2027-01-01T05:06:09.478Z",
       "full_name": "apache/magpie",
       "owner": "apache",
       "name": "magpie",
@@ -737,11 +788,11 @@
         "vulnerability-disclosure",
         "vulnerability-management"
       ],
-      "stars": 187,
-      "forks": 172,
+      "stars": 188,
+      "forks": 175,
       "discovered_at": "2026-09-09T02:03:03.246Z",
-      "last_updated": "2026-12-31T04:49:39.156Z",
-      "pushed_at": "2026-12-31T01:39:05Z",
+      "last_updated": "2027-01-01T05:06:09.478Z",
+      "pushed_at": "2027-01-01T03:35:34Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -809,7 +860,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:40.567Z",
+      "tags_updated_at": "2027-01-01T05:06:10.752Z",
       "full_name": "Ar9av/obsidian-wiki",
       "owner": "Ar9av",
       "name": "obsidian-wiki",
@@ -830,10 +881,10 @@
         "llm-wiki",
         "mcp"
       ],
-      "stars": 4205,
-      "forks": 417,
+      "stars": 4218,
+      "forks": 419,
       "discovered_at": "2026-09-16T03:03:06.260Z",
-      "last_updated": "2026-12-31T04:49:40.567Z",
+      "last_updated": "2027-01-01T05:06:10.752Z",
       "pushed_at": "2026-12-31T04:47:42Z",
       "relevance": {
         "score": 85,
@@ -891,7 +942,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:41.384Z",
+      "tags_updated_at": "2027-01-01T05:06:12.394Z",
       "full_name": "artokun/comfyui-mcp",
       "owner": "artokun",
       "name": "comfyui-mcp",
@@ -912,10 +963,10 @@
         "local-first",
         "mcp"
       ],
-      "stars": 1065,
-      "forks": 180,
+      "stars": 1066,
+      "forks": 182,
       "discovered_at": "2026-09-10T02:48:35.239Z",
-      "last_updated": "2026-12-31T04:49:41.384Z",
+      "last_updated": "2027-01-01T05:06:12.394Z",
       "pushed_at": "2026-12-29T09:58:43Z",
       "relevance": {
         "score": 85,
@@ -936,7 +987,7 @@
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:26:24.667Z",
+      "relevance_checked_at": "2027-01-01T05:06:12.394Z",
       "manual": false
     },
     {
@@ -991,7 +1042,7 @@
       "manual": false,
       "availability": "unavailable",
       "availability_reason": "github_404",
-      "availability_checked_at": "2026-12-31T04:49:21.044Z",
+      "availability_checked_at": "2027-01-01T05:05:53.482Z",
       "unavailable_since": "2026-10-24T04:48:05.242Z"
     },
     {
@@ -1041,7 +1092,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:42.496Z",
+      "tags_updated_at": "2027-01-01T05:06:13.451Z",
       "full_name": "BlackBeltTechnology/pi-agent-dashboard",
       "owner": "BlackBeltTechnology",
       "name": "pi-agent-dashboard",
@@ -1061,11 +1112,11 @@
         "knowledgebase",
         "pi"
       ],
-      "stars": 374,
+      "stars": 373,
       "forks": 59,
       "discovered_at": "2026-09-12T02:51:17.722Z",
-      "last_updated": "2026-12-31T04:49:42.496Z",
-      "pushed_at": "2026-12-31T00:31:35Z",
+      "last_updated": "2027-01-01T05:06:13.451Z",
+      "pushed_at": "2027-01-01T03:46:01Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -1110,7 +1161,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:44.313Z",
+      "tags_updated_at": "2027-01-01T05:06:15.256Z",
       "full_name": "bostonaholic/team",
       "owner": "bostonaholic",
       "name": "team",
@@ -1127,7 +1178,7 @@
       "stars": 11,
       "forks": 2,
       "discovered_at": "2026-09-13T02:49:51.878Z",
-      "last_updated": "2026-12-31T04:49:44.313Z",
+      "last_updated": "2027-01-01T05:06:15.256Z",
       "pushed_at": "2026-12-30T06:46:36Z",
       "relevance": {
         "score": 85,
@@ -1172,32 +1223,32 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:45.257Z",
+      "tags_updated_at": "2027-01-01T05:06:16.228Z",
       "full_name": "cdeust/Cortex",
       "owner": "cdeust",
       "name": "Cortex",
       "url": "https://github.com/cdeust/Cortex",
-      "description": "Cross-platform persistent memory MCP for Codex, Gemini CLI, Claude Code, and other local MCP hosts. 36 cited neuroscience mechanisms, local-first SQLite/PostgreSQL, hybrid retrieval, decay-based consolidation, and reproducible benchmarks. Claude adds optional automatic lifecycle hooks.",
+      "description": "Cortex is a local-first memory MCP server for Claude Code, Codex, Gemini CLI and other MCP clients. Save decisions, recover project context across sessions and inspect retrieved evidence. Distributed as hypermnesia-mcp. SQLite by default, PostgreSQL optional.",
       "language": "Python",
       "topics": [
+        "agent-memory",
         "agent-memory-system",
         "agent-skills",
-        "causal-inference",
         "claude-code",
         "codex",
         "cognitive-architecture",
         "cognitive-science",
         "episodic-memory",
         "gemini-cli",
-        "hopfield-network",
         "llm-memory",
-        "long-term-memory"
+        "long-term-memory",
+        "mcp"
       ],
       "stars": 83,
       "forks": 18,
       "discovered_at": "2026-09-15T03:06:33.929Z",
-      "last_updated": "2026-12-31T04:49:45.257Z",
-      "pushed_at": "2026-12-29T00:13:41Z",
+      "last_updated": "2027-01-01T05:06:16.228Z",
+      "pushed_at": "2027-01-01T04:10:53Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -1268,7 +1319,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:46.338Z",
+      "tags_updated_at": "2027-01-01T05:06:17.321Z",
       "full_name": "CherryHQ/cherry-studio",
       "owner": "CherryHQ",
       "name": "cherry-studio",
@@ -1289,11 +1340,11 @@
         "mcp",
         "mcp-client"
       ],
-      "stars": 54987,
-      "forks": 5508,
+      "stars": 55028,
+      "forks": 5516,
       "discovered_at": "2026-09-13T02:49:52.734Z",
-      "last_updated": "2026-12-31T04:49:46.338Z",
-      "pushed_at": "2026-12-31T04:43:52Z",
+      "last_updated": "2027-01-01T05:06:17.321Z",
+      "pushed_at": "2027-01-01T05:04:41Z",
       "relevance": {
         "score": 70,
         "evidence": [
@@ -1345,7 +1396,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:47.741Z",
+      "tags_updated_at": "2027-01-01T05:06:18.731Z",
       "full_name": "citrolabs/ego-lite",
       "owner": "citrolabs",
       "name": "ego-lite",
@@ -1364,11 +1415,11 @@
         "skills",
         "skills-sh"
       ],
-      "stars": 30680,
-      "forks": 1732,
+      "stars": 30815,
+      "forks": 1737,
       "discovered_at": "2026-09-17T03:06:49.380Z",
-      "last_updated": "2026-12-31T04:49:47.741Z",
-      "pushed_at": "2026-12-31T04:24:43Z",
+      "last_updated": "2027-01-01T05:06:18.731Z",
+      "pushed_at": "2027-01-01T04:24:30Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -1397,7 +1448,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:48.627Z",
+      "tags_updated_at": "2027-01-01T05:06:19.667Z",
       "full_name": "Clipcat-ai/clipcat-skill",
       "owner": "Clipcat-ai",
       "name": "clipcat-skill",
@@ -1418,10 +1469,10 @@
         "tiktok-analysis",
         "tiktok-publishing-api"
       ],
-      "stars": 765,
+      "stars": 766,
       "forks": 89,
       "discovered_at": "2026-09-16T03:03:04.293Z",
-      "last_updated": "2026-12-31T04:49:48.627Z",
+      "last_updated": "2027-01-01T05:06:19.667Z",
       "pushed_at": "2026-10-24T20:17:03Z",
       "relevance": {
         "score": 75,
@@ -1497,7 +1548,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:49.543Z",
+      "tags_updated_at": "2027-01-01T05:06:20.558Z",
       "full_name": "coco-research/coco",
       "owner": "coco-research",
       "name": "coco",
@@ -1518,10 +1569,10 @@
         "multi-agent",
         "product-management"
       ],
-      "stars": 415,
-      "forks": 29,
+      "stars": 417,
+      "forks": 30,
       "discovered_at": "2026-09-18T02:54:29.851Z",
-      "last_updated": "2026-12-31T04:49:49.543Z",
+      "last_updated": "2027-01-01T05:06:20.558Z",
       "pushed_at": "2026-12-27T15:49:15Z",
       "relevance": {
         "score": 100,
@@ -1577,7 +1628,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:50.594Z",
+      "tags_updated_at": "2027-01-01T05:06:21.575Z",
       "full_name": "code-yeongyu/omowright",
       "owner": "code-yeongyu",
       "name": "omowright",
@@ -1601,7 +1652,7 @@
       "stars": 24,
       "forks": 8,
       "discovered_at": "2026-10-27T03:29:03.665Z",
-      "last_updated": "2026-12-31T04:49:50.594Z",
+      "last_updated": "2027-01-01T05:06:21.575Z",
       "pushed_at": "2026-12-30T03:46:23Z",
       "relevance": {
         "score": 95,
@@ -1719,7 +1770,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:27.372Z",
+      "tags_updated_at": "2027-01-01T05:05:57.117Z",
       "full_name": "ComposioHQ/awesome-claude-skills",
       "owner": "ComposioHQ",
       "name": "awesome-claude-skills",
@@ -1740,10 +1791,10 @@
         "gemini-cli",
         "mcp"
       ],
-      "stars": 82539,
-      "forks": 10675,
+      "stars": 82598,
+      "forks": 10697,
       "discovered_at": "2026-09-09T01:59:55.876Z",
-      "last_updated": "2026-12-31T04:49:27.372Z",
+      "last_updated": "2027-01-01T05:05:57.117Z",
       "pushed_at": "2026-09-18T07:16:11Z",
       "relevance": {
         "score": 95,
@@ -1777,7 +1828,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:51.616Z",
+      "tags_updated_at": "2027-01-01T05:06:22.671Z",
       "full_name": "constellation-works/orbit",
       "owner": "constellation-works",
       "name": "orbit",
@@ -1801,8 +1852,8 @@
       "stars": 25,
       "forks": 1,
       "discovered_at": "2026-09-17T03:06:53.568Z",
-      "last_updated": "2026-12-31T04:49:51.616Z",
-      "pushed_at": "2026-12-31T04:49:43Z",
+      "last_updated": "2027-01-01T05:06:22.671Z",
+      "pushed_at": "2027-01-01T05:05:44Z",
       "relevance": {
         "score": 65,
         "evidence": [
@@ -1838,7 +1889,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:53.574Z",
+      "tags_updated_at": "2027-01-01T05:06:23.963Z",
       "full_name": "CorpusIQ/corpusiq-docs",
       "owner": "CorpusIQ",
       "name": "corpusiq-docs",
@@ -1862,8 +1913,8 @@
       "stars": 30,
       "forks": 15,
       "discovered_at": "2026-09-09T02:28:25.933Z",
-      "last_updated": "2026-12-31T04:49:53.574Z",
-      "pushed_at": "2026-12-31T04:20:57Z",
+      "last_updated": "2027-01-01T05:06:23.963Z",
+      "pushed_at": "2027-01-01T04:43:16Z",
       "relevance": {
         "score": 70,
         "evidence": [
@@ -1893,7 +1944,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:54.756Z",
+      "tags_updated_at": "2027-01-01T05:06:25.123Z",
       "full_name": "Cotal-AI/Cotal",
       "owner": "Cotal-AI",
       "name": "Cotal",
@@ -1917,8 +1968,8 @@
       "stars": 439,
       "forks": 58,
       "discovered_at": "2026-09-12T02:51:12.416Z",
-      "last_updated": "2026-12-31T04:49:54.756Z",
-      "pushed_at": "2026-12-31T04:46:07Z",
+      "last_updated": "2027-01-01T05:06:25.123Z",
+      "pushed_at": "2027-01-01T04:47:15Z",
       "relevance": {
         "score": 70,
         "evidence": [
@@ -1941,7 +1992,7 @@
     },
     {
       "system_tags": [],
-      "tags_updated_at": "2026-12-31T04:49:56.064Z",
+      "tags_updated_at": "2027-01-01T05:06:26.515Z",
       "full_name": "daha1216/dsh-adult-tension",
       "owner": "daha1216",
       "name": "dsh-adult-tension",
@@ -1962,7 +2013,7 @@
       "stars": 803,
       "forks": 77,
       "discovered_at": "2026-09-14T03:04:44.873Z",
-      "last_updated": "2026-12-31T04:49:56.064Z",
+      "last_updated": "2027-01-01T05:06:26.515Z",
       "pushed_at": "2026-12-27T00:07:44Z",
       "relevance": {
         "score": 95,
@@ -1996,7 +2047,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:57.286Z",
+      "tags_updated_at": "2027-01-01T05:06:27.553Z",
       "full_name": "deancourse/claude-code-docker-container",
       "owner": "deancourse",
       "name": "claude-code-docker-container",
@@ -2020,7 +2071,7 @@
       "stars": 27,
       "forks": 25,
       "discovered_at": "2026-09-12T02:51:11.639Z",
-      "last_updated": "2026-12-31T04:49:57.286Z",
+      "last_updated": "2027-01-01T05:06:27.553Z",
       "pushed_at": "2026-09-12T02:43:36Z",
       "relevance": {
         "score": 95,
@@ -2067,7 +2118,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:58.774Z",
+      "tags_updated_at": "2027-01-01T05:06:28.479Z",
       "full_name": "Devin-AXIS/iPolloWork",
       "owner": "Devin-AXIS",
       "name": "iPolloWork",
@@ -2088,10 +2139,10 @@
         "hermes-agent",
         "ipollowork-plugin"
       ],
-      "stars": 7650,
+      "stars": 7658,
       "forks": 1074,
       "discovered_at": "2026-09-09T02:28:23.165Z",
-      "last_updated": "2026-12-31T04:49:58.774Z",
+      "last_updated": "2027-01-01T05:06:28.479Z",
       "pushed_at": "2026-12-30T16:09:05Z",
       "relevance": {
         "score": 80,
@@ -2155,7 +2206,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:59.778Z",
+      "tags_updated_at": "2027-01-01T05:06:29.775Z",
       "full_name": "eugenelim/agent-ready-repo",
       "owner": "eugenelim",
       "name": "agent-ready-repo",
@@ -2179,7 +2230,7 @@
       "stars": 37,
       "forks": 11,
       "discovered_at": "2026-09-14T03:04:46.510Z",
-      "last_updated": "2026-12-31T04:49:59.778Z",
+      "last_updated": "2027-01-01T05:06:29.775Z",
       "pushed_at": "2026-12-29T13:20:13Z",
       "relevance": {
         "score": 100,
@@ -2250,7 +2301,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:01.235Z",
+      "tags_updated_at": "2027-01-01T05:06:31.198Z",
       "full_name": "EverMind-AI/Raven",
       "owner": "EverMind-AI",
       "name": "Raven",
@@ -2271,11 +2322,11 @@
         "multi-agent",
         "multi-agent-systems"
       ],
-      "stars": 6518,
+      "stars": 6524,
       "forks": 321,
       "discovered_at": "2026-09-15T03:06:37.433Z",
-      "last_updated": "2026-12-31T04:50:01.235Z",
-      "pushed_at": "2026-12-31T02:09:03Z",
+      "last_updated": "2027-01-01T05:06:31.198Z",
+      "pushed_at": "2026-12-31T14:45:23Z",
       "relevance": {
         "score": 65,
         "evidence": [
@@ -2337,7 +2388,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:02.397Z",
+      "tags_updated_at": "2027-01-01T05:06:32.724Z",
       "full_name": "fabricioctelles/jump-skills",
       "owner": "fabricioctelles",
       "name": "jump-skills",
@@ -2361,7 +2412,7 @@
       "stars": 35,
       "forks": 5,
       "discovered_at": "2026-09-10T02:48:34.358Z",
-      "last_updated": "2026-12-31T04:50:02.397Z",
+      "last_updated": "2027-01-01T05:06:32.724Z",
       "pushed_at": "2026-12-31T02:04:34Z",
       "relevance": {
         "score": 95,
@@ -2383,7 +2434,7 @@
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:26:50.651Z",
+      "relevance_checked_at": "2027-01-01T05:06:32.724Z",
       "manual": false
     },
     {
@@ -2445,7 +2496,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:03.857Z",
+      "tags_updated_at": "2027-01-01T05:06:33.642Z",
       "full_name": "first-fluke/oh-my-agent",
       "owner": "first-fluke",
       "name": "oh-my-agent",
@@ -2466,11 +2517,11 @@
         "developer-tools",
         "github-copilot"
       ],
-      "stars": 1557,
+      "stars": 1558,
       "forks": 165,
       "discovered_at": "2026-09-09T02:28:25.173Z",
-      "last_updated": "2026-12-31T04:50:03.857Z",
-      "pushed_at": "2026-12-31T04:28:04Z",
+      "last_updated": "2027-01-01T05:06:33.642Z",
+      "pushed_at": "2027-01-01T04:52:03Z",
       "relevance": {
         "score": 100,
         "evidence": [
@@ -2510,7 +2561,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:05.307Z",
+      "tags_updated_at": "2027-01-01T05:06:34.874Z",
       "full_name": "girish6055/NanoBanana-PPT-Skills",
       "owner": "girish6055",
       "name": "NanoBanana-PPT-Skills",
@@ -2534,7 +2585,7 @@
       "stars": 14,
       "forks": 4,
       "discovered_at": "2026-09-16T03:03:03.579Z",
-      "last_updated": "2026-12-31T04:50:05.307Z",
+      "last_updated": "2027-01-01T05:06:34.874Z",
       "pushed_at": "2026-10-13T06:49:11Z",
       "relevance": {
         "score": 70,
@@ -2559,7 +2610,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:06.232Z",
+      "tags_updated_at": "2027-01-01T05:06:35.794Z",
       "full_name": "gitroomhq/postiz-agent",
       "owner": "gitroomhq",
       "name": "postiz-agent",
@@ -2583,7 +2634,7 @@
       "stars": 635,
       "forks": 144,
       "discovered_at": "2026-09-16T03:03:06.950Z",
-      "last_updated": "2026-12-31T04:50:06.232Z",
+      "last_updated": "2027-01-01T05:06:35.794Z",
       "pushed_at": "2026-12-29T07:13:34Z",
       "relevance": {
         "score": 95,
@@ -2632,7 +2683,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:07.123Z",
+      "tags_updated_at": "2027-01-01T05:06:36.648Z",
       "full_name": "glincker/thesvg",
       "owner": "glincker",
       "name": "thesvg",
@@ -2653,11 +2704,11 @@
         "nextjs",
         "npm-package"
       ],
-      "stars": 3638,
-      "forks": 305,
+      "stars": 3645,
+      "forks": 307,
       "discovered_at": "2026-09-12T02:51:13.460Z",
-      "last_updated": "2026-12-31T04:50:07.123Z",
-      "pushed_at": "2026-12-31T04:48:32Z",
+      "last_updated": "2027-01-01T05:06:36.648Z",
+      "pushed_at": "2027-01-01T05:04:19Z",
       "relevance": {
         "score": 65,
         "evidence": [
@@ -2687,7 +2738,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:08.379Z",
+      "tags_updated_at": "2027-01-01T05:06:38.128Z",
       "full_name": "gosuda/portal-tunnel",
       "owner": "gosuda",
       "name": "portal-tunnel",
@@ -2711,8 +2762,8 @@
       "stars": 397,
       "forks": 34,
       "discovered_at": "2026-09-13T02:49:55.879Z",
-      "last_updated": "2026-12-31T04:50:08.379Z",
-      "pushed_at": "2026-12-31T04:14:43Z",
+      "last_updated": "2027-01-01T05:06:38.128Z",
+      "pushed_at": "2027-01-01T01:01:53Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -2762,7 +2813,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:09.338Z",
+      "tags_updated_at": "2027-01-01T05:06:39.151Z",
       "full_name": "guaardvark/guaardvark",
       "owner": "guaardvark",
       "name": "guaardvark",
@@ -2783,11 +2834,11 @@
         "mcp-server",
         "multi-agent"
       ],
-      "stars": 444,
-      "forks": 81,
+      "stars": 445,
+      "forks": 80,
       "discovered_at": "2026-09-13T02:49:58.063Z",
-      "last_updated": "2026-12-31T04:50:09.338Z",
-      "pushed_at": "2026-12-31T01:33:27Z",
+      "last_updated": "2027-01-01T05:06:39.151Z",
+      "pushed_at": "2027-01-01T04:58:32Z",
       "relevance": {
         "score": 75,
         "evidence": [
@@ -2812,7 +2863,7 @@
     },
     {
       "system_tags": [],
-      "tags_updated_at": "2026-12-31T04:50:10.543Z",
+      "tags_updated_at": "2027-01-01T05:06:40.407Z",
       "full_name": "Hanyuyuan6/remote-gpu-trainer",
       "owner": "Hanyuyuan6",
       "name": "remote-gpu-trainer",
@@ -2836,7 +2887,7 @@
       "stars": 43,
       "forks": 6,
       "discovered_at": "2026-09-16T03:03:07.695Z",
-      "last_updated": "2026-12-31T04:50:10.543Z",
+      "last_updated": "2027-01-01T05:06:40.407Z",
       "pushed_at": "2026-12-19T09:54:24Z",
       "relevance": {
         "score": 100,
@@ -2870,7 +2921,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:11.410Z",
+      "tags_updated_at": "2027-01-01T05:06:41.350Z",
       "full_name": "hieuphung97/dely",
       "owner": "hieuphung97",
       "name": "dely",
@@ -2894,7 +2945,7 @@
       "stars": 104,
       "forks": 27,
       "discovered_at": "2026-09-18T02:54:27.676Z",
-      "last_updated": "2026-12-31T04:50:11.410Z",
+      "last_updated": "2027-01-01T05:06:41.350Z",
       "pushed_at": "2026-11-20T06:55:19Z",
       "relevance": {
         "score": 95,
@@ -2941,7 +2992,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:28.742Z",
+      "tags_updated_at": "2027-01-01T05:05:58.076Z",
       "full_name": "huggingface/skills",
       "owner": "huggingface",
       "name": "skills",
@@ -2949,10 +3000,10 @@
       "description": "Give your agents the power of the Hugging Face ecosystem",
       "language": "Python",
       "topics": [],
-      "stars": 11596,
+      "stars": 11602,
       "forks": 846,
       "discovered_at": "2026-09-09T01:59:56.768Z",
-      "last_updated": "2026-12-31T04:49:28.742Z",
+      "last_updated": "2027-01-01T05:05:58.076Z",
       "pushed_at": "2026-12-30T15:45:49Z",
       "relevance": {
         "score": 75,
@@ -2991,7 +3042,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:12.346Z",
+      "tags_updated_at": "2027-01-01T05:06:42.805Z",
       "full_name": "hyperb1iss/sibyl",
       "owner": "hyperb1iss",
       "name": "sibyl",
@@ -3015,8 +3066,8 @@
       "stars": 71,
       "forks": 10,
       "discovered_at": "2026-09-10T02:48:36.169Z",
-      "last_updated": "2026-12-31T04:50:12.346Z",
-      "pushed_at": "2026-12-30T11:28:21Z",
+      "last_updated": "2027-01-01T05:06:42.805Z",
+      "pushed_at": "2027-01-01T00:57:03Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -3025,14 +3076,14 @@
           "readme"
         ],
         "skill_files": [
+          "apps/api/src/sibyl/mcp_tools/skills/sibyl-tools/SKILL.md",
           "apps/cli/src/sibyl_cli/data/skills/sibyl/SKILL.md",
-          "docs/cli/skill.md",
           "skills/agent-activity-audit/SKILL.md",
           "skills/sibyl/SKILL.md"
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:27:03.999Z",
+      "relevance_checked_at": "2027-01-01T05:06:42.805Z",
       "manual": false
     },
     {
@@ -3045,7 +3096,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:14.333Z",
+      "tags_updated_at": "2027-01-01T05:06:43.840Z",
       "full_name": "inkeep/openknowledge",
       "owner": "inkeep",
       "name": "openknowledge",
@@ -3066,11 +3117,11 @@
         "llm-wiki",
         "llm-wiki-karpathy"
       ],
-      "stars": 5072,
+      "stars": 5075,
       "forks": 351,
       "discovered_at": "2026-09-09T02:03:01.611Z",
-      "last_updated": "2026-12-31T04:50:14.333Z",
-      "pushed_at": "2026-12-31T04:19:15Z",
+      "last_updated": "2027-01-01T05:06:43.840Z",
+      "pushed_at": "2027-01-01T04:46:16Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -3190,7 +3241,7 @@
       "manual": false,
       "availability": "unavailable",
       "availability_reason": "github_404",
-      "availability_checked_at": "2026-12-31T04:49:21.044Z",
+      "availability_checked_at": "2027-01-01T05:05:53.482Z",
       "unavailable_since": "2026-11-29T05:16:52.335Z"
     },
     {
@@ -3209,7 +3260,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:16.316Z",
+      "tags_updated_at": "2027-01-01T05:06:45.506Z",
       "full_name": "jabrena/plinth",
       "owner": "jabrena",
       "name": "plinth",
@@ -3233,8 +3284,8 @@
       "stars": 475,
       "forks": 96,
       "discovered_at": "2026-09-09T02:28:19.876Z",
-      "last_updated": "2026-12-31T04:50:16.316Z",
-      "pushed_at": "2026-12-28T21:41:57Z",
+      "last_updated": "2027-01-01T05:06:45.506Z",
+      "pushed_at": "2026-12-31T10:49:29Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -3269,7 +3320,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:18.428Z",
+      "tags_updated_at": "2027-01-01T05:06:46.580Z",
       "full_name": "JellyBrick/korean-prose-skill",
       "owner": "JellyBrick",
       "name": "korean-prose-skill",
@@ -3293,7 +3344,7 @@
       "stars": 83,
       "forks": 3,
       "discovered_at": "2026-09-09T02:02:56.694Z",
-      "last_updated": "2026-12-31T04:50:18.428Z",
+      "last_updated": "2027-01-01T05:06:46.580Z",
       "pushed_at": "2026-12-14T05:10:13Z",
       "relevance": {
         "score": 85,
@@ -3377,7 +3428,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:19.543Z",
+      "tags_updated_at": "2027-01-01T05:06:47.518Z",
       "full_name": "jeremylongshore/tons-of-skills-marketplace",
       "owner": "jeremylongshore",
       "name": "tons-of-skills-marketplace",
@@ -3398,11 +3449,11 @@
         "marketplace",
         "mcp"
       ],
-      "stars": 3014,
-      "forks": 457,
+      "stars": 3015,
+      "forks": 459,
       "discovered_at": "2026-09-14T03:04:43.548Z",
-      "last_updated": "2026-12-31T04:50:19.543Z",
-      "pushed_at": "2026-12-31T00:52:48Z",
+      "last_updated": "2027-01-01T05:06:47.518Z",
+      "pushed_at": "2027-01-01T00:58:15Z",
       "relevance": {
         "score": 100,
         "evidence": [
@@ -3428,7 +3479,7 @@
     },
     {
       "system_tags": [],
-      "tags_updated_at": "2026-12-31T04:50:21.202Z",
+      "tags_updated_at": "2027-01-01T05:06:49.142Z",
       "full_name": "kangarooking/director-skills",
       "owner": "kangarooking",
       "name": "director-skills",
@@ -3443,10 +3494,10 @@
         "filmmaking",
         "video-generation"
       ],
-      "stars": 427,
+      "stars": 430,
       "forks": 63,
       "discovered_at": "2026-09-18T02:54:26.449Z",
-      "last_updated": "2026-12-31T04:50:21.202Z",
+      "last_updated": "2027-01-01T05:06:49.142Z",
       "pushed_at": "2026-10-20T07:37:24Z",
       "relevance": {
         "score": 100,
@@ -3495,7 +3546,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:22.416Z",
+      "tags_updated_at": "2027-01-01T05:06:49.997Z",
       "full_name": "kazukinagata/shinkoku",
       "owner": "kazukinagata",
       "name": "shinkoku",
@@ -3514,7 +3565,7 @@
       "stars": 377,
       "forks": 36,
       "discovered_at": "2026-09-09T02:02:59.316Z",
-      "last_updated": "2026-12-31T04:50:22.416Z",
+      "last_updated": "2027-01-01T05:06:49.997Z",
       "pushed_at": "2026-12-27T13:46:42Z",
       "relevance": {
         "score": 95,
@@ -3572,7 +3623,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:23.847Z",
+      "tags_updated_at": "2027-01-01T05:06:50.963Z",
       "full_name": "KCNyu/clawock",
       "owner": "KCNyu",
       "name": "clawock",
@@ -3596,8 +3647,8 @@
       "stars": 28,
       "forks": 1,
       "discovered_at": "2026-09-09T02:28:19.309Z",
-      "last_updated": "2026-12-31T04:50:23.847Z",
-      "pushed_at": "2026-12-31T04:38:40Z",
+      "last_updated": "2027-01-01T05:06:50.963Z",
+      "pushed_at": "2027-01-01T02:56:32Z",
       "relevance": {
         "score": 100,
         "evidence": [
@@ -3649,7 +3700,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:24.762Z",
+      "tags_updated_at": "2027-01-01T05:06:52.213Z",
       "full_name": "kesslernity/awesome-copilot-cowork-skills",
       "owner": "kesslernity",
       "name": "awesome-copilot-cowork-skills",
@@ -3670,11 +3721,11 @@
         "microsoft-365",
         "microsoft-365-copilot"
       ],
-      "stars": 61,
+      "stars": 62,
       "forks": 11,
       "discovered_at": "2026-09-17T03:06:46.044Z",
-      "last_updated": "2026-12-31T04:50:24.762Z",
-      "pushed_at": "2026-12-30T12:58:15Z",
+      "last_updated": "2027-01-01T05:06:52.213Z",
+      "pushed_at": "2027-01-01T04:11:29Z",
       "relevance": {
         "score": 100,
         "evidence": [
@@ -3725,7 +3776,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:26.053Z",
+      "tags_updated_at": "2027-01-01T05:06:53.320Z",
       "full_name": "kgraph57/mckinsey-style-visualization-skill",
       "owner": "kgraph57",
       "name": "mckinsey-style-visualization-skill",
@@ -3746,10 +3797,10 @@
         "data-visualization",
         "executive-presentations"
       ],
-      "stars": 214,
+      "stars": 215,
       "forks": 30,
       "discovered_at": "2026-09-09T02:02:56.102Z",
-      "last_updated": "2026-12-31T04:50:26.053Z",
+      "last_updated": "2027-01-01T05:06:53.320Z",
       "pushed_at": "2026-10-18T11:57:08Z",
       "relevance": {
         "score": 100,
@@ -3783,7 +3834,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:26.895Z",
+      "tags_updated_at": "2027-01-01T05:06:54.329Z",
       "full_name": "langfuse/langfuse-docs",
       "owner": "langfuse",
       "name": "langfuse-docs",
@@ -3802,11 +3853,11 @@
         "observability",
         "prompt-management"
       ],
-      "stars": 273,
+      "stars": 274,
       "forks": 413,
       "discovered_at": "2026-09-16T03:03:05.397Z",
-      "last_updated": "2026-12-31T04:50:26.895Z",
-      "pushed_at": "2026-12-31T00:22:56Z",
+      "last_updated": "2027-01-01T05:06:54.329Z",
+      "pushed_at": "2027-01-01T00:24:37Z",
       "relevance": {
         "score": 70,
         "evidence": [
@@ -3839,7 +3890,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:27.859Z",
+      "tags_updated_at": "2027-01-01T05:06:55.673Z",
       "full_name": "LC044/TrailSnap",
       "owner": "LC044",
       "name": "TrailSnap",
@@ -3858,11 +3909,11 @@
         "photo-gallery",
         "self-hosted"
       ],
-      "stars": 989,
+      "stars": 993,
       "forks": 130,
       "discovered_at": "2026-09-15T03:06:32.033Z",
-      "last_updated": "2026-12-31T04:50:27.859Z",
-      "pushed_at": "2026-12-31T02:08:28Z",
+      "last_updated": "2027-01-01T05:06:55.673Z",
+      "pushed_at": "2027-01-01T02:14:46Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -3912,7 +3963,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:28.875Z",
+      "tags_updated_at": "2027-01-01T05:06:56.672Z",
       "full_name": "ljx-chase/research-field-onboarding",
       "owner": "ljx-chase",
       "name": "research-field-onboarding",
@@ -3933,10 +3984,10 @@
         "literature-review",
         "research"
       ],
-      "stars": 88,
+      "stars": 89,
       "forks": 3,
       "discovered_at": "2026-09-14T03:04:42.374Z",
-      "last_updated": "2026-12-31T04:50:28.875Z",
+      "last_updated": "2027-01-01T05:06:56.672Z",
       "pushed_at": "2026-12-29T10:20:03Z",
       "relevance": {
         "score": 100,
@@ -4019,7 +4070,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:29.857Z",
+      "tags_updated_at": "2027-01-01T05:06:58.393Z",
       "full_name": "lovstudio/skills",
       "owner": "lovstudio",
       "name": "skills",
@@ -4036,11 +4087,11 @@
         "markdown-to-docx",
         "markdown-to-pdf"
       ],
-      "stars": 74,
+      "stars": 75,
       "forks": 18,
       "discovered_at": "2026-09-10T02:48:31.365Z",
-      "last_updated": "2026-12-31T04:50:29.857Z",
-      "pushed_at": "2026-12-31T02:41:59Z",
+      "last_updated": "2027-01-01T05:06:58.393Z",
+      "pushed_at": "2026-12-31T06:31:45Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -4050,18 +4101,18 @@
           "install-guide"
         ],
         "skill_files": [
+          "skills/3d-motion-media-creator/SKILL.md",
+          "skills/academic-translator/SKILL.md",
           "skills/add-task/SKILL.md",
           "skills/add-tool/SKILL.md",
           "skills/agent-instructions/SKILL.md",
-          "skills/algo-viz-creator/SKILL.md",
-          "skills/align-wechat-uiux/SKILL.md",
-          "skills/align-wechat-uiux/skills/wechat-evidence/SKILL.md",
-          "skills/align-wechat-uiux/skills/wechat-parity-validation/SKILL.md",
-          "skills/align-wechat-uiux/skills/wechat-semantics/SKILL.md"
+          "skills/agent-master/SKILL.md",
+          "skills/agent-storage-butler/SKILL.md",
+          "skills/algo-viz-creator/SKILL.md"
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:27:25.538Z",
+      "relevance_checked_at": "2027-01-01T05:06:58.393Z",
       "manual": false
     },
     {
@@ -4079,7 +4130,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:31.580Z",
+      "tags_updated_at": "2027-01-01T05:06:59.497Z",
       "full_name": "lsaint/aikito",
       "owner": "lsaint",
       "name": "aikito",
@@ -4103,7 +4154,7 @@
       "stars": 126,
       "forks": 0,
       "discovered_at": "2026-09-09T02:28:23.622Z",
-      "last_updated": "2026-12-31T04:50:31.580Z",
+      "last_updated": "2027-01-01T05:06:59.497Z",
       "pushed_at": "2026-12-30T10:24:11Z",
       "relevance": {
         "score": 95,
@@ -4155,7 +4206,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:32.404Z",
+      "tags_updated_at": "2027-01-01T05:07:00.520Z",
       "full_name": "maoyadongsh/siq-agent-security",
       "owner": "maoyadongsh",
       "name": "siq-agent-security",
@@ -4173,7 +4224,7 @@
       "stars": 51,
       "forks": 11,
       "discovered_at": "2026-09-17T03:06:50.209Z",
-      "last_updated": "2026-12-31T04:50:32.404Z",
+      "last_updated": "2027-01-01T05:07:00.520Z",
       "pushed_at": "2026-12-22T12:10:51Z",
       "relevance": {
         "score": 95,
@@ -4207,7 +4258,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:34.133Z",
+      "tags_updated_at": "2027-01-01T05:07:02.326Z",
       "full_name": "mini-yifan/open-source-video-gen-skill",
       "owner": "mini-yifan",
       "name": "open-source-video-gen-skill",
@@ -4227,7 +4278,7 @@
       "stars": 50,
       "forks": 11,
       "discovered_at": "2026-09-11T02:41:49.971Z",
-      "last_updated": "2026-12-31T04:50:34.133Z",
+      "last_updated": "2027-01-01T05:07:02.326Z",
       "pushed_at": "2026-09-11T02:30:13Z",
       "relevance": {
         "score": 85,
@@ -4253,7 +4304,7 @@
     },
     {
       "system_tags": [],
-      "tags_updated_at": "2026-12-31T04:50:35.020Z",
+      "tags_updated_at": "2027-01-01T05:07:03.250Z",
       "full_name": "momentic-ai/skills",
       "owner": "momentic-ai",
       "name": "skills",
@@ -4271,7 +4322,7 @@
       "stars": 19,
       "forks": 0,
       "discovered_at": "2026-09-15T03:06:34.919Z",
-      "last_updated": "2026-12-31T04:50:35.020Z",
+      "last_updated": "2027-01-01T05:07:03.250Z",
       "pushed_at": "2026-12-16T01:32:05Z",
       "relevance": {
         "score": 100,
@@ -4296,7 +4347,7 @@
     },
     {
       "system_tags": [],
-      "tags_updated_at": "2026-12-31T04:50:35.963Z",
+      "tags_updated_at": "2027-01-01T05:07:04.189Z",
       "full_name": "moonrunnerkc/tracemantle",
       "owner": "moonrunnerkc",
       "name": "tracemantle",
@@ -4320,7 +4371,7 @@
       "stars": 25,
       "forks": 2,
       "discovered_at": "2026-09-13T02:49:56.534Z",
-      "last_updated": "2026-12-31T04:50:35.963Z",
+      "last_updated": "2027-01-01T05:07:04.189Z",
       "pushed_at": "2026-12-28T01:28:04Z",
       "relevance": {
         "score": 100,
@@ -4374,7 +4425,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:36.839Z",
+      "tags_updated_at": "2027-01-01T05:07:05.230Z",
       "full_name": "mxyhi/ok-skills",
       "owner": "mxyhi",
       "name": "ok-skills",
@@ -4398,7 +4449,7 @@
       "stars": 523,
       "forks": 60,
       "discovered_at": "2026-09-12T02:51:10.125Z",
-      "last_updated": "2026-12-31T04:50:36.839Z",
+      "last_updated": "2027-01-01T05:07:05.230Z",
       "pushed_at": "2026-12-22T13:21:45Z",
       "relevance": {
         "score": 100,
@@ -4445,7 +4496,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:37.647Z",
+      "tags_updated_at": "2027-01-01T05:07:06.197Z",
       "full_name": "Nagarjuna2997/ios-agent-skill",
       "owner": "Nagarjuna2997",
       "name": "ios-agent-skill",
@@ -4469,7 +4520,7 @@
       "stars": 45,
       "forks": 3,
       "discovered_at": "2026-09-17T03:06:48.690Z",
-      "last_updated": "2026-12-31T04:50:37.647Z",
+      "last_updated": "2027-01-01T05:07:06.197Z",
       "pushed_at": "2026-12-06T17:54:07Z",
       "relevance": {
         "score": 85,
@@ -4557,7 +4608,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:39.384Z",
+      "tags_updated_at": "2027-01-01T05:07:07.382Z",
       "full_name": "nexu-io/open-design",
       "owner": "nexu-io",
       "name": "open-design",
@@ -4578,11 +4629,11 @@
         "desktop-app",
         "desktop-apps"
       ],
-      "stars": 114169,
-      "forks": 12739,
+      "stars": 114274,
+      "forks": 12746,
       "discovered_at": "2026-09-09T02:03:00.527Z",
-      "last_updated": "2026-12-31T04:50:39.384Z",
-      "pushed_at": "2026-12-31T04:49:30Z",
+      "last_updated": "2027-01-01T05:07:07.382Z",
+      "pushed_at": "2027-01-01T03:38:33Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -4637,7 +4688,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:24.526Z",
+      "tags_updated_at": "2027-01-01T05:05:55.334Z",
       "full_name": "obra/superpowers",
       "owner": "obra",
       "name": "superpowers",
@@ -4654,11 +4705,11 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "stars": 346238,
-      "forks": 30673,
+      "stars": 346623,
+      "forks": 30711,
       "discovered_at": "2026-09-09T01:59:53.895Z",
-      "last_updated": "2026-12-31T04:49:24.526Z",
-      "pushed_at": "2026-12-31T01:49:58Z",
+      "last_updated": "2027-01-01T05:05:55.334Z",
+      "pushed_at": "2027-01-01T00:50:39Z",
       "relevance": {
         "score": 75,
         "evidence": [
@@ -4684,74 +4735,6 @@
     {
       "system_tags": [
         {
-          "id": "documents",
-          "evidence": [
-            "skill-paths"
-          ]
-        },
-        {
-          "id": "design",
-          "evidence": [
-            "skill-paths"
-          ]
-        },
-        {
-          "id": "testing",
-          "evidence": [
-            "skill-paths"
-          ]
-        },
-        {
-          "id": "deployment",
-          "evidence": [
-            "skill-paths"
-          ]
-        },
-        {
-          "id": "skill-building",
-          "evidence": [
-            "skill-paths"
-          ]
-        }
-      ],
-      "tags_updated_at": "2026-12-31T04:49:23.229Z",
-      "full_name": "openai/skills",
-      "owner": "openai",
-      "name": "skills",
-      "url": "https://github.com/openai/skills",
-      "description": "Skills Catalog for Codex",
-      "language": "Python",
-      "topics": [],
-      "stars": 30932,
-      "forks": 2230,
-      "discovered_at": "2026-09-09T01:59:52.984Z",
-      "last_updated": "2026-12-31T04:49:23.229Z",
-      "pushed_at": "2026-10-28T17:31:41Z",
-      "relevance": {
-        "score": 80,
-        "evidence": [
-          "skill-file",
-          "description",
-          "readme"
-        ],
-        "skill_files": [
-          "skills/.curated/aspnet-core/SKILL.md",
-          "skills/.curated/chatgpt-apps/SKILL.md",
-          "skills/.curated/cli-creator/SKILL.md",
-          "skills/.curated/cloudflare-deploy/SKILL.md",
-          "skills/.curated/define-goal/SKILL.md",
-          "skills/.curated/figma-code-connect-components/SKILL.md",
-          "skills/.curated/figma-create-design-system-rules/SKILL.md",
-          "skills/.curated/figma-create-new-file/SKILL.md"
-        ],
-        "structural": true
-      },
-      "relevance_checked_at": "2026-12-31T04:49:23.229Z",
-      "manual": true
-    },
-    {
-      "system_tags": [
-        {
           "id": "testing",
           "evidence": [
             "readme"
@@ -4770,7 +4753,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:40.984Z",
+      "tags_updated_at": "2027-01-01T05:07:08.698Z",
       "full_name": "openclaw/crabbox",
       "owner": "openclaw",
       "name": "crabbox",
@@ -4782,11 +4765,11 @@
         "herdr-plugin",
         "remote-test-runner"
       ],
-      "stars": 1600,
+      "stars": 1601,
       "forks": 232,
       "discovered_at": "2026-09-09T02:03:02.467Z",
-      "last_updated": "2026-12-31T04:50:40.984Z",
-      "pushed_at": "2026-12-30T20:50:38Z",
+      "last_updated": "2027-01-01T05:07:08.698Z",
+      "pushed_at": "2026-12-31T18:26:06Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -4827,7 +4810,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:41.989Z",
+      "tags_updated_at": "2027-01-01T05:07:09.800Z",
       "full_name": "orziz/odai",
       "owner": "orziz",
       "name": "odai",
@@ -4851,7 +4834,7 @@
       "stars": 131,
       "forks": 21,
       "discovered_at": "2026-09-11T02:41:50.693Z",
-      "last_updated": "2026-12-31T04:50:41.989Z",
+      "last_updated": "2027-01-01T05:07:09.800Z",
       "pushed_at": "2026-12-28T06:45:40Z",
       "relevance": {
         "score": 85,
@@ -4934,7 +4917,7 @@
       "manual": false,
       "availability": "unavailable",
       "availability_reason": "github_404",
-      "availability_checked_at": "2026-12-31T04:49:21.044Z",
+      "availability_checked_at": "2027-01-01T05:05:53.482Z",
       "unavailable_since": "2026-10-24T04:48:05.242Z"
     },
     {
@@ -4946,7 +4929,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:43.179Z",
+      "tags_updated_at": "2027-01-01T05:07:11.462Z",
       "full_name": "preset-io/agent-skills",
       "owner": "preset-io",
       "name": "agent-skills",
@@ -4970,7 +4953,7 @@
       "stars": 15,
       "forks": 1,
       "discovered_at": "2026-09-10T02:48:30.112Z",
-      "last_updated": "2026-12-31T04:50:43.179Z",
+      "last_updated": "2027-01-01T05:07:11.462Z",
       "pushed_at": "2026-10-09T06:02:24Z",
       "relevance": {
         "score": 100,
@@ -4993,7 +4976,7 @@
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:27:42.881Z",
+      "relevance_checked_at": "2027-01-01T05:07:11.462Z",
       "manual": false
     },
     {
@@ -5012,7 +4995,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:44.088Z",
+      "tags_updated_at": "2027-01-01T05:07:12.587Z",
       "full_name": "PVRLabs/aibadger",
       "owner": "PVRLabs",
       "name": "aibadger",
@@ -5033,10 +5016,10 @@
         "golang",
         "llm"
       ],
-      "stars": 102,
-      "forks": 12,
+      "stars": 109,
+      "forks": 13,
       "discovered_at": "2026-09-15T03:06:35.874Z",
-      "last_updated": "2026-12-31T04:50:44.088Z",
+      "last_updated": "2027-01-01T05:07:12.587Z",
       "pushed_at": "2026-12-30T17:44:00Z",
       "relevance": {
         "score": 85,
@@ -5075,7 +5058,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:45.226Z",
+      "tags_updated_at": "2027-01-01T05:07:13.602Z",
       "full_name": "PyModel/niblet-skill-mcp",
       "owner": "PyModel",
       "name": "niblet-skill-mcp",
@@ -5096,7 +5079,7 @@
       "stars": 93,
       "forks": 6,
       "discovered_at": "2026-09-18T02:54:25.887Z",
-      "last_updated": "2026-12-31T04:50:45.226Z",
+      "last_updated": "2027-01-01T05:07:13.602Z",
       "pushed_at": "2026-10-17T16:29:50Z",
       "relevance": {
         "score": 100,
@@ -5181,7 +5164,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:46.111Z",
+      "tags_updated_at": "2027-01-01T05:07:15.006Z",
       "full_name": "renky1025/agent-skills",
       "owner": "renky1025",
       "name": "agent-skills",
@@ -5196,7 +5179,7 @@
       "stars": 16,
       "forks": 0,
       "discovered_at": "2026-09-10T02:48:37.934Z",
-      "last_updated": "2026-12-31T04:50:46.111Z",
+      "last_updated": "2027-01-01T05:07:15.006Z",
       "pushed_at": "2026-12-21T07:42:11Z",
       "relevance": {
         "score": 100,
@@ -5211,15 +5194,15 @@
           "agent-coding-style/SKILL.md",
           "article-deconstructor/SKILL.md",
           "black-humor-writing/SKILL.md",
-          "chatgpt-bridge/SKILL.md",
           "claude-remember/SKILL.md",
           "claude-simplify/SKILL.md",
           "clean-code/SKILL.md",
-          "curriculum-design/SKILL.md"
+          "curriculum-design/SKILL.md",
+          "de-ai-writing/SKILL.md"
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:27:47.071Z",
+      "relevance_checked_at": "2027-01-01T05:07:15.006Z",
       "manual": false
     },
     {
@@ -5231,7 +5214,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:47.043Z",
+      "tags_updated_at": "2027-01-01T05:07:15.906Z",
       "full_name": "rindag-devs/hull",
       "owner": "rindag-devs",
       "name": "hull",
@@ -5242,7 +5225,7 @@
       "stars": 32,
       "forks": 0,
       "discovered_at": "2026-09-15T03:06:38.192Z",
-      "last_updated": "2026-12-31T04:50:47.043Z",
+      "last_updated": "2027-01-01T05:07:15.906Z",
       "pushed_at": "2026-12-24T16:24:25Z",
       "relevance": {
         "score": 65,
@@ -5280,7 +5263,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:47.939Z",
+      "tags_updated_at": "2027-01-01T05:07:16.862Z",
       "full_name": "runxhq/runx",
       "owner": "runxhq",
       "name": "runx",
@@ -5300,10 +5283,10 @@
         "provenance",
         "rust"
       ],
-      "stars": 105,
+      "stars": 106,
       "forks": 104,
       "discovered_at": "2026-09-13T02:49:57.284Z",
-      "last_updated": "2026-12-31T04:50:47.939Z",
+      "last_updated": "2027-01-01T05:07:16.862Z",
       "pushed_at": "2026-12-27T18:25:47Z",
       "relevance": {
         "score": 100,
@@ -5419,7 +5402,7 @@
       "manual": false,
       "availability": "unavailable",
       "availability_reason": "github_404",
-      "availability_checked_at": "2026-12-31T04:49:21.044Z",
+      "availability_checked_at": "2027-01-01T05:05:53.482Z",
       "unavailable_since": "2026-10-24T04:48:05.242Z"
     },
     {
@@ -5431,7 +5414,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:49.171Z",
+      "tags_updated_at": "2027-01-01T05:07:18.127Z",
       "full_name": "silverstein/minutes",
       "owner": "silverstein",
       "name": "minutes",
@@ -5452,10 +5435,10 @@
         "transcription",
         "voice-memo"
       ],
-      "stars": 1664,
-      "forks": 197,
+      "stars": 1665,
+      "forks": 198,
       "discovered_at": "2026-09-15T03:06:32.682Z",
-      "last_updated": "2026-12-31T04:50:49.171Z",
+      "last_updated": "2027-01-01T05:07:18.127Z",
       "pushed_at": "2026-12-30T21:37:19Z",
       "relevance": {
         "score": 85,
@@ -5494,7 +5477,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:50.058Z",
+      "tags_updated_at": "2027-01-01T05:07:19.183Z",
       "full_name": "smith-horn/skillsmith",
       "owner": "smith-horn",
       "name": "skillsmith",
@@ -5511,8 +5494,8 @@
       "stars": 78,
       "forks": 18,
       "discovered_at": "2026-09-12T02:51:15.801Z",
-      "last_updated": "2026-12-31T04:50:50.058Z",
-      "pushed_at": "2026-12-31T03:18:28Z",
+      "last_updated": "2027-01-01T05:07:19.183Z",
+      "pushed_at": "2026-12-31T22:52:23Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -5549,7 +5532,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:51.083Z",
+      "tags_updated_at": "2027-01-01T05:07:20.326Z",
       "full_name": "Soushi888/holochain-agent-skills",
       "owner": "Soushi888",
       "name": "holochain-agent-skills",
@@ -5572,7 +5555,7 @@
       "stars": 24,
       "forks": 4,
       "discovered_at": "2026-09-11T02:41:51.723Z",
-      "last_updated": "2026-12-31T04:50:51.083Z",
+      "last_updated": "2027-01-01T05:07:20.326Z",
       "pushed_at": "2026-12-19T23:31:17Z",
       "relevance": {
         "score": 100,
@@ -5593,7 +5576,7 @@
     },
     {
       "system_tags": [],
-      "tags_updated_at": "2026-12-31T04:50:52.008Z",
+      "tags_updated_at": "2027-01-01T05:07:21.208Z",
       "full_name": "Syh1906/openai-compatible-imagegen",
       "owner": "Syh1906",
       "name": "openai-compatible-imagegen",
@@ -5616,7 +5599,7 @@
       "stars": 61,
       "forks": 6,
       "discovered_at": "2026-09-11T02:41:45.710Z",
-      "last_updated": "2026-12-31T04:50:52.008Z",
+      "last_updated": "2027-01-01T05:07:21.208Z",
       "pushed_at": "2026-12-12T17:44:00Z",
       "relevance": {
         "score": 100,
@@ -5673,6 +5656,12 @@
           ]
         },
         {
+          "id": "automation",
+          "evidence": [
+            "readme"
+          ]
+        },
+        {
           "id": "deployment",
           "evidence": [
             "readme"
@@ -5691,32 +5680,32 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:52.912Z",
+      "tags_updated_at": "2027-01-01T05:07:22.214Z",
       "full_name": "ThinkInAIXYZ/deepchat",
       "owner": "ThinkInAIXYZ",
       "name": "deepchat",
       "url": "https://github.com/ThinkInAIXYZ/deepchat",
       "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
-      "language": "TypeScript",
+      "language": "Rust",
       "topics": [
         "agent",
         "agent-skills",
         "ai",
-        "ai-assistant",
-        "ai-sdk",
         "chatgpt",
         "claude",
         "cross-platform",
         "deepseek",
-        "electron",
         "gemini",
-        "harness-design"
+        "gpt",
+        "harness-design",
+        "llm",
+        "llm-client"
       ],
-      "stars": 6468,
-      "forks": 896,
+      "stars": 6471,
+      "forks": 897,
       "discovered_at": "2026-09-14T03:04:45.608Z",
-      "last_updated": "2026-12-31T04:50:52.912Z",
-      "pushed_at": "2026-12-31T03:25:43Z",
+      "last_updated": "2027-01-01T05:07:22.214Z",
+      "pushed_at": "2027-01-01T05:06:28Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -5801,7 +5790,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:53.980Z",
+      "tags_updated_at": "2027-01-01T05:07:23.881Z",
       "full_name": "timwukp/agent-skills-best-practice",
       "owner": "timwukp",
       "name": "agent-skills-best-practice",
@@ -5825,7 +5814,7 @@
       "stars": 14,
       "forks": 5,
       "discovered_at": "2026-09-10T02:48:37.083Z",
-      "last_updated": "2026-12-31T04:50:53.980Z",
+      "last_updated": "2027-01-01T05:07:23.881Z",
       "pushed_at": "2026-09-16T07:06:16Z",
       "relevance": {
         "score": 100,
@@ -5848,7 +5837,7 @@
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:27:57.958Z",
+      "relevance_checked_at": "2027-01-01T05:07:23.881Z",
       "manual": false
     },
     {
@@ -5862,7 +5851,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:55.290Z",
+      "tags_updated_at": "2027-01-01T05:07:24.839Z",
       "full_name": "todoist/todoist-cli",
       "owner": "todoist",
       "name": "todoist-cli",
@@ -5872,11 +5861,11 @@
       "topics": [
         "agent-skills"
       ],
-      "stars": 350,
+      "stars": 351,
       "forks": 21,
       "discovered_at": "2026-09-09T02:02:53.738Z",
-      "last_updated": "2026-12-31T04:50:55.290Z",
-      "pushed_at": "2026-12-29T12:08:51Z",
+      "last_updated": "2027-01-01T05:07:24.839Z",
+      "pushed_at": "2027-01-01T03:03:22Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -5927,7 +5916,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:56.184Z",
+      "tags_updated_at": "2027-01-01T05:07:25.994Z",
       "full_name": "TsCarpe/claude-sdlc-skills",
       "owner": "TsCarpe",
       "name": "claude-sdlc-skills",
@@ -5944,7 +5933,7 @@
       "stars": 69,
       "forks": 1,
       "discovered_at": "2026-09-17T03:06:46.734Z",
-      "last_updated": "2026-12-31T04:50:56.184Z",
+      "last_updated": "2027-01-01T05:07:25.994Z",
       "pushed_at": "2026-12-18T06:52:55Z",
       "relevance": {
         "score": 100,
@@ -5991,7 +5980,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:57.176Z",
+      "tags_updated_at": "2027-01-01T05:07:27.092Z",
       "full_name": "TserenTserenov/FMT-exocortex-template",
       "owner": "TserenTserenov",
       "name": "FMT-exocortex-template",
@@ -6015,8 +6004,8 @@
       "stars": 67,
       "forks": 176,
       "discovered_at": "2026-09-12T02:51:16.586Z",
-      "last_updated": "2026-12-31T04:50:57.176Z",
-      "pushed_at": "2026-12-30T21:24:30Z",
+      "last_updated": "2027-01-01T05:07:27.092Z",
+      "pushed_at": "2027-01-01T00:56:11Z",
       "relevance": {
         "score": 85,
         "evidence": [
@@ -6060,7 +6049,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:58.244Z",
+      "tags_updated_at": "2027-01-01T05:07:28.206Z",
       "full_name": "tt-a1i/archify",
       "owner": "tt-a1i",
       "name": "archify",
@@ -6081,11 +6070,11 @@
         "diagrams",
         "diagrams-as-code"
       ],
-      "stars": 115997,
-      "forks": 7972,
+      "stars": 116355,
+      "forks": 7995,
       "discovered_at": "2026-09-12T02:51:14.919Z",
-      "last_updated": "2026-12-31T04:50:58.244Z",
-      "pushed_at": "2026-12-30T08:52:13Z",
+      "last_updated": "2027-01-01T05:07:28.206Z",
+      "pushed_at": "2027-01-01T02:04:17Z",
       "relevance": {
         "score": 100,
         "evidence": [
@@ -6117,7 +6106,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:12.460Z",
+      "tags_updated_at": "2027-01-01T05:07:29.198Z",
       "full_name": "tubeagentkit/youtube-transcript-skills",
       "owner": "tubeagentkit",
       "name": "youtube-transcript-skills",
@@ -6134,15 +6123,15 @@
         "cursor",
         "deepseek-harness",
         "dsh-plugin",
-        "llm",
-        "openclaw",
-        "skills"
+        "gemini-cli",
+        "gemini-cli-extension",
+        "llm"
       ],
       "stars": 44,
       "forks": 3,
       "discovered_at": "2026-12-31T04:51:12.460Z",
-      "last_updated": "2026-12-31T04:51:12.460Z",
-      "pushed_at": "2026-12-31T04:51:04Z",
+      "last_updated": "2027-01-01T05:07:29.198Z",
+      "pushed_at": "2026-12-31T16:22:34Z",
       "relevance": {
         "score": 100,
         "evidence": [
@@ -6190,7 +6179,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:49:25.780Z",
+      "tags_updated_at": "2027-01-01T05:05:56.230Z",
       "full_name": "vercel-labs/agent-skills",
       "owner": "vercel-labs",
       "name": "agent-skills",
@@ -6198,10 +6187,10 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "topics": [],
-      "stars": 36568,
-      "forks": 3227,
+      "stars": 36602,
+      "forks": 3232,
       "discovered_at": "2026-09-09T01:59:54.830Z",
-      "last_updated": "2026-12-31T04:49:25.780Z",
+      "last_updated": "2027-01-01T05:05:56.230Z",
       "pushed_at": "2026-12-28T20:39:10Z",
       "relevance": {
         "score": 90,
@@ -6248,7 +6237,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:50:59.105Z",
+      "tags_updated_at": "2027-01-01T05:07:29.888Z",
       "full_name": "vinta/hal-9000",
       "owner": "vinta",
       "name": "hal-9000",
@@ -6269,11 +6258,11 @@
         "macos",
         "python"
       ],
-      "stars": 148,
+      "stars": 149,
       "forks": 30,
       "discovered_at": "2026-09-16T03:03:01.266Z",
-      "last_updated": "2026-12-31T04:50:59.105Z",
-      "pushed_at": "2026-12-29T07:35:33Z",
+      "last_updated": "2027-01-01T05:07:29.888Z",
+      "pushed_at": "2026-12-31T22:43:14Z",
       "relevance": {
         "score": 95,
         "evidence": [
@@ -6319,7 +6308,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:00.585Z",
+      "tags_updated_at": "2027-01-01T05:07:30.809Z",
       "full_name": "vishalsachdev/canvas-mcp",
       "owner": "vishalsachdev",
       "name": "canvas-mcp",
@@ -6333,7 +6322,7 @@
       "stars": 358,
       "forks": 118,
       "discovered_at": "2026-09-09T02:28:21.018Z",
-      "last_updated": "2026-12-31T04:51:00.585Z",
+      "last_updated": "2027-01-01T05:07:30.809Z",
       "pushed_at": "2026-12-29T00:00:28Z",
       "relevance": {
         "score": 100,
@@ -6373,7 +6362,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:01.432Z",
+      "tags_updated_at": "2027-01-01T05:07:31.758Z",
       "full_name": "vmware-skills/VMware-Monitor",
       "owner": "vmware-skills",
       "name": "VMware-Monitor",
@@ -6397,7 +6386,7 @@
       "stars": 23,
       "forks": 7,
       "discovered_at": "2026-09-15T03:06:30.857Z",
-      "last_updated": "2026-12-31T04:51:01.432Z",
+      "last_updated": "2027-01-01T05:07:31.758Z",
       "pushed_at": "2026-12-30T06:12:16Z",
       "relevance": {
         "score": 95,
@@ -6417,7 +6406,7 @@
     },
     {
       "system_tags": [],
-      "tags_updated_at": "2026-12-31T04:51:02.471Z",
+      "tags_updated_at": "2027-01-01T05:07:32.818Z",
       "full_name": "webkubor/kyvault",
       "owner": "webkubor",
       "name": "kyvault",
@@ -6441,7 +6430,7 @@
       "stars": 4,
       "forks": 1,
       "discovered_at": "2026-09-11T02:41:48.277Z",
-      "last_updated": "2026-12-31T04:51:02.471Z",
+      "last_updated": "2027-01-01T05:07:32.818Z",
       "pushed_at": "2026-12-30T02:57:37Z",
       "relevance": {
         "score": 70,
@@ -6482,7 +6471,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:03.538Z",
+      "tags_updated_at": "2027-01-01T05:07:33.932Z",
       "full_name": "wei18/apple-dev-skills",
       "owner": "wei18",
       "name": "apple-dev-skills",
@@ -6506,7 +6495,7 @@
       "stars": 19,
       "forks": 0,
       "discovered_at": "2026-09-14T03:04:40.034Z",
-      "last_updated": "2026-12-31T04:51:03.538Z",
+      "last_updated": "2027-01-01T05:07:33.932Z",
       "pushed_at": "2026-12-30T04:25:42Z",
       "relevance": {
         "score": 85,
@@ -6539,7 +6528,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:04.351Z",
+      "tags_updated_at": "2027-01-01T05:07:35.629Z",
       "full_name": "weilun88313/B2B-Playbook",
       "owner": "weilun88313",
       "name": "B2B-Playbook",
@@ -6561,7 +6550,7 @@
       "stars": 165,
       "forks": 1,
       "discovered_at": "2026-09-10T02:48:33.589Z",
-      "last_updated": "2026-12-31T04:51:04.351Z",
+      "last_updated": "2027-01-01T05:07:35.629Z",
       "pushed_at": "2026-12-19T16:10:52Z",
       "relevance": {
         "score": 95,
@@ -6576,7 +6565,7 @@
         ],
         "structural": true
       },
-      "relevance_checked_at": "2026-12-03T23:28:11.222Z",
+      "relevance_checked_at": "2027-01-01T05:07:35.629Z",
       "manual": false
     },
     {
@@ -6588,7 +6577,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:05.367Z",
+      "tags_updated_at": "2027-01-01T05:07:36.593Z",
       "full_name": "xiaomoBoy/pi-bluebook",
       "owner": "xiaomoBoy",
       "name": "pi-bluebook",
@@ -6612,7 +6601,7 @@
       "stars": 359,
       "forks": 24,
       "discovered_at": "2026-09-14T03:04:41.704Z",
-      "last_updated": "2026-12-31T04:51:05.367Z",
+      "last_updated": "2027-01-01T05:07:36.593Z",
       "pushed_at": "2026-12-23T06:50:44Z",
       "relevance": {
         "score": 100,
@@ -6654,7 +6643,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:06.282Z",
+      "tags_updated_at": "2027-01-01T05:07:37.634Z",
       "full_name": "xr843/Master-skill",
       "owner": "xr843",
       "name": "Master-skill",
@@ -6675,10 +6664,10 @@
         "mcp-server",
         "model-context-protocol"
       ],
-      "stars": 637,
+      "stars": 638,
       "forks": 114,
       "discovered_at": "2026-09-13T02:49:51.214Z",
-      "last_updated": "2026-12-31T04:51:06.282Z",
+      "last_updated": "2027-01-01T05:07:37.634Z",
       "pushed_at": "2026-12-28T00:08:45Z",
       "relevance": {
         "score": 95,
@@ -6731,7 +6720,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:07.129Z",
+      "tags_updated_at": "2027-01-01T05:07:38.552Z",
       "full_name": "xuzhougeng/wisp-science",
       "owner": "xuzhougeng",
       "name": "wisp-science",
@@ -6754,7 +6743,7 @@
       "stars": 1071,
       "forks": 106,
       "discovered_at": "2026-09-11T02:41:47.560Z",
-      "last_updated": "2026-12-31T04:51:07.129Z",
+      "last_updated": "2027-01-01T05:07:38.552Z",
       "pushed_at": "2026-12-27T01:56:45Z",
       "relevance": {
         "score": 75,
@@ -6787,7 +6776,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:08.268Z",
+      "tags_updated_at": "2027-01-01T05:07:39.626Z",
       "full_name": "yarrasys/yarramate",
       "owner": "yarrasys",
       "name": "yarramate",
@@ -6809,7 +6798,7 @@
       "stars": 12,
       "forks": 0,
       "discovered_at": "2026-09-17T03:06:52.771Z",
-      "last_updated": "2026-12-31T04:51:08.268Z",
+      "last_updated": "2027-01-01T05:07:39.626Z",
       "pushed_at": "2026-12-27T05:46:12Z",
       "relevance": {
         "score": 65,
@@ -6835,7 +6824,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:09.414Z",
+      "tags_updated_at": "2027-01-01T05:07:40.696Z",
       "full_name": "YiShu5/claude-skills",
       "owner": "YiShu5",
       "name": "claude-skills",
@@ -6852,7 +6841,7 @@
       "stars": 112,
       "forks": 0,
       "discovered_at": "2026-09-15T03:06:33.279Z",
-      "last_updated": "2026-12-31T04:51:09.414Z",
+      "last_updated": "2027-01-01T05:07:40.696Z",
       "pushed_at": "2026-10-29T09:19:25Z",
       "relevance": {
         "score": 100,
@@ -6905,7 +6894,7 @@
           ]
         }
       ],
-      "tags_updated_at": "2026-12-31T04:51:10.799Z",
+      "tags_updated_at": "2027-01-01T05:07:41.755Z",
       "full_name": "zxc663/shisan-xinuo-workflow",
       "owner": "zxc663",
       "name": "shisan-xinuo-workflow",
@@ -6929,7 +6918,7 @@
       "stars": 44,
       "forks": 3,
       "discovered_at": "2026-09-09T02:02:57.337Z",
-      "last_updated": "2026-12-31T04:51:10.799Z",
+      "last_updated": "2027-01-01T05:07:41.755Z",
       "pushed_at": "2026-10-13T16:30:35Z",
       "relevance": {
         "score": 95,
