@@ -863,25 +863,26 @@
     "ffroliva/gflow-cli": "2026-12-30T04:45:19.290Z",
     "tubeagentkit/youtube-transcript-skills": "2026-12-31T04:51:12.460Z",
     "andrew-babo/muse4ai": "2027-01-01T05:07:43.474Z",
-    "ko-itbuddy/gungye-wiki": "2026-12-28T04:31:46.495Z"
+    "ko-itbuddy/gungye-wiki": "2026-12-28T04:31:46.495Z",
+    "babysor/unithroat": "2026-12-29T05:45:03.634Z"
   },
   "weeks": [
     {
       "start": "2026-12-28",
       "end": "2027-01-04",
-      "updated_at": "2027-01-01T05:07:43.995Z",
+      "updated_at": "2027-01-02T04:40:17.496Z",
       "repositories": [
         {
           "full_name": "infiniflow/ragflow",
           "name": "ragflow",
           "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
           "language": "Go",
-          "stars": 97481,
-          "forks": 11957,
+          "stars": 97540,
+          "forks": 11973,
           "created_at": "2023-12-12T06:13:13Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:45.258Z",
-          "pushed_at": "2027-01-01T02:03:55Z",
+          "last_updated": "2027-01-02T04:40:18.373Z",
+          "pushed_at": "2027-01-01T13:47:56Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -949,12 +950,12 @@
           "name": "skills",
           "description": "Skills for Designers and Engineers.",
           "language": "Markdown",
-          "stars": 69742,
-          "forks": 4267,
+          "stars": 69970,
+          "forks": 4283,
           "created_at": "2026-03-16T13:52:31Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:45.974Z",
-          "pushed_at": "2026-12-28T05:56:09Z",
+          "last_updated": "2027-01-02T04:40:18.975Z",
+          "pushed_at": "2027-01-01T19:28:50Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -984,16 +985,16 @@
           ]
         },
         {
-          "full_name": "babysor/UniversalThroat",
-          "name": "UniversalThroat",
-          "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+          "full_name": "babysor/UniThroat",
+          "name": "UniThroat",
+          "description": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
           "language": "Rust",
-          "stars": 36846,
-          "forks": 5122,
+          "stars": 36850,
+          "forks": 5123,
           "created_at": "2021-08-07T03:53:39Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:46.713Z",
-          "pushed_at": "2027-01-01T04:10:01Z",
+          "last_updated": "2027-01-02T04:40:19.894Z",
+          "pushed_at": "2027-01-01T16:00:50Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1019,11 +1020,11 @@
           "name": "Auto-claude-code-research-in-sleep",
           "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
           "language": "Python",
-          "stars": 21591,
-          "forks": 1703,
+          "stars": 21613,
+          "forks": 1704,
           "created_at": "2026-03-10T07:31:45Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:47.548Z",
+          "last_updated": "2027-01-02T04:40:20.609Z",
           "pushed_at": "2026-12-30T08:55:21Z",
           "relevance": {
             "score": 100,
@@ -1091,12 +1092,12 @@
           "name": "anarlog",
           "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "language": "Rust",
-          "stars": 15504,
-          "forks": 1125,
+          "stars": 15587,
+          "forks": 1135,
           "created_at": "2024-12-09T02:51:21Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:48.653Z",
-          "pushed_at": "2027-01-01T04:25:47Z",
+          "last_updated": "2027-01-02T04:40:21.433Z",
+          "pushed_at": "2027-01-02T04:19:18Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1135,12 +1136,12 @@
           "name": "raea",
           "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
           "language": "TypeScript",
-          "stars": 9756,
-          "forks": 697,
+          "stars": 10372,
+          "forks": 736,
           "created_at": "2026-10-18T18:08:48Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:49.385Z",
-          "pushed_at": "2026-12-31T22:55:41Z",
+          "last_updated": "2027-01-02T04:40:22.073Z",
+          "pushed_at": "2027-01-02T04:17:24Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1168,12 +1169,12 @@
           "name": "nanoMuse",
           "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
           "language": "Kotlin",
-          "stars": 5206,
-          "forks": 673,
+          "stars": 5239,
+          "forks": 677,
           "created_at": "2026-09-23T06:13:06Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:50.280Z",
-          "pushed_at": "2027-01-01T04:47:33Z",
+          "last_updated": "2027-01-02T04:40:22.719Z",
+          "pushed_at": "2027-01-01T15:54:17Z",
           "relevance": {
             "score": 85,
             "evidence": [
@@ -1237,12 +1238,12 @@
           "name": "gflow-cli",
           "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
           "language": "Python",
-          "stars": 2735,
+          "stars": 2748,
           "forks": 345,
           "created_at": "2026-05-09T15:05:54Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2027-01-01T05:07:51.084Z",
-          "pushed_at": "2027-01-01T02:40:24Z",
+          "last_updated": "2027-01-02T04:40:23.378Z",
+          "pushed_at": "2027-01-02T02:55:41Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -1294,11 +1295,11 @@
           "name": "taishang-laojun",
           "description": "太上老君 · 你的 AI 短视频编导和操盘手。辛苦拍了一整天，别人一秒就划走了？把想拍的事告诉老君，帮你判断赛道、选热点、改开头，找出播放、收藏、关注和变现卡在哪一步。抖音、小红书、视频号创作者可直接下载。提供聊天 TXT 和 Agent Skill，附 WorkBuddy、豆包工作、DeepSeek Harness、Hermes Agent、反重力、Codex 等用法。",
           "language": "Markdown",
-          "stars": 916,
-          "forks": 123,
+          "stars": 920,
+          "forks": 124,
           "created_at": "2026-10-22T07:42:15Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:51.811Z",
+          "last_updated": "2027-01-02T04:40:24.070Z",
           "pushed_at": "2026-12-29T12:07:36Z",
           "relevance": {
             "score": 100,
@@ -1334,12 +1335,12 @@
           "name": "research-agent-skills",
           "description": "Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest problems in agent assisted research",
           "language": "Python",
-          "stars": 383,
-          "forks": 98,
+          "stars": 388,
+          "forks": 102,
           "created_at": "2026-07-07T11:55:58Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:52.651Z",
-          "pushed_at": "2026-12-31T19:45:10Z",
+          "last_updated": "2027-01-02T04:40:24.805Z",
+          "pushed_at": "2027-01-01T13:57:50Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1411,11 +1412,11 @@
           "name": "kitab",
           "description": "A desktop reader for PDF, books and Markdown, written in Rust and drawn on the GPU with GPUI. MuPDF renders the pages. There is no browser engine inside.",
           "language": "Rust",
-          "stars": 370,
+          "stars": 373,
           "forks": 31,
           "created_at": "2026-11-06T16:48:27Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:53.506Z",
+          "last_updated": "2027-01-02T04:40:25.661Z",
           "pushed_at": "2026-12-30T09:37:36Z",
           "relevance": {
             "score": 75,
@@ -1449,7 +1450,7 @@
           "forks": 29,
           "created_at": "2026-04-20T04:37:35Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:54.283Z",
+          "last_updated": "2027-01-02T04:40:26.475Z",
           "pushed_at": "2026-12-28T04:30:20Z",
           "relevance": {
             "score": 75,
@@ -1499,12 +1500,12 @@
           "name": "Glide",
           "description": "Open-source local visual editor for Vite (React, Vue, Svelte, Astro, HTML) & Next.js. Edit live UI and Tailwind CSS visually, write splice-only AST diffs to source, with an 18-tool MCP server for Claude Code & Cursor.",
           "language": "TypeScript",
-          "stars": 277,
+          "stars": 279,
           "forks": 35,
           "created_at": "2026-06-27T16:16:03Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:55.033Z",
-          "pushed_at": "2026-12-28T04:30:34Z",
+          "last_updated": "2027-01-02T04:40:27.130Z",
+          "pushed_at": "2027-01-02T04:26:44Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -1556,7 +1557,7 @@
           "forks": 21,
           "created_at": "2026-05-20T08:16:58Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:55.953Z",
+          "last_updated": "2027-01-02T04:40:28.095Z",
           "pushed_at": "2026-12-29T08:09:56Z",
           "relevance": {
             "score": 90,
@@ -1599,11 +1600,11 @@
           "description": "HTML to PDF in Python, JavaScript, Go, Rust and C#. Generate invoices, reports and variable-data print runs offline. Deterministic layout, bundled fonts and a standalone CLI. MIT licensed.",
           "language": "Rust",
           "stars": 184,
-          "forks": 7,
+          "forks": 8,
           "created_at": "2026-02-11T06:21:46Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:56.690Z",
-          "pushed_at": "2027-01-01T04:59:04Z",
+          "last_updated": "2027-01-02T04:40:28.914Z",
+          "pushed_at": "2027-01-01T23:21:19Z",
           "relevance": {
             "score": 70,
             "evidence": [
@@ -1641,7 +1642,7 @@
           "forks": 43,
           "created_at": "2026-02-26T11:01:54Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2027-01-01T05:07:57.545Z",
+          "last_updated": "2027-01-02T04:40:29.637Z",
           "pushed_at": "2026-12-31T22:53:18Z",
           "relevance": {
             "score": 75,
@@ -1688,12 +1689,12 @@
           "name": "ultra-text",
           "description": "Real HTML and CSS text rendered as live 3D text in Three.js WebGPU: browser layout, runtime SDF or analytic outlines, TSL shaders.",
           "language": "TypeScript",
-          "stars": 136,
+          "stars": 138,
           "forks": 7,
           "created_at": "2026-10-23T08:40:35Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:58.372Z",
-          "pushed_at": "2026-12-31T20:02:23Z",
+          "last_updated": "2027-01-02T04:40:30.368Z",
+          "pushed_at": "2027-01-01T11:24:57Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1732,8 +1733,8 @@
           "forks": 24,
           "created_at": "2026-07-22T11:30:25Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:07:59.069Z",
-          "pushed_at": "2027-01-01T04:03:35Z",
+          "last_updated": "2027-01-02T04:40:31.209Z",
+          "pushed_at": "2027-01-01T15:01:20Z",
           "relevance": {
             "score": 70,
             "evidence": [
@@ -1779,54 +1780,9 @@
               "evidence": [
                 "readme"
               ]
-            }
-          ]
-        },
-        {
-          "full_name": "yi-john-huang/loreloom",
-          "name": "loreloom",
-          "description": "An AI-first Obsidian vault framework that weaves sources into living knowledge.",
-          "language": "Python",
-          "stars": 40,
-          "forks": 1,
-          "created_at": "2026-07-18T05:37:25Z",
-          "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:07:59.823Z",
-          "pushed_at": "2026-12-31T01:49:36Z",
-          "relevance": {
-            "score": 75,
-            "evidence": [
-              "skill-file",
-              "readme",
-              "install-guide"
-            ],
-            "skill_files": [
-              ".agents/skills/audit-vault-health/SKILL.md",
-              ".agents/skills/capture-vault-source/SKILL.md",
-              ".agents/skills/connect-vault-notes/SKILL.md",
-              ".agents/skills/distill-vault-sources/SKILL.md",
-              ".agents/skills/file-answer/SKILL.md",
-              ".agents/skills/handoff/SKILL.md",
-              ".agents/skills/ingest/SKILL.md",
-              ".agents/skills/lint/SKILL.md"
-            ],
-            "structural": true
-          },
-          "system_tags": [
-            {
-              "id": "knowledge",
-              "evidence": [
-                "readme"
-              ]
             },
             {
-              "id": "writing",
-              "evidence": [
-                "readme"
-              ]
-            },
-            {
-              "id": "accounting",
+              "id": "security",
               "evidence": [
                 "readme"
               ]
@@ -1838,12 +1794,12 @@
           "name": "faster-mac-use",
           "description": "Background Chrome, 171+ zero-tab site CLIs & native macOS automation for AI agents — 0.0 px cursor drift, 0 Chrome 144 popups, 78%–94% fewer tokens",
           "language": "Python",
-          "stars": 39,
+          "stars": 40,
           "forks": 5,
           "created_at": "2026-11-08T00:43:23Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:00.593Z",
-          "pushed_at": "2027-01-01T03:21:44Z",
+          "last_updated": "2027-01-02T04:40:32.727Z",
+          "pushed_at": "2027-01-02T04:31:06Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -1887,6 +1843,57 @@
           ]
         },
         {
+          "full_name": "yi-john-huang/loreloom",
+          "name": "loreloom",
+          "description": "An AI-first Obsidian vault framework that weaves sources into living knowledge.",
+          "language": "Python",
+          "stars": 40,
+          "forks": 1,
+          "created_at": "2026-07-18T05:37:25Z",
+          "discovered_at": "2026-12-29T05:45:03.634Z",
+          "last_updated": "2027-01-02T04:40:32.054Z",
+          "pushed_at": "2027-01-01T17:45:08Z",
+          "relevance": {
+            "score": 75,
+            "evidence": [
+              "skill-file",
+              "readme",
+              "install-guide"
+            ],
+            "skill_files": [
+              ".agents/skills/audit-vault-health/SKILL.md",
+              ".agents/skills/capture-vault-source/SKILL.md",
+              ".agents/skills/connect-vault-notes/SKILL.md",
+              ".agents/skills/distill-vault-sources/SKILL.md",
+              ".agents/skills/file-answer/SKILL.md",
+              ".agents/skills/handoff/SKILL.md",
+              ".agents/skills/ingest/SKILL.md",
+              ".agents/skills/lint/SKILL.md"
+            ],
+            "structural": true
+          },
+          "system_tags": [
+            {
+              "id": "knowledge",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "writing",
+              "evidence": [
+                "readme"
+              ]
+            },
+            {
+              "id": "accounting",
+              "evidence": [
+                "readme"
+              ]
+            }
+          ]
+        },
+        {
           "full_name": "erikdarlingdata/claude-plugins",
           "name": "claude-plugins",
           "description": "Claude Code plugins from Erik Darling Data",
@@ -1895,7 +1902,7 @@
           "forks": 6,
           "created_at": "2026-07-10T02:00:04Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:01.338Z",
+          "last_updated": "2027-01-02T04:40:33.354Z",
           "pushed_at": "2027-01-01T01:41:55Z",
           "relevance": {
             "score": 75,
@@ -1952,7 +1959,7 @@
           "forks": 6,
           "created_at": "2026-11-04T05:41:06Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2027-01-01T05:08:02.144Z",
+          "last_updated": "2027-01-02T04:40:34.099Z",
           "pushed_at": "2026-12-30T04:45:03Z",
           "relevance": {
             "score": 75,
@@ -1984,7 +1991,7 @@
           "forks": 5,
           "created_at": "2026-11-27T00:21:48Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2027-01-01T05:08:03.257Z",
+          "last_updated": "2027-01-02T04:40:35.022Z",
           "pushed_at": "2026-12-30T04:45:44Z",
           "relevance": {
             "score": 75,
@@ -2017,7 +2024,7 @@
           "forks": 2,
           "created_at": "2026-11-11T05:35:00Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:03.970Z",
+          "last_updated": "2027-01-02T04:40:35.681Z",
           "pushed_at": "2026-12-28T19:46:34Z",
           "relevance": {
             "score": 65,
@@ -2056,7 +2063,7 @@
           "forks": 2,
           "created_at": "2026-10-14T23:29:02Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:04.796Z",
+          "last_updated": "2027-01-02T04:40:36.584Z",
           "pushed_at": "2026-12-30T23:45:21Z",
           "relevance": {
             "score": 85,
@@ -2095,7 +2102,7 @@
           "forks": 10,
           "created_at": "2026-10-29T01:59:09Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:05.583Z",
+          "last_updated": "2027-01-02T04:40:37.454Z",
           "pushed_at": "2026-12-31T06:02:54Z",
           "relevance": {
             "score": 100,
@@ -2136,8 +2143,8 @@
           "forks": 4,
           "created_at": "2022-06-08T11:15:22Z",
           "discovered_at": "2026-12-30T04:45:19.290Z",
-          "last_updated": "2027-01-01T05:08:06.291Z",
-          "pushed_at": "2027-01-01T01:59:52Z",
+          "last_updated": "2027-01-02T04:40:38.357Z",
+          "pushed_at": "2027-01-01T16:17:42Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2175,13 +2182,13 @@
           "full_name": "cinderflaer/octopus",
           "name": "octopus",
           "description": "Browser drained in blood",
-          "language": "C++",
+          "language": "C",
           "stars": 13,
           "forks": 1,
           "created_at": "2026-12-26T20:40:20Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:07.094Z",
-          "pushed_at": "2026-12-31T02:40:43Z",
+          "last_updated": "2027-01-02T04:40:39.043Z",
+          "pushed_at": "2027-01-02T04:40:24Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2225,8 +2232,8 @@
           "forks": 1,
           "created_at": "2026-11-26T05:31:04Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:07.882Z",
-          "pushed_at": "2027-01-01T01:31:22Z",
+          "last_updated": "2027-01-02T04:40:39.885Z",
+          "pushed_at": "2027-01-02T00:37:22Z",
           "relevance": {
             "score": 75,
             "evidence": [
@@ -2263,7 +2270,7 @@
           "forks": 2,
           "created_at": "2026-12-13T12:26:42Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:09.580Z",
+          "last_updated": "2027-01-02T04:40:40.743Z",
           "pushed_at": "2026-12-30T07:37:29Z",
           "relevance": {
             "score": 65,
@@ -2294,7 +2301,7 @@
           "forks": 2,
           "created_at": "2026-08-14T01:14:29Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:08.719Z",
+          "last_updated": "2027-01-02T04:40:41.534Z",
           "pushed_at": "2026-12-28T04:31:45Z",
           "relevance": {
             "score": 100,
@@ -2334,7 +2341,7 @@
           "forks": 0,
           "created_at": "2026-12-06T08:21:55Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:10.416Z",
+          "last_updated": "2027-01-02T04:40:42.448Z",
           "pushed_at": "2026-12-28T04:41:13Z",
           "relevance": {
             "score": 70,
@@ -2374,8 +2381,8 @@
           "forks": 0,
           "created_at": "2026-05-06T00:07:27Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:11.192Z",
-          "pushed_at": "2026-12-31T18:17:30Z",
+          "last_updated": "2027-01-02T04:40:43.185Z",
+          "pushed_at": "2027-01-02T04:14:41Z",
           "relevance": {
             "score": 95,
             "evidence": [
@@ -2427,8 +2434,8 @@
           "forks": 0,
           "created_at": "2026-11-05T01:22:27Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:12.009Z",
-          "pushed_at": "2027-01-01T03:14:07Z",
+          "last_updated": "2027-01-02T04:40:43.830Z",
+          "pushed_at": "2027-01-02T00:19:39Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2460,8 +2467,8 @@
           "forks": 3,
           "created_at": "2026-06-23T11:17:05Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:12.866Z",
-          "pushed_at": "2026-12-31T05:49:10Z",
+          "last_updated": "2027-01-02T04:40:44.504Z",
+          "pushed_at": "2027-01-01T05:55:42Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2504,7 +2511,7 @@
           "forks": 0,
           "created_at": "2024-06-27T23:42:50Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:13.672Z",
+          "last_updated": "2027-01-02T04:40:45.542Z",
           "pushed_at": "2026-12-30T05:26:42Z",
           "relevance": {
             "score": 65,
@@ -2542,8 +2549,8 @@
           "forks": 0,
           "created_at": "2026-11-07T17:22:44Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:14.665Z",
-          "pushed_at": "2026-12-31T14:05:16Z",
+          "last_updated": "2027-01-02T04:40:46.545Z",
+          "pushed_at": "2027-01-01T13:55:18Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2592,8 +2599,8 @@
           "forks": 3,
           "created_at": "2026-11-01T18:08:04Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:15.420Z",
-          "pushed_at": "2026-12-31T22:15:58Z",
+          "last_updated": "2027-01-02T04:40:47.467Z",
+          "pushed_at": "2027-01-01T22:57:46Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2678,8 +2685,8 @@
           "forks": 1,
           "created_at": "2026-06-19T13:46:24Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:16.214Z",
-          "pushed_at": "2027-01-01T04:26:18Z",
+          "last_updated": "2027-01-02T04:40:48.444Z",
+          "pushed_at": "2027-01-02T04:35:57Z",
           "relevance": {
             "score": 65,
             "evidence": [
@@ -2715,8 +2722,8 @@
           "forks": 0,
           "created_at": "2026-05-01T17:03:22Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:17.130Z",
-          "pushed_at": "2026-12-31T06:41:29Z",
+          "last_updated": "2027-01-02T04:40:49.398Z",
+          "pushed_at": "2027-01-01T18:05:55Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2829,8 +2836,8 @@
           "forks": 0,
           "created_at": "2026-06-12T04:40:14Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:17.913Z",
-          "pushed_at": "2027-01-01T05:08:02Z",
+          "last_updated": "2027-01-02T04:40:50.259Z",
+          "pushed_at": "2027-01-02T04:14:20Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -2924,7 +2931,7 @@
           "forks": 2,
           "created_at": "2026-12-20T10:47:58Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:18.661Z",
+          "last_updated": "2027-01-02T04:40:50.908Z",
           "pushed_at": "2026-12-28T04:10:49Z",
           "relevance": {
             "score": 100,
@@ -2963,7 +2970,7 @@
           "forks": 0,
           "created_at": "2026-12-10T10:32:03Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:19.612Z",
+          "last_updated": "2027-01-02T04:40:51.749Z",
           "pushed_at": "2026-12-31T16:16:48Z",
           "relevance": {
             "score": 95,
@@ -3009,7 +3016,7 @@
           "forks": 0,
           "created_at": "2026-10-30T13:34:03Z",
           "discovered_at": "2026-12-29T05:45:03.634Z",
-          "last_updated": "2027-01-01T05:08:20.448Z",
+          "last_updated": "2027-01-02T04:40:52.544Z",
           "pushed_at": "2026-12-31T14:58:45Z",
           "relevance": {
             "score": 75,
@@ -3041,7 +3048,7 @@
           "forks": 0,
           "created_at": "2026-09-27T02:32:06Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:21.343Z",
+          "last_updated": "2027-01-02T04:40:53.311Z",
           "pushed_at": "2026-12-31T00:19:19Z",
           "relevance": {
             "score": 100,
@@ -3100,7 +3107,7 @@
           "forks": 0,
           "created_at": "2026-11-24T20:40:00Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:22.855Z",
+          "last_updated": "2027-01-02T04:40:54.702Z",
           "pushed_at": "2026-12-29T23:44:19Z",
           "relevance": {
             "score": 75,
@@ -3133,8 +3140,8 @@
           "forks": 1,
           "created_at": "2026-12-21T12:32:02Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:23.981Z",
-          "pushed_at": "2027-01-01T04:53:23Z",
+          "last_updated": "2027-01-02T04:40:55.439Z",
+          "pushed_at": "2027-01-02T04:30:56Z",
           "relevance": {
             "score": 70,
             "evidence": [
@@ -3191,7 +3198,7 @@
           "forks": 1,
           "created_at": "2026-09-30T04:28:38Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:25.125Z",
+          "last_updated": "2027-01-02T04:40:56.325Z",
           "pushed_at": "2026-12-31T01:14:28Z",
           "relevance": {
             "score": 85,
@@ -3242,8 +3249,8 @@
           "forks": 0,
           "created_at": "2026-06-12T13:56:16Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:26.072Z",
-          "pushed_at": "2026-12-30T21:33:52Z",
+          "last_updated": "2027-01-02T04:40:57.216Z",
+          "pushed_at": "2027-01-01T17:04:52Z",
           "relevance": {
             "score": 100,
             "evidence": [
@@ -3301,7 +3308,7 @@
           "forks": 0,
           "created_at": "2026-10-19T18:51:35Z",
           "discovered_at": "2026-12-28T04:31:46.495Z",
-          "last_updated": "2027-01-01T05:08:26.970Z",
+          "last_updated": "2027-01-02T04:40:57.976Z",
           "pushed_at": "2026-12-28T04:27:20Z",
           "relevance": {
             "score": 100,
@@ -5675,7 +5682,7 @@
     }
   ],
   "report": {
-    "updated_at": "2027-01-01T05:07:43.995Z",
+    "updated_at": "2027-01-02T04:40:17.496Z",
     "accepted": 0,
     "attempted": 0,
     "skipped": [],
